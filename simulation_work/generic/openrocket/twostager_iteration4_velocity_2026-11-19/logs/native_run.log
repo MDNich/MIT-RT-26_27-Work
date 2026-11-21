@@ -1,0 +1,534 @@
+VERIFIED MOTOR O5559 b638b242d44557f3bccc925a1d4fcd59
+VERIFIED MOTOR N3842 b4f5e1da1fffc83ce91a3cc3210fb1e7
+18:02:03.054 [main] INFO info.openrocket.core.file.openrocket.importt.OpenRocketLoader -- Loading .ork file
+18:02:03.138 [main] DEBUG info.openrocket.core.file.DatabaseMotorFinder -- type null, manufacturer MITRT_Iris_1, designation N3842, diameter NaN, length NaN, digest b4f5e1da1fffc83ce91a3cc3210fb1e7, warnings Messages[]
+18:02:03.139 [main] DEBUG info.openrocket.core.file.DatabaseMotorFinder -- motor is N3842
+18:02:03.167 [main] DEBUG info.openrocket.core.file.DatabaseMotorFinder -- type null, manufacturer MITRT_Iris_1a, designation O5559, diameter NaN, length NaN, digest b638b242d44557f3bccc925a1d4fcd59, warnings Messages[]
+18:02:03.167 [main] DEBUG info.openrocket.core.file.DatabaseMotorFinder -- motor is O5559
+18:02:03.193 [main] INFO info.openrocket.core.file.openrocket.importt.OpenRocketLoader -- Loading done
+wind_00_fts_parachute_off RECOVERY S_Drogue D=0.914400 m Cd=0.500000 Never + 1.5s
+wind_00_fts_parachute_off RECOVERY S_MainParachute D=2.438400 m Cd=1.500000 Never
+RUN wind_00_fts_parachute_off timestep=0.050000 maxTime=1200.000000 finiteWing=false
+18:02:03.200 [main] INFO info.openrocket.core.document.Simulation -- Simulation: calling simulator
+[JAVA] Calling Simulator
+[JAVA] Simulator Init
+18:02:03.207 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- !! WARNING !! 
+THIS IS THE CUSTOM SIMULATION ENGINE
+IT MOST DEFINITELY HAS BUGS
+BEWARE
+18:02:03.207 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- >>Starting simulation of branch: Sustainer
+[JAVA] Confirmed start of simulation.
+18:02:03.218 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- Queueing Ignition Event for:                B_FinCan/0d3f6181 / O5559 - Armed @: 0.0
+18:02:03.219 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine --   Igniting motor:                B_FinCan/0d3f6181 / O5559 - Armed @0.0
+18:02:05.291 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- Queueing Ignition Event for:                S_FinCan/63fb0528 / N3842 - Armed @: 15.21
+18:02:05.293 [main] DEBUG info.openrocket.core.simulation.ModifiedEventSimulationEngine --  detected Motor Burnout for motor O5559@ 7.21  on stage 1: Booster
+18:02:06.311 [main] DEBUG info.openrocket.core.simulation.ModifiedEventSimulationEngine -- separating at stage 1
+18:02:06.372 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- ==>> @ 12.2100; from Branch: Sustainer ---- Branching: Booster ---- 
+
+18:02:06.772 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine --   Igniting motor:                S_FinCan/63fb0528 / N3842 - Armed @15.21
+18:02:07.221 [main] DEBUG info.openrocket.core.simulation.ModifiedEventSimulationEngine --  detected Motor Burnout for motor N3842@ 18.630000000000003  on stage 0: Sustainer
+[JAVA] Ended Simulation.                           
+18:02:22.055 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- <<Finished simulating branch: Sustainer    curTime:134.81749999991334    finTime:134.81749999991334
+18:02:22.055 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- !! WARNING !! 
+THIS IS THE CUSTOM SIMULATION ENGINE
+IT MOST DEFINITELY HAS BUGS
+BEWARE
+18:02:22.055 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- >>Starting simulation of branch: Booster
+[JAVA] Confirmed start of simulation.
+[JAVA] Ended Simulation.                           
+18:02:48.406 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- <<Finished simulating branch: Booster    curTime:205.14749999984997    finTime:205.14749999984997
+18:02:48.407 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- Warnings at the end of simulation:  Messages[Body calculations may not be entirely accurate at supersonic speeds.,Open forward airframe (diameter > 0):  "B_Boattail"]
+18:02:48.417 [main] DEBUG info.openrocket.core.simulation.FlightData -- Computed flight values: maxAltitude=17488.511682287404 maxVelocity=597.7401907349849 maxAcceleration=166.4851614772238 maxMachNumber=1.8879067932733857 timeToApogee=64.2649999999775 flightTime=134.81749999991334 groundHitVelocity=319.0013416096806 launchRodVelocity=14.465507219358674 optimumDelay=45.68499999997746
+Simulation: returning from simulator, simulation took 45s
+18:02:52.626 [main] INFO info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving .ork file
+18:02:52.627 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Storing file version 1.10
+18:02:52.627 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Rocket
+Looking for info.openrocket.core.file.openrocket.savers.RocketSaver
+18:02:52.628 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Stage
+Looking for info.openrocket.core.file.openrocket.savers.AxialStageSaver
+18:02:52.628 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Nose Cone
+Looking for info.openrocket.core.file.openrocket.savers.NoseConeSaver
+18:02:52.631 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Mass Component
+Looking for info.openrocket.core.file.openrocket.savers.MassComponentSaver
+18:02:52.632 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Bulkhead
+Looking for info.openrocket.core.file.openrocket.savers.BulkheadSaver
+18:02:52.632 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Body Tube
+Looking for info.openrocket.core.file.openrocket.savers.BodyTubeSaver
+18:02:52.633 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Parachute
+Looking for info.openrocket.core.file.openrocket.savers.ParachuteSaver
+18:02:52.634 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Parachute
+Looking for info.openrocket.core.file.openrocket.savers.ParachuteSaver
+18:02:52.635 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Mass Component
+Looking for info.openrocket.core.file.openrocket.savers.MassComponentSaver
+18:02:52.635 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Bulkhead
+Looking for info.openrocket.core.file.openrocket.savers.BulkheadSaver
+18:02:52.635 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Bulkhead
+Looking for info.openrocket.core.file.openrocket.savers.BulkheadSaver
+18:02:52.636 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Inner Tube
+Looking for info.openrocket.core.file.openrocket.savers.InnerTubeSaver
+18:02:52.636 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Mass Component
+Looking for info.openrocket.core.file.openrocket.savers.MassComponentSaver
+18:02:52.637 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Tube Coupler
+Looking for info.openrocket.core.file.openrocket.savers.TubeCouplerSaver
+18:02:52.637 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Pod Set
+Looking for info.openrocket.core.file.openrocket.savers.PodSetSaver
+Looking for info.openrocket.core.file.openrocket.savers.ComponentAssemblySaver
+18:02:52.637 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Nose Cone
+Looking for info.openrocket.core.file.openrocket.savers.NoseConeSaver
+18:02:52.637 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Nose Cone
+Looking for info.openrocket.core.file.openrocket.savers.NoseConeSaver
+18:02:52.638 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Transition
+Looking for info.openrocket.core.file.openrocket.savers.TransitionSaver
+18:02:52.638 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Body Tube
+Looking for info.openrocket.core.file.openrocket.savers.BodyTubeSaver
+18:02:52.638 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Transition
+Looking for info.openrocket.core.file.openrocket.savers.TransitionSaver
+18:02:52.638 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Body Tube
+Looking for info.openrocket.core.file.openrocket.savers.BodyTubeSaver
+18:02:52.639 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Trapezoidal Fin Set
+Looking for info.openrocket.core.file.openrocket.savers.TrapezoidFinSetSaver
+18:02:52.640 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Stage
+Looking for info.openrocket.core.file.openrocket.savers.AxialStageSaver
+18:02:52.641 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Transition
+Looking for info.openrocket.core.file.openrocket.savers.TransitionSaver
+18:02:52.641 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Body Tube
+Looking for info.openrocket.core.file.openrocket.savers.BodyTubeSaver
+18:02:52.641 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Parachute
+Looking for info.openrocket.core.file.openrocket.savers.ParachuteSaver
+18:02:52.642 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Parachute
+Looking for info.openrocket.core.file.openrocket.savers.ParachuteSaver
+18:02:52.642 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Mass Component
+Looking for info.openrocket.core.file.openrocket.savers.MassComponentSaver
+18:02:52.642 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Bulkhead
+Looking for info.openrocket.core.file.openrocket.savers.BulkheadSaver
+18:02:52.642 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Bulkhead
+Looking for info.openrocket.core.file.openrocket.savers.BulkheadSaver
+18:02:52.643 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Inner Tube
+Looking for info.openrocket.core.file.openrocket.savers.InnerTubeSaver
+18:02:52.643 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Mass Component
+Looking for info.openrocket.core.file.openrocket.savers.MassComponentSaver
+18:02:52.643 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Tube Coupler
+Looking for info.openrocket.core.file.openrocket.savers.TubeCouplerSaver
+18:02:52.643 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Pod Set
+Looking for info.openrocket.core.file.openrocket.savers.PodSetSaver
+Looking for info.openrocket.core.file.openrocket.savers.ComponentAssemblySaver
+18:02:52.643 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Nose Cone
+Looking for info.openrocket.core.file.openrocket.savers.NoseConeSaver
+18:02:52.644 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Nose Cone
+Looking for info.openrocket.core.file.openrocket.savers.NoseConeSaver
+18:02:52.644 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Transition
+Looking for info.openrocket.core.file.openrocket.savers.TransitionSaver
+18:02:52.644 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Body Tube
+Looking for info.openrocket.core.file.openrocket.savers.BodyTubeSaver
+18:02:52.644 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Transition
+Looking for info.openrocket.core.file.openrocket.savers.TransitionSaver
+18:02:52.644 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Body Tube
+Looking for info.openrocket.core.file.openrocket.savers.BodyTubeSaver
+18:02:52.645 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Trapezoidal Fin Set
+Looking for info.openrocket.core.file.openrocket.savers.TrapezoidFinSetSaver
+18:02:52.645 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Transition
+Looking for info.openrocket.core.file.openrocket.savers.TransitionSaver
+18:03:04.674 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving Photo Settings
+18:03:04.674 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving Document Preferences
+18:03:04.675 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Writing complete, flushing buffers
+DONE wind_00_fts_parachute_off points=53928 landing=134.817500 s apogee=17488.511682 m
+18:03:04.679 [main] INFO info.openrocket.core.file.openrocket.importt.OpenRocketLoader -- Loading .ork file
+18:03:04.688 [main] DEBUG info.openrocket.core.file.DatabaseMotorFinder -- type null, manufacturer MITRT_Iris_1, designation N3842, diameter NaN, length NaN, digest b4f5e1da1fffc83ce91a3cc3210fb1e7, warnings Messages[]
+18:03:04.688 [main] DEBUG info.openrocket.core.file.DatabaseMotorFinder -- motor is N3842
+18:03:04.704 [main] DEBUG info.openrocket.core.file.DatabaseMotorFinder -- type null, manufacturer MITRT_Iris_1a, designation O5559, diameter NaN, length NaN, digest b638b242d44557f3bccc925a1d4fcd59, warnings Messages[]
+18:03:04.704 [main] DEBUG info.openrocket.core.file.DatabaseMotorFinder -- motor is O5559
+18:03:04.709 [main] INFO info.openrocket.core.file.openrocket.importt.OpenRocketLoader -- Loading done
+wind_00_fts_parachute_on RECOVERY S_Drogue D=0.914400 m Cd=0.500000 Apogee + 1.5s
+wind_00_fts_parachute_on RECOVERY S_MainParachute D=2.438400 m Cd=1.500000 Specific altitude during descent 457
+RUN wind_00_fts_parachute_on timestep=0.050000 maxTime=1200.000000 finiteWing=false
+18:03:04.709 [main] INFO info.openrocket.core.document.Simulation -- Simulation: calling simulator
+[JAVA] Calling Simulator
+[JAVA] Simulator Init
+18:03:04.710 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- !! WARNING !! 
+THIS IS THE CUSTOM SIMULATION ENGINE
+IT MOST DEFINITELY HAS BUGS
+BEWARE
+18:03:04.710 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- >>Starting simulation of branch: Sustainer
+[JAVA] Confirmed start of simulation.
+18:03:04.713 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- Queueing Ignition Event for:                B_FinCan/0d3f6181 / O5559 - Armed @: 0.0
+18:03:04.713 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine --   Igniting motor:                B_FinCan/0d3f6181 / O5559 - Armed @0.0
+18:03:06.256 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- Queueing Ignition Event for:                S_FinCan/63fb0528 / N3842 - Armed @: 15.21
+18:03:06.257 [main] DEBUG info.openrocket.core.simulation.ModifiedEventSimulationEngine --  detected Motor Burnout for motor O5559@ 7.21  on stage 1: Booster
+18:03:07.271 [main] DEBUG info.openrocket.core.simulation.ModifiedEventSimulationEngine -- separating at stage 1
+18:03:07.311 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- ==>> @ 12.2100; from Branch: Sustainer ---- Branching: Booster ---- 
+
+18:03:07.690 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine --   Igniting motor:                S_FinCan/63fb0528 / N3842 - Armed @15.21
+18:03:08.132 [main] DEBUG info.openrocket.core.simulation.ModifiedEventSimulationEngine --  detected Motor Burnout for motor N3842@ 18.630000000000003  on stage 0: Sustainer
+18:03:14.127 [main] DEBUG info.openrocket.core.simulation.ModifiedEventSimulationEngine -- deployed recovery devices: 1
+18:03:14.151 [main] DEBUG info.openrocket.core.simulation.ModifiedEventSimulationEngine -- deployed recovery devices: 2
+[JAVA] Ended Simulation.                           
+18:03:14.157 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- <<Finished simulating branch: Sustainer    curTime:417.61390588931084    finTime:417.61390588931084
+18:03:14.157 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- !! WARNING !! 
+THIS IS THE CUSTOM SIMULATION ENGINE
+IT MOST DEFINITELY HAS BUGS
+BEWARE
+18:03:14.157 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- >>Starting simulation of branch: Booster
+[JAVA] Confirmed start of simulation.
+[JAVA] Ended Simulation.                           
+18:03:40.881 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- <<Finished simulating branch: Booster    curTime:205.14749999984997    finTime:205.14749999984997
+18:03:40.882 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- Warnings at the end of simulation:  Messages[Body calculations may not be entirely accurate at supersonic speeds.,Recovery device deployment at high speed (37.5 m/s):  "S_MainParachute",Open forward airframe (diameter > 0):  "B_Boattail"]
+18:03:40.886 [main] DEBUG info.openrocket.core.simulation.FlightData -- Computed flight values: maxAltitude=17488.511682287404 maxVelocity=597.7401907349849 maxAcceleration=166.4851614772238 maxMachNumber=1.8879067932733857 timeToApogee=64.2649999999775 flightTime=417.61390588931084 groundHitVelocity=7.74471865400976 launchRodVelocity=14.465507219358674 optimumDelay=45.68499999997746
+Simulation: returning from simulator, simulation took 36s
+18:03:42.133 [main] INFO info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving .ork file
+18:03:42.133 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Storing file version 1.10
+18:03:42.133 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Rocket
+Looking for info.openrocket.core.file.openrocket.savers.RocketSaver
+18:03:42.133 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Stage
+Looking for info.openrocket.core.file.openrocket.savers.AxialStageSaver
+18:03:42.133 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Nose Cone
+Looking for info.openrocket.core.file.openrocket.savers.NoseConeSaver
+18:03:42.133 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Mass Component
+Looking for info.openrocket.core.file.openrocket.savers.MassComponentSaver
+18:03:42.134 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Bulkhead
+Looking for info.openrocket.core.file.openrocket.savers.BulkheadSaver
+18:03:42.134 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Body Tube
+Looking for info.openrocket.core.file.openrocket.savers.BodyTubeSaver
+18:03:42.134 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Parachute
+Looking for info.openrocket.core.file.openrocket.savers.ParachuteSaver
+18:03:42.134 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Parachute
+Looking for info.openrocket.core.file.openrocket.savers.ParachuteSaver
+18:03:42.135 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Mass Component
+Looking for info.openrocket.core.file.openrocket.savers.MassComponentSaver
+18:03:42.135 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Bulkhead
+Looking for info.openrocket.core.file.openrocket.savers.BulkheadSaver
+18:03:42.135 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Bulkhead
+Looking for info.openrocket.core.file.openrocket.savers.BulkheadSaver
+18:03:42.135 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Inner Tube
+Looking for info.openrocket.core.file.openrocket.savers.InnerTubeSaver
+18:03:42.135 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Mass Component
+Looking for info.openrocket.core.file.openrocket.savers.MassComponentSaver
+18:03:42.135 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Tube Coupler
+Looking for info.openrocket.core.file.openrocket.savers.TubeCouplerSaver
+18:03:42.136 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Pod Set
+Looking for info.openrocket.core.file.openrocket.savers.PodSetSaver
+Looking for info.openrocket.core.file.openrocket.savers.ComponentAssemblySaver
+18:03:42.136 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Nose Cone
+Looking for info.openrocket.core.file.openrocket.savers.NoseConeSaver
+18:03:42.136 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Nose Cone
+Looking for info.openrocket.core.file.openrocket.savers.NoseConeSaver
+18:03:42.136 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Transition
+Looking for info.openrocket.core.file.openrocket.savers.TransitionSaver
+18:03:42.136 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Body Tube
+Looking for info.openrocket.core.file.openrocket.savers.BodyTubeSaver
+18:03:42.136 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Transition
+Looking for info.openrocket.core.file.openrocket.savers.TransitionSaver
+18:03:42.136 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Body Tube
+Looking for info.openrocket.core.file.openrocket.savers.BodyTubeSaver
+18:03:42.137 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Trapezoidal Fin Set
+Looking for info.openrocket.core.file.openrocket.savers.TrapezoidFinSetSaver
+18:03:42.137 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Stage
+Looking for info.openrocket.core.file.openrocket.savers.AxialStageSaver
+18:03:42.137 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Transition
+Looking for info.openrocket.core.file.openrocket.savers.TransitionSaver
+18:03:42.137 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Body Tube
+Looking for info.openrocket.core.file.openrocket.savers.BodyTubeSaver
+18:03:42.137 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Parachute
+Looking for info.openrocket.core.file.openrocket.savers.ParachuteSaver
+18:03:42.138 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Parachute
+Looking for info.openrocket.core.file.openrocket.savers.ParachuteSaver
+18:03:42.138 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Mass Component
+Looking for info.openrocket.core.file.openrocket.savers.MassComponentSaver
+18:03:42.138 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Bulkhead
+Looking for info.openrocket.core.file.openrocket.savers.BulkheadSaver
+18:03:42.138 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Bulkhead
+Looking for info.openrocket.core.file.openrocket.savers.BulkheadSaver
+18:03:42.139 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Inner Tube
+Looking for info.openrocket.core.file.openrocket.savers.InnerTubeSaver
+18:03:42.139 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Mass Component
+Looking for info.openrocket.core.file.openrocket.savers.MassComponentSaver
+18:03:42.139 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Tube Coupler
+Looking for info.openrocket.core.file.openrocket.savers.TubeCouplerSaver
+18:03:42.139 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Pod Set
+Looking for info.openrocket.core.file.openrocket.savers.PodSetSaver
+Looking for info.openrocket.core.file.openrocket.savers.ComponentAssemblySaver
+18:03:42.139 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Nose Cone
+Looking for info.openrocket.core.file.openrocket.savers.NoseConeSaver
+18:03:42.139 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Nose Cone
+Looking for info.openrocket.core.file.openrocket.savers.NoseConeSaver
+18:03:42.139 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Transition
+Looking for info.openrocket.core.file.openrocket.savers.TransitionSaver
+18:03:42.139 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Body Tube
+Looking for info.openrocket.core.file.openrocket.savers.BodyTubeSaver
+18:03:42.140 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Transition
+Looking for info.openrocket.core.file.openrocket.savers.TransitionSaver
+18:03:42.140 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Body Tube
+Looking for info.openrocket.core.file.openrocket.savers.BodyTubeSaver
+18:03:42.140 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Trapezoidal Fin Set
+Looking for info.openrocket.core.file.openrocket.savers.TrapezoidFinSetSaver
+18:03:42.140 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Transition
+Looking for info.openrocket.core.file.openrocket.savers.TransitionSaver
+18:03:50.951 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving Photo Settings
+18:03:50.952 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving Document Preferences
+18:03:50.952 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Writing complete, flushing buffers
+DONE wind_00_fts_parachute_on points=27139 landing=417.613906 s apogee=17488.511682 m
+18:03:50.954 [main] INFO info.openrocket.core.file.openrocket.importt.OpenRocketLoader -- Loading .ork file
+18:03:50.960 [main] DEBUG info.openrocket.core.file.DatabaseMotorFinder -- type null, manufacturer MITRT_Iris_1, designation N3842, diameter NaN, length NaN, digest b4f5e1da1fffc83ce91a3cc3210fb1e7, warnings Messages[]
+18:03:50.960 [main] DEBUG info.openrocket.core.file.DatabaseMotorFinder -- motor is N3842
+18:03:50.972 [main] DEBUG info.openrocket.core.file.DatabaseMotorFinder -- type null, manufacturer MITRT_Iris_1a, designation O5559, diameter NaN, length NaN, digest b638b242d44557f3bccc925a1d4fcd59, warnings Messages[]
+18:03:50.972 [main] DEBUG info.openrocket.core.file.DatabaseMotorFinder -- motor is O5559
+18:03:50.976 [main] INFO info.openrocket.core.file.openrocket.importt.OpenRocketLoader -- Loading done
+wind_30_fts_parachute_off RECOVERY S_Drogue D=0.914400 m Cd=0.500000 Never + 1.5s
+wind_30_fts_parachute_off RECOVERY S_MainParachute D=2.438400 m Cd=1.500000 Never
+RUN wind_30_fts_parachute_off timestep=0.050000 maxTime=1200.000000 finiteWing=false
+18:03:50.977 [main] INFO info.openrocket.core.document.Simulation -- Simulation: calling simulator
+[JAVA] Calling Simulator
+[JAVA] Simulator Init
+18:03:50.977 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- !! WARNING !! 
+THIS IS THE CUSTOM SIMULATION ENGINE
+IT MOST DEFINITELY HAS BUGS
+BEWARE
+18:03:50.977 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- >>Starting simulation of branch: Sustainer
+[JAVA] Confirmed start of simulation.
+18:03:50.980 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- Queueing Ignition Event for:                B_FinCan/0d3f6181 / O5559 - Armed @: 0.0
+18:03:50.980 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine --   Igniting motor:                B_FinCan/0d3f6181 / O5559 - Armed @0.0
+18:03:52.404 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- Queueing Ignition Event for:                S_FinCan/63fb0528 / N3842 - Armed @: 15.21
+18:03:52.404 [main] DEBUG info.openrocket.core.simulation.ModifiedEventSimulationEngine --  detected Motor Burnout for motor O5559@ 7.21  on stage 1: Booster
+18:03:53.372 [main] DEBUG info.openrocket.core.simulation.ModifiedEventSimulationEngine -- separating at stage 1
+18:03:53.398 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- ==>> @ 12.2100; from Branch: Sustainer ---- Branching: Booster ---- 
+
+18:03:53.759 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine --   Igniting motor:                S_FinCan/63fb0528 / N3842 - Armed @15.21
+18:03:54.182 [main] DEBUG info.openrocket.core.simulation.ModifiedEventSimulationEngine --  detected Motor Burnout for motor N3842@ 18.630000000000003  on stage 0: Sustainer
+[JAVA] Ended Simulation.                           
+18:04:08.250 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- <<Finished simulating branch: Sustainer    curTime:131.46999999991638    finTime:131.46999999991638
+18:04:08.250 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- !! WARNING !! 
+THIS IS THE CUSTOM SIMULATION ENGINE
+IT MOST DEFINITELY HAS BUGS
+BEWARE
+18:04:08.250 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- >>Starting simulation of branch: Booster
+[JAVA] Confirmed start of simulation.
+[JAVA] Ended Simulation.                           
+18:04:33.536 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- <<Finished simulating branch: Booster    curTime:202.52749999985235    finTime:202.52749999985235
+18:04:33.536 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- Warnings at the end of simulation:  Messages[Body calculations may not be entirely accurate at supersonic speeds.,Open forward airframe (diameter > 0):  "B_Boattail"]
+18:04:33.538 [main] DEBUG info.openrocket.core.simulation.FlightData -- Computed flight values: maxAltitude=17085.031214345578 maxVelocity=596.9285019367381 maxAcceleration=166.5423634810475 maxMachNumber=1.8888198483747478 timeToApogee=63.43499999997825 flightTime=131.46999999991638 groundHitVelocity=317.945055344963 launchRodVelocity=14.465205957894293 optimumDelay=44.854999999978205
+Simulation: returning from simulator, simulation took 42s
+18:04:37.517 [main] INFO info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving .ork file
+18:04:37.517 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Storing file version 1.10
+18:04:37.517 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Rocket
+Looking for info.openrocket.core.file.openrocket.savers.RocketSaver
+18:04:37.517 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Stage
+Looking for info.openrocket.core.file.openrocket.savers.AxialStageSaver
+18:04:37.517 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Nose Cone
+Looking for info.openrocket.core.file.openrocket.savers.NoseConeSaver
+18:04:37.517 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Mass Component
+Looking for info.openrocket.core.file.openrocket.savers.MassComponentSaver
+18:04:37.517 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Bulkhead
+Looking for info.openrocket.core.file.openrocket.savers.BulkheadSaver
+18:04:37.517 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Body Tube
+Looking for info.openrocket.core.file.openrocket.savers.BodyTubeSaver
+18:04:37.518 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Parachute
+Looking for info.openrocket.core.file.openrocket.savers.ParachuteSaver
+18:04:37.518 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Parachute
+Looking for info.openrocket.core.file.openrocket.savers.ParachuteSaver
+18:04:37.518 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Mass Component
+Looking for info.openrocket.core.file.openrocket.savers.MassComponentSaver
+18:04:37.518 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Bulkhead
+Looking for info.openrocket.core.file.openrocket.savers.BulkheadSaver
+18:04:37.519 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Bulkhead
+Looking for info.openrocket.core.file.openrocket.savers.BulkheadSaver
+18:04:37.519 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Inner Tube
+Looking for info.openrocket.core.file.openrocket.savers.InnerTubeSaver
+18:04:37.519 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Mass Component
+Looking for info.openrocket.core.file.openrocket.savers.MassComponentSaver
+18:04:37.519 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Tube Coupler
+Looking for info.openrocket.core.file.openrocket.savers.TubeCouplerSaver
+18:04:37.519 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Pod Set
+Looking for info.openrocket.core.file.openrocket.savers.PodSetSaver
+Looking for info.openrocket.core.file.openrocket.savers.ComponentAssemblySaver
+18:04:37.519 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Nose Cone
+Looking for info.openrocket.core.file.openrocket.savers.NoseConeSaver
+18:04:37.519 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Nose Cone
+Looking for info.openrocket.core.file.openrocket.savers.NoseConeSaver
+18:04:37.519 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Transition
+Looking for info.openrocket.core.file.openrocket.savers.TransitionSaver
+18:04:37.520 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Body Tube
+Looking for info.openrocket.core.file.openrocket.savers.BodyTubeSaver
+18:04:37.520 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Transition
+Looking for info.openrocket.core.file.openrocket.savers.TransitionSaver
+18:04:37.520 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Body Tube
+Looking for info.openrocket.core.file.openrocket.savers.BodyTubeSaver
+18:04:37.520 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Trapezoidal Fin Set
+Looking for info.openrocket.core.file.openrocket.savers.TrapezoidFinSetSaver
+18:04:37.520 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Stage
+Looking for info.openrocket.core.file.openrocket.savers.AxialStageSaver
+18:04:37.521 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Transition
+Looking for info.openrocket.core.file.openrocket.savers.TransitionSaver
+18:04:37.521 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Body Tube
+Looking for info.openrocket.core.file.openrocket.savers.BodyTubeSaver
+18:04:37.521 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Parachute
+Looking for info.openrocket.core.file.openrocket.savers.ParachuteSaver
+18:04:37.521 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Parachute
+Looking for info.openrocket.core.file.openrocket.savers.ParachuteSaver
+18:04:37.522 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Mass Component
+Looking for info.openrocket.core.file.openrocket.savers.MassComponentSaver
+18:04:37.522 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Bulkhead
+Looking for info.openrocket.core.file.openrocket.savers.BulkheadSaver
+18:04:37.522 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Bulkhead
+Looking for info.openrocket.core.file.openrocket.savers.BulkheadSaver
+18:04:37.522 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Inner Tube
+Looking for info.openrocket.core.file.openrocket.savers.InnerTubeSaver
+18:04:37.523 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Mass Component
+Looking for info.openrocket.core.file.openrocket.savers.MassComponentSaver
+18:04:37.523 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Tube Coupler
+Looking for info.openrocket.core.file.openrocket.savers.TubeCouplerSaver
+18:04:37.523 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Pod Set
+Looking for info.openrocket.core.file.openrocket.savers.PodSetSaver
+Looking for info.openrocket.core.file.openrocket.savers.ComponentAssemblySaver
+18:04:37.523 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Nose Cone
+Looking for info.openrocket.core.file.openrocket.savers.NoseConeSaver
+18:04:37.523 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Nose Cone
+Looking for info.openrocket.core.file.openrocket.savers.NoseConeSaver
+18:04:37.523 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Transition
+Looking for info.openrocket.core.file.openrocket.savers.TransitionSaver
+18:04:37.523 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Body Tube
+Looking for info.openrocket.core.file.openrocket.savers.BodyTubeSaver
+18:04:37.523 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Transition
+Looking for info.openrocket.core.file.openrocket.savers.TransitionSaver
+18:04:37.524 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Body Tube
+Looking for info.openrocket.core.file.openrocket.savers.BodyTubeSaver
+18:04:37.524 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Trapezoidal Fin Set
+Looking for info.openrocket.core.file.openrocket.savers.TrapezoidFinSetSaver
+18:04:37.524 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Transition
+Looking for info.openrocket.core.file.openrocket.savers.TransitionSaver
+18:04:49.301 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving Photo Settings
+18:04:49.301 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving Document Preferences
+18:04:49.301 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Writing complete, flushing buffers
+DONE wind_30_fts_parachute_off points=52589 landing=131.470000 s apogee=17085.031214 m
+18:04:49.303 [main] INFO info.openrocket.core.file.openrocket.importt.OpenRocketLoader -- Loading .ork file
+18:04:49.310 [main] DEBUG info.openrocket.core.file.DatabaseMotorFinder -- type null, manufacturer MITRT_Iris_1, designation N3842, diameter NaN, length NaN, digest b4f5e1da1fffc83ce91a3cc3210fb1e7, warnings Messages[]
+18:04:49.310 [main] DEBUG info.openrocket.core.file.DatabaseMotorFinder -- motor is N3842
+18:04:49.322 [main] DEBUG info.openrocket.core.file.DatabaseMotorFinder -- type null, manufacturer MITRT_Iris_1a, designation O5559, diameter NaN, length NaN, digest b638b242d44557f3bccc925a1d4fcd59, warnings Messages[]
+18:04:49.322 [main] DEBUG info.openrocket.core.file.DatabaseMotorFinder -- motor is O5559
+18:04:49.326 [main] INFO info.openrocket.core.file.openrocket.importt.OpenRocketLoader -- Loading done
+wind_30_fts_parachute_on RECOVERY S_Drogue D=0.914400 m Cd=0.500000 Apogee + 1.5s
+wind_30_fts_parachute_on RECOVERY S_MainParachute D=2.438400 m Cd=1.500000 Specific altitude during descent 457
+RUN wind_30_fts_parachute_on timestep=0.050000 maxTime=1200.000000 finiteWing=false
+18:04:49.326 [main] INFO info.openrocket.core.document.Simulation -- Simulation: calling simulator
+[JAVA] Calling Simulator
+[JAVA] Simulator Init
+18:04:49.327 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- !! WARNING !! 
+THIS IS THE CUSTOM SIMULATION ENGINE
+IT MOST DEFINITELY HAS BUGS
+BEWARE
+18:04:49.327 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- >>Starting simulation of branch: Sustainer
+[JAVA] Confirmed start of simulation.
+18:04:49.329 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- Queueing Ignition Event for:                B_FinCan/0d3f6181 / O5559 - Armed @: 0.0
+18:04:49.330 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine --   Igniting motor:                B_FinCan/0d3f6181 / O5559 - Armed @0.0
+18:04:50.762 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- Queueing Ignition Event for:                S_FinCan/63fb0528 / N3842 - Armed @: 15.21
+18:04:50.763 [main] DEBUG info.openrocket.core.simulation.ModifiedEventSimulationEngine --  detected Motor Burnout for motor O5559@ 7.21  on stage 1: Booster
+18:04:51.747 [main] DEBUG info.openrocket.core.simulation.ModifiedEventSimulationEngine -- separating at stage 1
+18:04:51.772 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- ==>> @ 12.2100; from Branch: Sustainer ---- Branching: Booster ---- 
+
+18:04:52.134 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine --   Igniting motor:                S_FinCan/63fb0528 / N3842 - Armed @15.21
+18:04:52.569 [main] DEBUG info.openrocket.core.simulation.ModifiedEventSimulationEngine --  detected Motor Burnout for motor N3842@ 18.630000000000003  on stage 0: Sustainer
+18:04:58.293 [main] DEBUG info.openrocket.core.simulation.ModifiedEventSimulationEngine -- deployed recovery devices: 1
+18:04:58.315 [main] DEBUG info.openrocket.core.simulation.ModifiedEventSimulationEngine -- deployed recovery devices: 2
+[JAVA] Ended Simulation.                           
+18:04:58.321 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- <<Finished simulating branch: Sustainer    curTime:414.3886573388535    finTime:414.3886573388535
+18:04:58.321 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- !! WARNING !! 
+THIS IS THE CUSTOM SIMULATION ENGINE
+IT MOST DEFINITELY HAS BUGS
+BEWARE
+18:04:58.321 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- >>Starting simulation of branch: Booster
+[JAVA] Confirmed start of simulation.
+[JAVA] Ended Simulation.                           
+18:05:23.477 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- <<Finished simulating branch: Booster    curTime:202.52749999985235    finTime:202.52749999985235
+18:05:23.477 [main] INFO info.openrocket.core.simulation.ModifiedEventSimulationEngine -- Warnings at the end of simulation:  Messages[Body calculations may not be entirely accurate at supersonic speeds.,Recovery device deployment at high speed (59.6 m/s):  "S_Drogue",Recovery device deployment at high speed (38.6 m/s):  "S_MainParachute",Open forward airframe (diameter > 0):  "B_Boattail"]
+18:05:23.478 [main] DEBUG info.openrocket.core.simulation.FlightData -- Computed flight values: maxAltitude=17085.031214345578 maxVelocity=596.9285019367381 maxAcceleration=166.5423634810475 maxMachNumber=1.8888198483747478 timeToApogee=63.43499999997825 flightTime=414.3886573388535 groundHitVelocity=11.982148709339857 launchRodVelocity=14.465205957894293 optimumDelay=44.854999999978205
+Simulation: returning from simulator, simulation took 34s
+18:05:24.646 [main] INFO info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving .ork file
+18:05:24.646 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Storing file version 1.10
+18:05:24.647 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Rocket
+Looking for info.openrocket.core.file.openrocket.savers.RocketSaver
+18:05:24.647 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Stage
+Looking for info.openrocket.core.file.openrocket.savers.AxialStageSaver
+18:05:24.647 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Nose Cone
+Looking for info.openrocket.core.file.openrocket.savers.NoseConeSaver
+18:05:24.647 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Mass Component
+Looking for info.openrocket.core.file.openrocket.savers.MassComponentSaver
+18:05:24.647 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Bulkhead
+Looking for info.openrocket.core.file.openrocket.savers.BulkheadSaver
+18:05:24.647 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Body Tube
+Looking for info.openrocket.core.file.openrocket.savers.BodyTubeSaver
+18:05:24.648 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Parachute
+Looking for info.openrocket.core.file.openrocket.savers.ParachuteSaver
+18:05:24.648 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Parachute
+Looking for info.openrocket.core.file.openrocket.savers.ParachuteSaver
+18:05:24.648 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Mass Component
+Looking for info.openrocket.core.file.openrocket.savers.MassComponentSaver
+18:05:24.648 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Bulkhead
+Looking for info.openrocket.core.file.openrocket.savers.BulkheadSaver
+18:05:24.648 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Bulkhead
+Looking for info.openrocket.core.file.openrocket.savers.BulkheadSaver
+18:05:24.649 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Inner Tube
+Looking for info.openrocket.core.file.openrocket.savers.InnerTubeSaver
+18:05:24.649 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Mass Component
+Looking for info.openrocket.core.file.openrocket.savers.MassComponentSaver
+18:05:24.649 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Tube Coupler
+Looking for info.openrocket.core.file.openrocket.savers.TubeCouplerSaver
+18:05:24.649 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Pod Set
+Looking for info.openrocket.core.file.openrocket.savers.PodSetSaver
+Looking for info.openrocket.core.file.openrocket.savers.ComponentAssemblySaver
+18:05:24.649 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Nose Cone
+Looking for info.openrocket.core.file.openrocket.savers.NoseConeSaver
+18:05:24.649 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Nose Cone
+Looking for info.openrocket.core.file.openrocket.savers.NoseConeSaver
+18:05:24.649 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Transition
+Looking for info.openrocket.core.file.openrocket.savers.TransitionSaver
+18:05:24.649 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Body Tube
+Looking for info.openrocket.core.file.openrocket.savers.BodyTubeSaver
+18:05:24.650 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Transition
+Looking for info.openrocket.core.file.openrocket.savers.TransitionSaver
+18:05:24.650 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Body Tube
+Looking for info.openrocket.core.file.openrocket.savers.BodyTubeSaver
+18:05:24.650 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Trapezoidal Fin Set
+Looking for info.openrocket.core.file.openrocket.savers.TrapezoidFinSetSaver
+18:05:24.650 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Stage
+Looking for info.openrocket.core.file.openrocket.savers.AxialStageSaver
+18:05:24.650 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Transition
+Looking for info.openrocket.core.file.openrocket.savers.TransitionSaver
+18:05:24.650 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Body Tube
+Looking for info.openrocket.core.file.openrocket.savers.BodyTubeSaver
+18:05:24.650 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Parachute
+Looking for info.openrocket.core.file.openrocket.savers.ParachuteSaver
+18:05:24.651 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Parachute
+Looking for info.openrocket.core.file.openrocket.savers.ParachuteSaver
+18:05:24.651 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Mass Component
+Looking for info.openrocket.core.file.openrocket.savers.MassComponentSaver
+18:05:24.651 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Bulkhead
+Looking for info.openrocket.core.file.openrocket.savers.BulkheadSaver
+18:05:24.651 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Bulkhead
+Looking for info.openrocket.core.file.openrocket.savers.BulkheadSaver
+18:05:24.652 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Inner Tube
+Looking for info.openrocket.core.file.openrocket.savers.InnerTubeSaver
+18:05:24.652 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Mass Component
+Looking for info.openrocket.core.file.openrocket.savers.MassComponentSaver
+18:05:24.652 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Tube Coupler
+Looking for info.openrocket.core.file.openrocket.savers.TubeCouplerSaver
+18:05:24.652 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Pod Set
+Looking for info.openrocket.core.file.openrocket.savers.PodSetSaver
+Looking for info.openrocket.core.file.openrocket.savers.ComponentAssemblySaver
+18:05:24.652 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Nose Cone
+Looking for info.openrocket.core.file.openrocket.savers.NoseConeSaver
+18:05:24.652 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Nose Cone
+Looking for info.openrocket.core.file.openrocket.savers.NoseConeSaver
+18:05:24.652 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Transition
+Looking for info.openrocket.core.file.openrocket.savers.TransitionSaver
+18:05:24.652 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Body Tube
+Looking for info.openrocket.core.file.openrocket.savers.BodyTubeSaver
+18:05:24.653 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Transition
+Looking for info.openrocket.core.file.openrocket.savers.TransitionSaver
+18:05:24.653 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Body Tube
+Looking for info.openrocket.core.file.openrocket.savers.BodyTubeSaver
+18:05:24.653 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Trapezoidal Fin Set
+Looking for info.openrocket.core.file.openrocket.savers.TrapezoidFinSetSaver
+18:05:24.653 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving component Transition
+Looking for info.openrocket.core.file.openrocket.savers.TransitionSaver
+18:05:33.967 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving Photo Settings
+18:05:33.967 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Saving Document Preferences
+18:05:33.967 [main] DEBUG info.openrocket.core.file.openrocket.OpenRocketSaver -- Writing complete, flushing buffers
+DONE wind_30_fts_parachute_on points=26810 landing=414.388657 s apogee=17085.031214 m

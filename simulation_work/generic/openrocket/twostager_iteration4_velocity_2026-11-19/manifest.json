@@ -1,0 +1,146 @@
+{
+  "source_path": "/Users/mdn/Developer/MIT-RT-26_27-Work/simulation_work/generic/openrocket/OpenRocket2026/2627_official/20267.twostager.iteration4.ork",
+  "source_sha256": "1ba2f57c5c23f49318d08272d60a21df8cbc93155329719eb3c2d95ecbf0b104",
+  "configuration_id": "f16f576f-50e8-49de-90cd-078b40e61618",
+  "source_simulation": "Simulation 4",
+  "engine_path": "/Users/mdn/Developer/ActiveControl_MIT_RktTeam/clone/openrocket/build/libs/OpenRocket-MIT-v6.6.jar",
+  "engine_sha256": "6f62f0685259e9695586cf0b19e7872703f0b6db08bdfcb384a0e6224f848088",
+  "input_sha256": {
+    "20267.twostager.iteration4.ork": "1ba2f57c5c23f49318d08272d60a21df8cbc93155329719eb3c2d95ecbf0b104",
+    "O_booster_1_CF.eng": "217403f26843fc1bccfc6a3d2feb2852e1eea454f4bf4684ebb1ec73211f1b9c",
+    "current_configuration.ork": "a969a63babf83b6312c77df84855650259a65dfa4324a6da575b5d99760e54dd",
+    "N_sustainer_1.eng": "19090728e3de4fdc901e01e76986ad4ae67be87c715f3867856bf5611dc637de"
+  },
+  "preparation": "Retain current flight configuration and Simulation 4; remove other configuration references, other simulations and cached results. Geometry and mass properties preserved.",
+  "cases": [
+    {
+      "id": "wind_00_fts_parachute_off",
+      "wind_fts": 0,
+      "parachute": "off"
+    },
+    {
+      "id": "wind_00_fts_parachute_on",
+      "wind_fts": 0,
+      "parachute": "on"
+    },
+    {
+      "id": "wind_30_fts_parachute_off",
+      "wind_fts": 30,
+      "parachute": "off"
+    },
+    {
+      "id": "wind_30_fts_parachute_on",
+      "wind_fts": 30,
+      "parachute": "on"
+    }
+  ],
+  "engine": "OpenRocket MIT v6.6, native ModifiedEventSimulationEngine / native flight and recovery steppers",
+  "aerodynamics": "Extended Barrowman (source default; finite-wing option disabled)",
+  "launch": {
+    "guide_length_m": 1.0,
+    "angle_from_vertical_deg": 0.0,
+    "latitude_deg": 28.61,
+    "longitude_deg": -80.6,
+    "altitude_msl_m": 0,
+    "atmosphere": "ISA",
+    "geodetic": "spherical (includes Coriolis)"
+  },
+  "motors": {
+    "booster": {
+      "designation": "O5559",
+      "manufacturer": "MITRT_Iris_1a",
+      "file": "O_booster_1_CF.eng",
+      "digest": "b638b242d44557f3bccc925a1d4fcd59"
+    },
+    "sustainer": {
+      "designation": "N3842",
+      "manufacturer": "MITRT_Iris_1",
+      "file": "N_sustainer_1.eng",
+      "digest": "b4f5e1da1fffc83ce91a3cc3210fb1e7"
+    }
+  },
+  "staging": {
+    "booster_separation": "booster burnout + 5 s",
+    "sustainer_ignition": "booster burnout + 8 s"
+  },
+  "wind": {
+    "speeds_mps": [
+      0,
+      9.144
+    ],
+    "speeds_fts": [
+      0,
+      30
+    ],
+    "direction": "from east, blowing west; OpenRocket direction pi/2 rad (the solver adds this +East wind-model vector to ground velocity to form air-relative velocity)",
+    "vertical_component_mps": 0,
+    "turbulence_standard_deviation_mps": 0,
+    "altitude_variation": "none",
+    "scope": "specified high-wind sensitivity case; no gust/shear/azimuth/launch-tilt uncertainty search"
+  },
+  "recovery": {
+    "toggle": "only sustainer parachute deployment; retain physical components and mass in all cases",
+    "drogue": {
+      "diameter_in": 36,
+      "cd": 0.5,
+      "deploy": "apogee event + 1.5 s"
+    },
+    "main": {
+      "diameter_in": 96,
+      "cd": 1.5,
+      "deploy": "descending through 1500 ft AGL, zero delay"
+    },
+    "booster": "preserved with its two parachutes disabled as in the source current configuration"
+  },
+  "numerics": {
+    "requested_maximum_time_step_s": 0.05,
+    "simulation_time_limit_s": 1200,
+    "seed": 12345,
+    "ensemble_enabled": false,
+    "output": "all native recorded samples; no interpolation, smoothing, or added post-impact zero values"
+  },
+  "velocity_definition": {
+    "total": "sqrt(vEast^2 + vNorth^2 + vUp^2), ground-relative",
+    "lateral": "sqrt(vEast^2 + vNorth^2), ground-relative horizontal magnitude",
+    "vertical": "vUp, signed positive upward",
+    "units": "both m/s and ft/s, exactly 1 ft = 0.3048 m"
+  },
+  "plotting": {
+    "backend": "Matplotlib PGF",
+    "text_usetex": true,
+    "engine": "pdfLaTeX",
+    "fonts": "Latin Modern, matching ActiveControl/doc/main/preamble.tex and openrocket_CP/docs/writeup/supersonic-cp-calibration.tex",
+    "png": "rasterized from corresponding PDF with pdftoppm at 160 dpi"
+  },
+  "java_version": "openjdk version \"17.0.21\" 2026-10-20\nOpenJDK Runtime Environment Temurin-17.0.21+9 (build 17.0.21+9)\nOpenJDK 64-Bit Server VM Temurin-17.0.21+9 (build 17.0.21+9, mixed mode, sharing)",
+  "verification": {
+    "numerical_checks": "results/verification.json",
+    "saved_ork_settings_verified": true,
+    "final_pngs_visually_reviewed": true
+  },
+  "outputs_sha256": {
+    "results/all_four_cases.csv": "0ef9113b0afe8c6eb085cdd46e692f8080595726759e11cf4d1876a1dc4aa2de",
+    "results/events.csv": "e96bad19796590774239d271750711a971454109e7cb55ffc8e57faad08a8197",
+    "results/native_summary.csv": "2a6d1c8a508b94205c4a05e19c46f107ab3cfdc1e3f0955ff990dcca0c7b4ad0",
+    "results/summary.csv": "e10dfbad74d2c385c57fea3adace2e7a4faa1a7c196fe7981c84c43f72c57e12",
+    "results/verification.json": "f75fae27eea7d23e88860319fb9882b340b45ce586a2fe43694325623fb23ee5",
+    "results/warnings.txt": "cbe96252be1cb337ffe6247c162a7a895840356b97a260557f729b0b5f36c279",
+    "results/wind_00_fts_parachute_off.csv": "4934ab71413dde584feba1d5c1c2406c97a1658072f4c98baa22b52545870409",
+    "results/wind_00_fts_parachute_off.ork": "21835e442e5b3776e74af63c23148022e90814461d92a69f736a7208cc5e9032",
+    "results/wind_00_fts_parachute_on.csv": "128e82c7c96f32adaaff6b8df4f882c8422d32991990d97ce59bc24d4f00dd78",
+    "results/wind_00_fts_parachute_on.ork": "2b9da302f383baa512181d2562e2673fed1021515d4ca4c445d7b89629748e76",
+    "results/wind_30_fts_parachute_off.csv": "ef605f3658b8cd9bed7582e381abb4bd5aff051833091d45583906dc5bab97c3",
+    "results/wind_30_fts_parachute_off.ork": "73384329b57192603ab4cce987599464185c60fb06919501e90afbf2bf6068dc",
+    "results/wind_30_fts_parachute_on.csv": "5130aec49001bccf97c7a9b03a424139df6bbec68e1e8d6f5921b9aae8971d86",
+    "results/wind_30_fts_parachute_on.ork": "b428ce16a2273b2ba49a3eaf877fe818388933d0415cd9d691ea0a3e1fb7e462",
+    "plots/lateral_velocity_30fts.pdf": "f73c8544af837b433c311c9077855b1577493693fe2d3aa0e191700d47f68b2e",
+    "plots/lateral_velocity_30fts.pgf": "86ebb9a17b00c590b4331efd6509da15f081d927517aaebbe61b21fb5fb2ca40",
+    "plots/lateral_velocity_30fts.png": "1452aac6265349c65bcacf6ff0f4edb07a68195b831ce86fdd4a037c6468d630",
+    "plots/sustainer_velocity_profiles.pdf": "dd06d4999d80854a435aefaa9dff551a1e4b64fa074b3840321c1f71153eeaa4",
+    "plots/sustainer_velocity_profiles.pgf": "deda11052eb51e3313025b87a3aabad45df08971761c1b9811de2b0e1ba0a843",
+    "plots/sustainer_velocity_profiles.png": "edace07c195a36f05429a979533d83979b19afad351b107be712b9cceefddd0e",
+    "source/VelocityCases.java": "fbf63b4caacc0850a87e5c36f6f4ae8d395f20074ce5b56139a94ad358d96463",
+    "source/plot_and_validate.py": "5ad2ef3303399df681e4ce51f59d7feaba7530b9ebb54ab59e53ca962b412944",
+    "source/rerun.sh": "e3cf25697f3a5647f080ae66cea967609155677f3edc16af66efaa3255d9d2ab"
+  }
+}
