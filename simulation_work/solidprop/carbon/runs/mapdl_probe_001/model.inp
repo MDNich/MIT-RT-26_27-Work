@@ -1,0 +1,84 @@
+/BATCH
+/TITLE,Carbon workflow preflight - synthetic thermal benchmark and reference mesh
+! SI: metre, kg, s, W, degC. Synthetic k=1 W/(m K).
+! This verifies the native path. It is NOT a motor heating simulation.
+/PREP7
+ET,1,55
+KEYOPT,1,3,1
+MP,KXX,1,1
+MP,KYY,1,1
+nr=32
+ri=0.0650875
+ro=0.0714375
+alen=0.001
+*DO,j,0,1
+  *DO,i,0,nr
+    nid=1+i+j*(nr+1)
+    N,nid,ri+(ro-ri)*i/nr,j*alen,0
+  *ENDDO
+*ENDDO
+*DO,i,1,nr
+  E,i,i+1,i+nr+2,i+nr+1
+*ENDDO
+D,1,TEMP,100
+D,nr+2,TEMP,100
+D,nr+1,TEMP,20
+D,2*(nr+1),TEMP,20
+FINISH
+/SOLU
+ANTYPE,STATIC
+OUTRES,ALL,ALL
+SOLVE
+FINISH
+/POST1
+SET,LAST
+*GET,tmid,NODE,nr/2+1,TEMP
+*GET,q1,NODE,1,RF,HEAT
+*GET,q2,NODE,nr+2,RF,HEAT
+*GET,q3,NODE,nr+1,RF,HEAT
+*GET,q4,NODE,2*(nr+1),RF,HEAT
+qin=q1+q2
+qout=q3+q4
+*CFOPEN,thermal_check,csv
+*VWRITE,tmid,qin,qout
+(3(E24.16,','))
+*CFCLOS
+FINISH
+! Produce a standalone base-surface mesh at the verified liner OD.
+! Temporary isotropic section is for file import only, not a CF layup.
+/CLEAR,NOSTART
+/PREP7
+ET,1,181
+MP,EX,1,1E9
+MP,PRXY,1,0.3
+SECTYPE,1,SHELL
+SECDATA,0.001,1,0,3
+SECOFFSET,BOT
+nc=36
+na=16
+rad=0.0714375
+len=1.2192
+pi=ACOS(-1)
+*DO,i,0,na
+  *DO,j,0,nc-1
+    nid=1+i*nc+j
+    theta=2*pi*j/nc
+    N,nid,rad*COS(theta),len*i/na,rad*SIN(theta)
+  *ENDDO
+*ENDDO
+*DO,i,0,na-1
+  *DO,j,0,nc-1
+    jj=MOD(j+1,nc)
+    E,1+i*nc+j,1+(i+1)*nc+j,1+(i+1)*nc+jj,1+i*nc+jj
+  *ENDDO
+*ENDDO
+CM,BOOSTER_REFERENCE,ELEM
+CDWRITE,DB,booster_reference,cdb
+*GET,nn,NODE,0,COUNT
+*GET,ne,ELEM,0,COUNT
+*CFOPEN,mesh_check,csv
+*VWRITE,nn,ne
+(2(E24.16,','))
+*CFCLOS
+FINISH
+/EXIT,NOSAVE

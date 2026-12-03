@@ -2,7 +2,9 @@
 
 Study requested on 3 December 2026: [CFRP case FEA](https://github.com/MDNich/MIT-RT-Simulation-Requests/issues/13). Start with the booster using ANSYS Composite PrepPost (ACP), structural analysis and transient thermal analysis. All durable study work belongs here. The former Iris and power-board campaigns remain closed.
 
-**Status: input audit and native-runtime checks in progress. No minimum layer count, failure pressure or thermal lifetime has been established.**
+**Status: geometry and native workflow checks passed; design analysis awaits missing inputs. No minimum layer count, failure pressure or thermal lifetime has been established.**
+
+Read the [LaTeX input audit and workflow verification](docs/input-audit.pdf) ([editable source](docs/input-audit.tex)). ACP successfully imported and saved the booster reference mesh with explicit MKS units. Native MAPDL steady conduction agrees with an analytical benchmark; this uses synthetic properties and is not a firing simulation. [Audited records](validation/native_preflight.json) distinguish these checks from design results.
 
 ## Confirmed inputs
 
@@ -38,3 +40,15 @@ python model/audit_geometry.py
 `model/guest_command.py` accepts PowerShell on stdin and targets the existing `Windows 11 (1)` ANSYS VM. It does not launch a solver by itself. A timeout requires process reconciliation before retrying.
 
 Native launch details and current process state belong in `OPERATIONS.md`; receipts and retained result extracts belong in `validation` and `runs`. Local transient files are ignored under `.runtime`. Reports will retain editable LaTeX and compile to PDF; plots will use Matplotlib's PGF/pdfLaTeX backend. Only scoped, checked milestones are committed and pushed to `main`.
+
+To recheck the retained native results and rebuild the input audit:
+
+```bash
+python3 model/audit_preflight.py
+PATH=/Library/TeX/texbin:$PATH python3 model/make_input_figures.py
+cd docs
+pdflatex -interaction=nonstopmode -halt-on-error input-audit.tex
+pdflatex -interaction=nonstopmode -halt-on-error input-audit.tex
+```
+
+The current native ACP file is `runs/acp_probe_004/booster_reference.acph5`; keep its sibling `booster_reference.cdb` beside it. It contains a reference surface and axial rosette, **not a design laminate**. The native launchers use immutable run IDs and refuse an existing run folder or an already active native process. Before any rerun, read the operations record; these are completed verification jobs, not a queued production campaign.

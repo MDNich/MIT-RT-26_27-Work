@@ -17,7 +17,8 @@ def main():
     cmd = ['prlctl', 'exec', 'Windows 11 (1)']
     if args.current_user:
         cmd.append('--current-user')
-    cmd += ['powershell.exe', '-NoProfile', '-NonInteractive', '-EncodedCommand',
+    # Process-local policy for the user's study scripts; no system policy edit.
+    cmd += ['powershell.exe', '-NoProfile', '-NonInteractive', '-ExecutionPolicy', 'Bypass', '-EncodedCommand',
             base64.b64encode(command.encode('utf-16le')).decode('ascii')]
     try:
         result = subprocess.run(cmd, capture_output=True, timeout=args.timeout)

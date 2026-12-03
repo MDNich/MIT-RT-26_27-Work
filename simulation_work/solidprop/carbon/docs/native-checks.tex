@@ -1,0 +1,25 @@
+ANSYS Mechanical APDL 2026 R1.02 solved a synthetic steady conduction
+benchmark using the booster liner radii, a \SI{1}{mm} axial slice,
+$k=\SI{1}{W/(m.K)}$, and inner/outer temperatures of
+\SI{100}{\celsius}/\SI{20}{\celsius}. These are verification inputs, not the
+phenolic properties or firing boundary conditions. With 32 radial elements,
+the native midpoint temperature is \SI{59.07}{\celsius} and heat flow is
+\SI{5.400}{W}. They agree with
+\[
+T(r)=T_i+(T_o-T_i)\frac{\ln(r/r_i)}{\ln(r_o/r_i)},\qquad
+Q=\frac{2\pi kL(T_i-T_o)}{\ln(r_o/r_i)}
+\]
+to better than 0.01\%, and the heat reactions balance. This checks the solver
+and units; it does not validate transient heating, ablation or damage.
+
+ACP 26.1 obtained a licence, imported the native reference CDB, and saved an
+editable ACP reference project. The accepted import explicitly uses
+MKS units. All 612 nodes and 576 shell elements are retained; dimensions and
+outward surface normals pass independent checks. An axial reference rosette
+is defined. No design plies or material allowables have been assigned.
+
+The MAPDL CDB export retains one attribute warning. The thermal solve has
+zero errors, and the imported reference mesh passed the checks above. The
+temporary isotropic section is deliberately excluded from ACP. Earlier
+failed script probes and the initially undefined-unit import are retained
+as superseded records, not counted as accepted models.

@@ -1,0 +1,60 @@
+{
+  "status": "native workflow checks passed; production analysis awaits inputs",
+  "native_release": "ANSYS 2026 R1.02 / ACP 26.1",
+  "thermal": {
+    "run_id": "mapdl_probe_002",
+    "evidence_class": "native benchmark with independent analytical check",
+    "scope": "synthetic steady annular conduction; not a motor transient",
+    "conductivity_W_mK": 1,
+    "inner_temperature_C": 100,
+    "outer_temperature_C": 20,
+    "axial_length_m": 0.001,
+    "radial_elements": 32,
+    "native_midpoint_C": 59.06943301579508,
+    "analytic_midpoint_C": 59.06943170256653,
+    "absolute_temperature_error_K": 1.3132285445749403e-06,
+    "native_heat_in_W": 5.399644380941448,
+    "analytic_heat_in_W": 5.399640564721968,
+    "relative_heat_error": 7.067543541516841e-07,
+    "relative_heat_imbalance": 1.760024998004474e-14,
+    "passed": true
+  },
+  "acp": {
+    "run_id": "acp_probe_004",
+    "evidence_class": "native preprocessing",
+    "unit_system": "UnitSystem( type=mks )",
+    "nodes": 612,
+    "elements": 576,
+    "minimum_outward_normal_dot_radial": 0.9999999999999999,
+    "has_design_layup": false,
+    "passed": true
+  },
+  "limitations": [
+    "No pressure/damage solve or actual transient heating history.",
+    "CDWRITE retains one attribute warning. Thermal solution has zero errors; imported reference nodes, elements, units, dimensions and normals pass. Dummy isotropic material/section deliberately excluded from ACP.",
+    "No composite layer thickness, cohesive calibration or production mesh/increment convergence established."
+  ],
+  "evidence_sha256": {
+    "runs/mapdl_probe_002/booster_reference.cdb": "b507ab8cf4070ad1ea953549e041e7f03bc3033520bd4989caf62eaf9040c7b1",
+    "runs/mapdl_probe_002/launch.json": "5a9edb5dd1b20e3652fc471204d63ae3f929bb54786d6fe0d46194f930c70d9c",
+    "runs/mapdl_probe_002/mesh_check.csv": "07b3b751a3f8c71bf01021697ddbd3595bd8c2466b4320c90eb229ea8701b99a",
+    "runs/mapdl_probe_002/model.inp": "fff8ff155107420c94a198aea1bc1c1dc1918d5427a56683b7389122d5cfdfcb",
+    "runs/mapdl_probe_002/probe.err": "def097ff2576962b688db859c4c4afb9df507b7a053f8c04442e976baf703006",
+    "runs/mapdl_probe_002/probe.log": "6ad199da4ee75371ab0890e098c320ff66ea41bfbe8a7f41e820de3845dbc142",
+    "runs/mapdl_probe_002/probe.out": "929903d6fd74cb6346564770ac45f5966d70e8c09d591848d17814ca77443bf3",
+    "runs/mapdl_probe_002/probe.rth": "ba693858f6bd31d04a068ec74145eff6a331abeb107046db93ec8905d8f3d5ce",
+    "runs/mapdl_probe_002/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs/mapdl_probe_002/stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs/mapdl_probe_002/terminal.json": "cda0b37ec5a0919003239cb87500604ab19a3a2a01e2234546ca19e828cf9bab",
+    "runs/mapdl_probe_002/thermal_check.csv": "72f584186bd42a4c688fd61ca2daea2059889d0d8374371a7b65b3018ad5ac54",
+    "runs/acp_probe_004/acp.log": "44c1f73e543483ad32b8128939d17763c38fda2d31dac80ee230c2d8dae41913",
+    "runs/acp_probe_004/acp_runtime_receipt.json": "4f38092f076848a2f9c08371d2fc17a60e4c37cb03576e47d52545bd8c258687",
+    "runs/acp_probe_004/booster_reference.acph5": "8a9bb65bfbea28227141ca019ec3988c6f97df74d9106895c182591d7976c6da",
+    "runs/acp_probe_004/booster_reference.cdb": "b507ab8cf4070ad1ea953549e041e7f03bc3033520bd4989caf62eaf9040c7b1",
+    "runs/acp_probe_004/launch.json": "616141fdad47fc82721ff3b672d7f72a2d0e873af35fbb35a52559cb1af230dc",
+    "runs/acp_probe_004/probe.py": "cb61da127ae757a683dc1457a9ecac25d4d56d5a75ca0ae24ba931681f8cc05d",
+    "runs/acp_probe_004/stderr.txt": "1b8c33e126bc9e4fd850fa5f6725091d781a04adbc35989c9236737f7cfd4a9b",
+    "runs/acp_probe_004/stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs/acp_probe_004/terminal.json": "ba1d10e87657e2f19881235dd265f76293ac13a0c38be08c35bee5e37d14cc90"
+  }
+}

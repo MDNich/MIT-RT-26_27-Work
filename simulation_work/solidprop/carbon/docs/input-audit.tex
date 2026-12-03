@@ -1,0 +1,135 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=22mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,booktabs,graphicx,amsmath,siunitx,enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\emergencystretch=2em
+\setlist{nosep,leftmargin=*}
+\title{Iris CFRP booster case\\\large Input audit and ANSYS workflow verification}
+\author{MIT Rocket Team simulation study}
+\date{3 December 2026}
+\begin{document}
+\begin{center}
+{\Large\bfseries Iris CFRP booster case}\\[4pt]
+{\large Input audit and ANSYS workflow verification}\\[5pt]
+MIT Rocket Team simulation study \quad 3 December 2026
+\end{center}
+\noindent\textbf{Status: preparation milestone, not a case qualification.}
+The supplied geometry has been audited and the native ANSYS thermal and ACP
+execution paths have been exercised. A minimum winding-layer count, debonding
+pressure and motor temperature history have not been calculated. The design
+analysis needs the manufactured layer thickness, end-fitting geometry, loading
+history and appropriate interface data.
+
+\section*{1. Requested model and confirmed geometry}
+Issue~13 requests an assessment of interlaminar separation and the two distinct
+hardware bond failures: separation between carbon fibre and epoxy, and separation
+between epoxy and aluminium. The booster is the first case. Its supplied operating
+pressure is \SI{850}{psi} (about \SI{5.86}{MPa}), winding directions are
+$\pm54.73^\circ$ from the axis, and fibre volume fraction is 0.66.
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+STEP body & Length (mm) & Bore diameter (mm) & Outside diameter (mm)\\
+\midrule
+Booster phenolic liner & 1219.2 & 130.175 & 142.875\\
+Sustainer phenolic liner & 1219.2 & 85.738 & 95.250\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Both supplied files import as one annular solid. Explicit inch-to-mm import and
+an independent annular-volume calculation agree. The booster liner is
+\SI{6.35}{mm} thick. Its outside diameter matches the stated composite inside
+diameter of \SI{5.625}{in}. Neither file contains the composite wall or aluminium
+hardware. The native reference mesh lies at this liner outer surface; it is a
+preprocessing mesh, not a converged structural model.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=\linewidth]{figures/input_audit.pdf}
+\caption{Left: audited booster liner. Right: published MAX HTE shear-test
+values, not predicted joint strengths or calibrated cohesive-law parameters.}
+\end{figure}
+
+\clearpage
+\section*{2. Material evidence and missing data}
+Toray's fibre modulus is \SI{294}{GPa}, fibre density is
+\SI{1800}{kg/m^3}, and the 24K tow linear density is
+\SI{1030}{g/km}. These do not determine cured tow thickness without its spread
+width, coverage and compaction. A manufactured layer is a forward/back winding
+pair; treating that interwoven pair as two ideal plies is an explicit modelling
+approximation, not a measured layer thickness.
+
+The laminate properties on the Toray sheet were measured with \#2592 epoxy.
+They must not be assigned directly to the proposed MAX HTE laminate. Likewise,
+the MAX HTE sheet's tensile-shear test results and fibreglass peel result are not
+independent values of local interface traction and fracture energy. Its quoted
+\SI{205}{\celsius} glass-transition temperature is not an allowable operating
+temperature or a universal failure threshold. The sheet's mechanical tests used
+3~h at \SI{25}{\celsius} followed by 2~h at \SI{155}{\celsius}; the actual cure
+cycle must be established.
+
+\begin{center}
+\begin{tabular}{p{.34\linewidth}p{.59\linewidth}}
+\toprule
+Required input & Why it controls the answer\\
+\midrule
+Cured pair thickness and coverage & Converts total wall thickness to manufactured layers.\\[3pt]
+Fitting CAD, alloy, overlap and bondline & Defines edge stresses, peel and shear transfer.\\[3pt]
+Seal diameter and load path & Determines closure force and how it reaches the laminate.\\[3pt]
+Heating and pressure histories & Defines simultaneous thermal and mechanical loading.\\[3pt]
+Laminate and interface data versus temperature & Defines stiffness, damage initiation and growth for the three distinct interfaces.\\[3pt]
+Design factor and acceptance definition & Distinguishes onset of damage from required pressure containment.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{3. Model route and acceptance}
+ACP will define the helical directions and layer sequence and export a layered
+solid model with interlaminar interfaces. The fitting bond needs separate
+interfaces for CF/epoxy and epoxy/aluminium. A thermal model will provide the
+temperature field to structural analyses. Missing thermal boundary conditions
+cannot be replaced by the earlier Iris exploratory heating scenarios without
+explicitly identifying that assumption.
+
+The intact pressure-cylinder solution provides an independent equilibrium and
+stiffness check. It cannot validate debonding. Cohesive models require their own
+traction--separation and energy checks, followed by mesh and increment checks.
+Damage initiation, numerical nonconvergence, material-range exceedance and loss
+of containment must be reported separately. No uncalibrated cohesive model will
+be used to declare a validated minimum layer count.
+
+\clearpage
+\section*{4. Native workflow checks}
+\input{native-checks.tex}
+
+\section*{5. Sources and reproducibility}
+The original STEP files and issue attachments are retained in
+\texttt{inputs}; their byte identities are recorded in
+\path{validation/input_manifest.json}. The material-source audit is in
+\path{configs/material_source_audit.json}. Native run inputs, logs, receipts,
+reference CDB and ACP project are retained under \texttt{runs}. Failed startup
+probes remain separately labelled. No former study result has been replaced.
+
+\begin{enumerate}
+\item \href{https://github.com/MDNich/MIT-RT-Simulation-Requests/issues/13}{MIT Rocket Team request 13: CFRP case FEA}, retrieved 3 December 2026.
+\item Toray Composite Materials America, \emph{TORAYCA T800S Intermediate Modulus Carbon Fiber Data Sheet}, revision 13 April 2018, supplied with the issue.
+\item \emph{MAX HTE A/B physical and mechanical properties}, supplied with the issue; date not stated.
+\item ANSYS 2026 R1, \href{https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/pdf/ACP_Users_Guide.pdf}{ACP User's Guide}, interface layers and standalone operation; \href{https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/ans_elem/Hlp_E_PLANE55.html}{PLANE55 element reference}.
+\end{enumerate}
+
+All plots use the genuine Matplotlib PGF/pdfLaTeX backend. From the study root:
+\begin{verbatim}
+PATH=/Library/TeX/texbin:$PATH python3 model/make_input_figures.py
+cd docs
+pdflatex -interaction=nonstopmode -halt-on-error input-audit.tex
+pdflatex -interaction=nonstopmode -halt-on-error input-audit.tex
+\end{verbatim}
+Required assets are this editable source, \texttt{native-checks.tex} and
+\texttt{figures/input\_audit.pdf}; regenerate the figure using Matplotlib and a
+working pdfLaTeX installation. The geometry audit additionally needs
+Gmsh/OpenCASCADE. Checks are run with \texttt{model/audit\_preflight.py}.
+\end{document}

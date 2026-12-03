@@ -1,0 +1,55 @@
+{
+  "status": "Source audit, not an approved solver material card",
+  "fibre": {
+    "name": "Toray T800SC-24K-10E",
+    "source": "inputs/sources/T800S-Data-Sheet.1.pdf",
+    "page": 1,
+    "tensile_modulus_GPa": 294,
+    "tensile_strength_MPa": 5880,
+    "density_kg_m3": 1800,
+    "linear_density_g_km": 1030,
+    "filament_diameter_um": 5,
+    "specific_heat_J_kgK": 740,
+    "thermal_conductivity_W_mK": 11.3,
+    "CTE_per_K": -4e-7,
+    "qualification": "Fibre properties. Directional and temperature coverage must be established before a laminate card is accepted."
+  },
+  "reference_laminate_not_actual_matrix": {
+    "matrix": "Toray #2592 epoxy",
+    "cure_temperature_C": 130,
+    "normalisation_fibre_volume_fraction": 0.60,
+    "longitudinal_tensile_modulus_GPa": 163,
+    "longitudinal_tensile_strength_MPa": 3290,
+    "longitudinal_compressive_strength_MPa": 1490,
+    "reported_ILSS_MPa": 87.9,
+    "reported_in_plane_shear_strength_MPa": 135,
+    "reported_transverse_tensile_strength_MPa": 79,
+    "qualification": "Reference only: not T800S/MAX HTE, not actual laminate allowables, not interface CZM parameters."
+  },
+  "matrix": {
+    "name": "MAX HTE A/B",
+    "source": "inputs/sources/MAX_HTE_AB.pdf",
+    "page": 1,
+    "reported_physical_density_g_cm3": 1.10,
+    "density_cured_state_confirmed": false,
+    "test_cure": "3 h at 25 C plus 2 h at 155 C",
+    "tensile_modulus_ksi_at_25C": 372,
+    "tensile_strength_ksi_at_25C": 11,
+    "compressive_strength_psi_at_25C": 15000,
+    "reported_Tg_C": 205,
+    "reported_tensile_shear": [
+      {"temperature_C": 25, "strength_psi": 4200},
+      {"temperature_C": 60, "strength_psi": 3300},
+      {"temperature_C": 80, "strength_psi": 2900},
+      {"temperature_C": 121, "strength_psi": 2200}
+    ],
+    "qualification": "Shear-test results are not independently calibrated local interface tractions. Tg is not an allowable service temperature or an abrupt failure criterion."
+  },
+  "required_separate_interface_models": ["ply/ply", "CF/epoxy adjacent to fitting", "epoxy/aluminium"],
+  "missing": [
+    "Actual laminate E2, E3, shear moduli, Poisson ratios, directional strengths and temperature dependence",
+    "Mode I/II fracture energies, cohesive strengths, mixed-mode law and temperature dependence for each interface",
+    "Cured ply thickness, tow spreading/coverage and void content",
+    "Matrix and phenolic thermal properties; actual laminate directional thermal data and contact conductance"
+  ]
+}
