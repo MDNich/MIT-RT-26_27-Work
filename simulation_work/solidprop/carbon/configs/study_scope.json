@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "request": "https://github.com/MDNich/MIT-RT-Simulation-Requests/issues/13",
+  "priority": "booster",
+  "requested_workflow": ["ANSYS ACP", "transient thermal", "nonlinear structural with interface damage"],
+  "evidence_status": "preparation; no design result",
+  "units": {"length": "mm", "stress": "MPa", "temperature": "degC", "time": "s"},
+  "supplied": {
+    "length_mm": 1219.2,
+    "composite_inner_diameter_mm": 142.875,
+    "operating_pressure_psi": 850,
+    "operating_pressure_MPa": 5.860543699,
+    "winding_angles_deg_from_axis": [54.73, -54.73],
+    "fibre_volume_fraction": 0.66,
+    "fibre": "Toray T800SC-24K-10E",
+    "matrix": "MAX HTE A/B",
+    "manufacturing_layer_definition": "forward/back pass pair; interwoven"
+  },
+  "unresolved": {
+    "cured_pair_thickness_mm": null,
+    "tow_width_mm": null,
+    "cure_cycle": null,
+    "void_fraction": null,
+    "aluminium_hardware_CAD": null,
+    "aluminium_alloy": null,
+    "overlap_length_mm": null,
+    "adhesive_thickness_mm": null,
+    "surface_preparation": null,
+    "effective_pressure_seal_diameter_mm": null,
+    "pressure_time_history": null,
+    "heat_flux_or_gas_film_history": null,
+    "burn_and_cooling_duration_s": null,
+    "thermal_materials_and_contacts": null,
+    "laminate_orthotropic_properties_vs_temperature": null,
+    "ply_interface_cohesive_law": null,
+    "fibre_epoxy_interface_cohesive_law": null,
+    "epoxy_aluminium_interface_cohesive_law": null,
+    "initial_defect_basis": null,
+    "design_factor_and_acceptance": null
+  },
+  "rules": [
+    "Do not substitute Toray #2592 laminate allowables for T800S/MAX HTE properties.",
+    "Do not treat resin lap-shear or peel-test values as cohesive strengths or fracture energies without calibration.",
+    "Do not equate a cylindrical membrane result with hardware debonding resistance.",
+    "Preserve native, independent and CAD-only evidence labels.",
+    "Do not restart earlier simulation queues."
+  ]
+}
