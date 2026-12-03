@@ -1,0 +1,67 @@
+data:
+  config:
+    ambPressure: 101325.0
+    burnoutThrustThres: 0.1
+    burnoutWebThres: 2.5400050800101604e-05
+    flowSeparationWarnPercent: 0.05
+    mapDim: 750
+    maxMachNumber: 0.7
+    maxMassFlux: 1406.4697609001405
+    maxPressure: 10342500.0
+    minPortThroat: 2.0
+    sepPressureRatio: 0.4
+    timestep: 0.03
+  grains:
+  - properties:
+      aftCoreDiameter: 0.027940055880111767
+      diameter: 0.08890017780035561
+      forwardCoreDiameter: 0.025400050800101603
+      inhibitedEnds: Bottom
+      length: 0.5842011684023369
+    type: Conical
+  - properties:
+      coreDiameter: 0.03429006858013717
+      diameter: 0.08890017780035561
+      finLength: 0.007620015240030481
+      finWidth: 0.005080010160020321
+      inhibitedEnds: Both
+      invertedFins: false
+      length: 0.30480060960121924
+      numFins: 3
+    type: Finocyl
+  - properties:
+      coreDiameter: 0.03429006858013717
+      diameter: 0.08890017780035561
+      finLength: 0.016510033020066043
+      finWidth: 0.005080010160020321
+      inhibitedEnds: Top
+      invertedFins: false
+      length: 0.12700025400050802
+      numFins: 6
+    type: Finocyl
+  nozzle:
+    convAngle: 60.0
+    divAngle: 15.0
+    efficiency: 0.96
+    erosionCoeff: 0.0
+    exit: 0.07620015240030481
+    slagCoeff: 0.0
+    throat: 0.027940055880111767
+    throatLength: 0.005080010160020321
+  propellant:
+    density: 1653.5971412200745
+    name: Deimos (Experiment)
+    tabs:
+    - a: 1.7485601297873542e-05
+      k: 1.216201
+      m: 23.11
+      maxPressure: 13790000.000000002
+      minPressure: 0.0
+      n: 0.39034
+      t: 2504.0
+type: !!python/object/apply:uilib.fileIO.fileTypes
+- 3
+version: !!python/tuple
+- 0
+- 6
+- 2
