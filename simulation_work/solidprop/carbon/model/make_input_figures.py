@@ -28,4 +28,8 @@ ax[1].set(xlabel=r'Temperature (${}^\circ$C)',ylabel='Reported shear strength (M
 ax[1].grid(alpha=.2)
 fig.savefig(out/'input_audit.pdf')
 fig.savefig(out/'input_audit.pgf')
+# Matplotlib includes a whitespace-only preamble comment; normalize generated
+# text without changing any drawing commands or the vector PDF.
+pgf=out/'input_audit.pgf'
+pgf.write_text('\n'.join(line.rstrip() for line in pgf.read_text().splitlines())+'\n')
 plt.close(fig)
