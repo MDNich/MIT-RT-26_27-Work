@@ -1,0 +1,142 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+\usetheme{Madrid}
+\usecolortheme{default}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,array,booktabs,graphicx,xcolor}
+\definecolor{cernblue}{HTML}{08357E}
+\definecolor{cernlightblue}{HTML}{8AAEE8}
+\definecolor{cerngreen}{HTML}{38761D}
+\definecolor{cernorange}{HTML}{FF7F0E}
+\definecolor{cernred}{HTML}{7A0101}
+\definecolor{cerngray}{HTML}{5B5B5B}
+\setbeamercolor{structure}{fg=cernblue}
+\setbeamercolor{frametitle}{fg=white,bg=cernblue}
+\setbeamercolor{block title}{fg=white,bg=cernblue}
+\setbeamercolor{block body}{bg=cernlightblue!10}
+\setbeamercolor{alerted text}{fg=cernred}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+\graphicspath{{../../figures/}}
+\input{results.tex}
+\title{Iris Booster Parachute Dispersion at URRG}
+\author{M. Nichitiu}
+\date{3 December 2026}
+
+\begin{document}
+\begin{frame}{Iris booster: recovery from 16,000 ft at URRG}
+\small
+{\bfseries\color{cernblue}M. Nichitiu (MIT Rocket Team Simulations)}\hfill 3 December 2026
+\begin{columns}[T,totalwidth=\textwidth]
+\begin{column}{.49\textwidth}
+\begin{block}{Requested recovery case}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Apogee & 16,000 ft AGL\\
+Drogue / main estimate & 100 / 25 ft/s\\
+Main drag coefficient & 1.6\\
+Main fabric & 1.1 oz/yd$^2$ ripstop nylon\\
+Main suspension & 6 lines, 10 ft each\\
+Launch site & URRG, Potter, NY\\
+\bottomrule
+\end{tabular}
+\end{block}
+\begin{block}{Deployment sequence from the latest ORK}
+Drogue: apogee, zero delay.\\
+Main: descending through \textbf{1,500 ft AGL}.\\[.3em]
+\footnotesize The selected motor configuration has recovery set to \texttt{NEVER}; this study enables the component defaults above.
+\end{block}
+\end{column}
+\begin{column}{.48\textwidth}
+\begin{block}{Main descent: about 25 ft/s}
+\textbf{\LandingSpeed\ ft/s}, using the ORK's \MainDiameter\ ft main and your specified $C_D$.\\[.4em]
+Booster burnout mass: \textbf{\BoosterMass\ kg}.\\
+Stored drogue: \DrogueDiameter\ in, $C_D=\DrogueCd$; approximately \DrogueSpeed\ ft/s at ground density.
+\end{block}
+\begin{block}{Two cases carried through the study}
+\textcolor{cernblue}{\textbf{ORK geometry:}} \MainDiameter\ ft main; source lumped recovery mass retained; drogue stays open after main deployment.\\[.5em]
+\textcolor{cernorange}{\textbf{Speed estimate:}} effective drag calibrated to 100 / 25 ft/s at URRG ground density.
+\end{block}
+\end{column}
+\end{columns}
+\vfill
+\tiny Source: \texttt{20267.twostager.iteration5.ork} and Motors/3 exports, repository \texttt{18dd1c5c}, pulled 3 Dec. Original design unchanged. Fabric specification interpreted as oz/yd$^2$.
+\end{frame}
+
+\begin{frame}{Updated geometry adds about \DescentDifference\ seconds to descent}
+\small
+Calm-wind time from apogee: \textbf{\HardwareTime\ s} for ORK geometry versus \textbf{\EstimateTime\ s} for the speed estimate.
+\begin{center}
+\includegraphics[width=.96\textwidth,height=5.55cm,keepaspectratio]{descent.pdf}
+\end{center}
+\footnotesize
+The main phase lasts \HardwareMainTime\ s versus \EstimateMainTime\ s. Lower density aloft raises terminal speed above its ground value. The 1,500 ft deployment event switches the drag area; canopy inflation and opening loads are outside this model.
+\end{frame}
+
+\begin{frame}{Wind scenarios vary strength, direction, and shear}
+\small
+\textbf{2,000 realizations per regime and per recovery model: 12,000 baseline descents.}
+\begin{center}
+\includegraphics[width=.91\textwidth,height=5.10cm,keepaspectratio]{wind_scenarios.pdf}
+\end{center}
+\footnotesize
+10 m speed: Weibull shape 2, means 5 / 10 / 15 mph. Direction: uniform $0$--$360^\circ$. Apogee speed multiplier: uniform 1--2.5; direction change: normal, $\sigma=25^\circ$. Smooth profiles, fixed during each descent; no imposed gusts or vertical wind.\\[.3em]
+\textbf{These are illustrative distributions, not measured URRG weather or a launch-day forecast.}
+\end{frame}
+
+\begin{frame}{The 95\% drift radius spans \LightHardwareUpper--\BreezyHardwareUpper\ km}
+\small ORK geometry with specified main; all positions are relative to the \textbf{apogee ground projection}.
+\begin{center}
+\includegraphics[width=\textwidth,height=4.5cm,keepaspectratio]{landing_dispersion.pdf}
+\end{center}
+\begin{center}
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Mean 10 m wind & 5 mph & 10 mph & 15 mph\\
+Median radius (km) & \LightHardwareMedian & \ModerateHardwareMedian & \BreezyHardwareMedian\\
+95\% radius (km) & \LightHardwareUpper & \ModerateHardwareUpper & \BreezyHardwareUpper\\
+\bottomrule
+\end{tabular}
+\end{center}
+\footnotesize Uniform direction produces roughly circular clouds. Each circle contains the stated fraction of its modeled scenario. Add the flight's apogee offset to locate the cloud relative to the pad.
+\end{frame}
+
+\begin{frame}{Main descent speed and deployment altitude both affect drift}
+\begin{center}
+\includegraphics[width=.96\textwidth,height=5.45cm,keepaspectratio]{drift_sensitivity.pdf}
+\end{center}
+\small
+At a 10 mph mean, the ORK geometry gives a 95\% radius of \textbf{\ModerateHardwareUpper\ km}, versus \textbf{\ModerateEstimateUpper\ km} for the speed estimate (about \DriftDifferencePercent\% more).\\[.4em]
+\footnotesize The altitude sweep changes only the main event height. It quantifies drift sensitivity; it does not establish a minimum deployment altitude or demonstrate reliable canopy opening.
+\end{frame}
+
+\begin{frame}{Checks passed; the wind profile remains the largest open input}
+\small
+\begin{columns}[T,totalwidth=\textwidth]
+\begin{column}{.49\textwidth}
+\begin{block}{Numerical and native-engine checks}
+\begin{itemize}
+\item Native OpenRocket MIT v6.6 booster flight: same updated main and resolved current motors.
+\item Recovery solver vs. native descent: \NativeTimeError\% time difference; \NativeSpeedError\ m/s landing-speed difference.
+\item Step refinement: 0.05 to 0.0125 s changes landing position by at most \ConvergencePosition\ mm in 64 breezy cases per model.
+\item Analytic terminal descent, zero wind, wind direction, and rotational symmetry checks passed.
+\end{itemize}
+\end{block}
+\end{column}
+\begin{column}{.48\textwidth}
+\begin{block}{Interpretation and next measurements}
+\begin{itemize}
+\item The \MainDiameter\ ft main gives \textbf{\LandingSpeed\ ft/s}; the drogue gives \DrogueSpeed\ ft/s at ground density. Validate both with descent tests.
+\item Replace assumed winds with a launch-day vertical profile; add the booster apogee position and horizontal velocity.
+\item Confirm mass, canopy geometry, inflation, and whether the drogue stays attached after main deployment.
+\end{itemize}
+\end{block}
+\footnotesize For the 10 mph regime, the 95\% radius has a bootstrap sampling interval of \BootstrapLow--\BootstrapHigh\ km. This quantifies finite-sample precision only; it excludes model and weather uncertainty.
+\end{column}
+\end{columns}
+\vfill
+\tiny Model: $\dot{\mathbf v}=-g\hat{\mathbf z}-\rho(\sum C_DA)/(2m)\,|\mathbf v-\mathbf w|(\mathbf v-\mathbf w)$; ISA density, RK4, altitude-event interpolation. Fixed 16,000 ft apogee, flat landing plane, successful deployment; no terrain, ascent, pendulum motion, or opening-load model. Native check starts at its own drogue event and uses its recorded main-event height.\\[.4em]
+\tiny Sources: \href{https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/rktvrecv.html}{NASA: velocity during recovery}; OpenRocket \texttt{BasicLandingStepper}, \texttt{AbstractEulerStepper}, \texttt{ExtendedISAModel}. Reproduction: study \texttt{README.md}, \texttt{source/}, \texttt{inputs/}, \texttt{results/}.
+\end{frame}
+\end{document}
