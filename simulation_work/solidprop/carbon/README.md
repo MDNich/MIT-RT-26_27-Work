@@ -2,7 +2,9 @@
 
 Study requested on 3 December 2026: [CFRP case FEA](https://github.com/MDNich/MIT-RT-Simulation-Requests/issues/13). Start with the booster using ANSYS Composite PrepPost (ACP), structural analysis and transient thermal analysis. All durable study work belongs here. The former Iris and power-board campaigns remain closed.
 
-**Status: geometry and native workflow checks passed; design analysis awaits missing inputs. No minimum layer count, failure pressure or thermal lifetime has been established.**
+**Status: first-run screening in progress. The user authorized identical final properties for the two cure schedules. ACP layups are built and the two-pass pressure case has solved; a validated minimum layer count or firing lifetime has not been established.**
+
+[First-run assumptions](configs/first_run_assumptions.json) separate supplied dimensions from estimated lamina constants, surrogate cohesive laws, an idealized bonded sleeve and a normalized thermal pulse. These are screening inputs, not measured failure allowables.
 
 The initial audit PDF predates the later user thickness and cure-hold clarifications recorded below; its native verification results remain applicable. Read the [LaTeX input audit and workflow verification](docs/input-audit.pdf) ([editable source](docs/input-audit.tex)). ACP successfully imported and saved the booster reference mesh with explicit MKS units. Native MAPDL steady conduction agrees with an analytical benchmark; this uses synthetic properties and is not a firing simulation. [Audited records](validation/native_preflight.json) distinguish these checks from design results.
 

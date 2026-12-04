@@ -1,0 +1,23 @@
+# 
+# Modeling Ply CSV Interface File
+# 
+# Copyright (c) 2005 - 2026 by ANSYS Switzerland GmbH
+# Unauthorized use, distribution, or duplication is prohibited.
+# 
+# Product: Ansys Composite PrepPost
+# Version: 2026 R1
+# Written: 2026-12-03 22:12:36
+# 
+BEGIN TABLE
+BEGIN DEFINITION
+type,ModelingGroup
+id,Winding
+name,Winding
+END DEFINITION
+BEGIN DATA
+name,id,oriented_selection_set_1_id,ply_material,ply_angle,number_of_layers,active,global_ply_nr,draping,draping_seed_point,auto_draping_direction,draping_direction,draping_mesh_size,use_default_draping_mesh_size,draping_thickness_correction,angle_1_field,angle_2_field,thickness_definition,core_geometry,thickness_field,thickness_field_type
+Pass_1,Pass_1,Cylinder,fabrics/Single_pass,54.73,1,True,1,no_draping,"(0.0, 0.0, 0.0)",True,"(1.0, 0.0, 0.0)",0.0,True,True,,,nominal,,,absolute
+Pass_2,Pass_2,Cylinder,fabrics/Single_pass,-54.73,1,True,2,no_draping,"(0.0, 0.0, 0.0)",True,"(1.0, 0.0, 0.0)",0.0,True,True,,,nominal,,,absolute
+END DATA
+END TABLE
+

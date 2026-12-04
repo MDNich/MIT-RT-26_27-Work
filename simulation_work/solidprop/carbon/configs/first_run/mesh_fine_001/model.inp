@@ -1,0 +1,43 @@
+/BATCH
+/CLEAR,NOSTART
+/PREP7
+/UNITS,SI
+ET,1,181
+MP,EX,1,1E9
+MP,PRXY,1,0.3
+SECTYPE,1,SHELL
+SECDATA,0.001,1,0,3
+SECOFFSET,BOT
+TYPE,1
+MAT,1
+REAL,0
+SECNUM,1
+ESYS,0
+nc=72
+na=32
+rad=0.0714375
+len=1.2192
+pi=ACOS(-1)
+*DO,i,0,na
+  *DO,j,0,nc-1
+    nid=1+i*nc+j
+    theta=2*pi*j/nc
+    N,nid,rad*COS(theta),len*i/na,rad*SIN(theta)
+  *ENDDO
+*ENDDO
+*DO,i,0,na-1
+  *DO,j,0,nc-1
+    jj=MOD(j+1,nc)
+    E,1+i*nc+j,1+(i+1)*nc+j,1+(i+1)*nc+jj,1+i*nc+jj
+  *ENDDO
+*ENDDO
+CM,BOOSTER_REFERENCE,ELEM
+CDWRITE,DB,booster_reference,cdb
+*GET,nn,NODE,0,COUNT
+*GET,ne,ELEM,0,COUNT
+*CFOPEN,mesh_check,csv
+*VWRITE,nn,ne
+(2(E24.16,','))
+*CFCLOS
+FINISH
+/EXIT,NOSAVE

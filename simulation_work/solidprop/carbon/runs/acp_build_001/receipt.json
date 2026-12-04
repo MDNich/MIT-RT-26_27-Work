@@ -1,0 +1,37 @@
+{
+  "model_methods": {
+    "_cpp_update": "Function executes  C++ update",
+    "_get_save_path": "None",
+    "_is_update_running": "bool(x) -> bool\n\nReturns True when the argument x is true, False otherwise.\nThe builtins True and False are the only two instances of the class bool.\nThe class bool is a subclass of the class int, and cannot be subclassed.",
+    "_post_cpp_update": "\n        This function is executed after the C++ update. It calls the\n        `_py_update`methods on C++ objects (which makes their Python state\n        consistent with the updated C++ state), and updates the Python-only\n        objects for which the update needs to happen after the C++ update.\n\n        If `objects_post` is an iterable, it may only contain pure-Python\n        objects (for instance, they must have an `.update()` method).\n        ",
+    "_pre_cpp_update": "None",
+    "_py_update_UIdicts": "\n        Sync Python UIDicts with C++ graph.\n        ",
+    "_py_update_cpp_objects": "\n        Update the Python state of all C++ objects.\n        ",
+    "_separate_objects_to_update": "None",
+    "_serialize_post": "Serialize to Python string.",
+    "_serialize_python": "None",
+    "_serialize_shared": "Serialize to Python string.",
+    "_set_save_path": "None",
+    "_update_acp_object": "\n        Returns and updates the ACP object that belongs to the Workbench object.\n        if the object exists, then the properties (path, ext_id, etc.) are updated.\n\n        Criteria: 1) external ID, 2) path\n\n        ",
+    "_update_impl": "None",
+    "_update_object_selections": "Notify all ObjectSelection instances of model that objects have been updated.\n        If objects == \"all\" then the complete object selection is updated.\n        ",
+    "_update_status": "\n    Helper class which contains the current state of the update method.\n\n    This is needed because updates can happen either blocking or\n    non-blocking, and we need to keep track of the current state.\n\n    We also track whether the last update failed, and whether it was\n    cancelled by the user. This is needed because the update itself can\n    happen in a context where exceptions are swallowed, but (in\n    particular in '.wbupdate') we need to know if it succeeded.\n    ",
+    "cache_update_results": "bool(x) -> bool\n\nReturns True when the argument x is true, False otherwise.\nThe builtins True and False are the only two instances of the class bool.\nThe class bool is a subclass of the class int, and cannot be subclassed.",
+    "create_modeling_group": "None",
+    "save": "\n        Save ACP model to .acph5 file.\n\n        :Parameters:\n        - `path`: Path to file.\n        - `cache_data`: Whether to cache current state of model.\n        ",
+    "save_analysis_model": "\n        Save actual analysis model to disc.\n\n          :parameters:\n            - `path`: Save path of the .cdb file.\n\n        ",
+    "save_apdl_commands": "\n        Save APDL commands for composite definitions of actual model.\n\n          :parameters:\n            - `path`: Save path of the .cdb file.\n\n        ",
+    "save_h5": "\n        Save ACP model in .acph5 format.\n        ",
+    "save_layup": "\n        Function that saves the layup data to a .csv file.\n\n        :Parameters:\n          - `path`: The path to the file.\n          - `format`: Format can be `csv` and `excel` (on windows only).\n          - `objects`: An optional parameter, if enabled, then the entire layup is written to the file. If disabled, only the layup defined within modeling_groups is written to the file.\n\n        ",
+    "save_layup_to_csv_file": "\n        Function that saves the layup data to a .csv file.\n\n        :Parameters:\n          - `path`: The path to the file.\n          - `modeling_groups`: An optional parameter, if enabled, then the entire layup is written to the file. If disabled, only the layup defined within modeling_groups is written to the file.\n\n        ",
+    "save_layup_to_excel_file": "\n        Function that saves the layup data to an excel file (Windows only).\n\n        :Parameters:\n          - `path`: The path to the file.\n          - `objects`: An optional parameter, if enabled, then the entire layup is written to the file. If disabled, only the layup defined within modeling_groups is written to the file.\n\n        ",
+    "save_path": "str(object='') -> str\nstr(bytes_or_buffer[, encoding[, errors]]) -> str\n\nCreate a new string object from the given object. If encoding or\nerrors is specified, then the object must expose a data buffer\nthat will be decoded using the given encoding and error handler.\nOtherwise, returns the result of object.__str__() (if defined)\nor repr(object).\nencoding defaults to sys.getdefaultencoding().\nerrors defaults to 'strict'.",
+    "update": "\n        Main update function.\n\n        :Parameters:\n          - `objects`: List of objects to update.\n          - `relations_only`: Set this option to true to only update and propagate the status of all objects.\n        ",
+    "wbupdate": "\n        Generate all output files of ACP for the Workbench application.\n\n        This function is part of the Workbench application's integration and should not be called manually.\n        "
+  },
+  "material_methods": {
+    "create_material": "\n        Create a constant material\n\n        :Parameters:\n          - `name`: Name of the new material.\n          - `ply_type`: Type of ply for the material. Available string values: `regular`, `woven`, `orthotropic_homogeneous_core`, `isotropic_homogeneous_core`, `honeycomb_core`, `isotropic`, `adhesive`, and `undefined`.\n          - `E1 - rho`: Material parameters.\n\n        :Returns: New instance of material.\n        ",
+    "create_fabric": "\n        Create a new fabric\n\n        :Parameters:\n          - `name`: Name for the fabric.\n          - `material`: Material of the fabric.\n          - `thickness`: Thickness of the fabric.\n          - `area_price`: Area price of the fabric.\n          - `ignore_for_postprocessing`: Flag if this material is postprocessed.\n          - `drop_off_material_handling`: Type defining how drop-off material is used in drop-off areas of the fabric.\n          - `cut_off_material_handling`: Type defining how cut-off material is used in cut-off areas of the fabric.\n          - `drop_off_material`: Material to use for 'Custom' drop-off material handling.\n          - `cut_off_material`: Material to use for 'Custom' cut-off material handling.\n          - `draping_material_model`: Material model for draping, either 'woven' or 'unidirectional'.\n          - `draping_ud_coefficient`: Coefficient for the unidirectional draping material model.\n\n        :Returns:\n          The created fabric.\n\n        :Examples:\n          >>> material_data = db.models['beam'].material_data\n          >>> fabric_1 = material_data.create_fabric(name='Fabric.1', material=material_data.materials['Material.1'], thickness=0.2)\n        "
+  },
+  "passed": true
+}

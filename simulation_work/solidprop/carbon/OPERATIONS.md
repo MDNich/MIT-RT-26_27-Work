@@ -21,3 +21,13 @@ ACP obtained a licence in the interactive guest user's context. `acp_probe_001` 
 All native input, output, script and terminal records are copied under `runs` and byte-verified against their runtime originals. Git attributes disable text normalization for sealed CAD and run records. The initial commit normalized STEP line endings in Git; the next milestone restores the exact user-supplied bytes and verifies staged blobs against the source manifest. No source geometry was changed.
 
 `validation/native_preflight.json` is reproducible with `python3 model/audit_preflight.py`. `docs/input-audit.tex` is an input/readiness report, not a simulation conclusion. The physical study remains waiting for layer thickness, fitting geometry, loading history and qualified laminate/interface data. It is not running unattended.
+
+## First-run screening, 3 December local / 4 December UTC
+
+The user authorized equal cured properties for 80 C / 1 h and 55 C / 2 h and requested an end-to-end first run with an RT-template Beamer deck. Use the explicit assumptions in `configs/first_run_assumptions.json`. No cure chemistry or cure residual stresses are being inferred. The remaining fitting/thermal inputs were requested asynchronously; an idealized 50 mm sleeve joint and a 100 K, 10 s prescribed solid-bore-temperature pulse are used for this screening. Neither is a measured firing condition.
+
+Host reserve is 250 GB and guest reserve 20 GB for this bounded study (initial available 302 GB / 38 GB). `launch_first_run.ps1` holds an exclusive dispatch file handle, refuses active native solvers and existing runtime folders, hashes inputs and records terminal status. `run_first_cases.py` dispatches only explicit IDs, stops at uncertain outcomes, and byte-verifies retained evidence copies. No recurring automation or old worker was restarted.
+
+`acp_build_001` inspected the installed native API. `acp_build_002` created/exported 2-, 4- and 6-pass ACP laminates using the explicit assumed lamina card, correct single-pass thickness and alternating +/-54.73 degree directions. `pressure_p2_001` is a rejected attempt: ACP CDB import ended in BEGIN mode and subsequent loads/constraints were ignored. A new `pressure_p2_002` restores PREP7 after import; it completed with no errors/warnings and the correct end-force balance. `thermal_001` completed without solver errors.
+
+The next dispatch initially returned a Parallels SDK argument error. Guest process inventory and missing runtime directory verified that `pressure_p4_002` had not launched before the same ID was dispatched again. An explicit two-second gap was added between serial guest dispatches. Refinements and local cohesive models remain subject to result auditing.
