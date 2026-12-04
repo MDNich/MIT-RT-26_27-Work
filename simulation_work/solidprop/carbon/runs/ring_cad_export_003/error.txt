@@ -1,0 +1,18 @@
+System.Management.Automation.MethodInvocationException: Exception calling "Run" with "2" argument(s): "OpenDoc6 failed iris-prop-bst-nozzlecarrier-v1.SLDPRT errors=65536 warnings=0" ---> System.Exception: OpenDoc6 failed iris-prop-bst-nozzlecarrier-v1.SLDPRT errors=65536 warnings=0
+   a következo helyen: RingExport.Run(String root, String dest)
+   a következo helyen: CallSite.Target(Closure , CallSite , Type , Object , Object )
+   --- Vége a belso kivételek veremkivonatának ---
+   a következo helyen: System.Management.Automation.ExceptionHandlingOps.CheckActionPreference(FunctionContext funcContext, Exception exception)
+   a következo helyen: System.Management.Automation.Interpreter.ActionCallInstruction`2.Run(InterpretedFrame frame)
+   a következo helyen: System.Management.Automation.Interpreter.EnterTryCatchFinallyInstruction.Run(InterpretedFrame frame)
+   a következo helyen: System.Management.Automation.Interpreter.EnterTryCatchFinallyInstruction.Run(InterpretedFrame frame)
+Exception calling "Run" with "2" argument(s): "OpenDoc6 failed iris-prop-bst-nozzlecarrier-v1.SLDPRT errors=65536 warni
+ngs=0"
+At \\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\configs\ring_revision_20261204\cad_export_00
+3\export.ps1:13 char:2
++  $result=[RingExport]::Run($local,$local)
++  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : Exception
+ 
+
