@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "status": "user clarification recorded; ring dimensions required before native geometry and solve",
+  "source": "User clarification, 2026-12-04",
+  "user_text": "aluminum is just a hollow ring on both sides with a lip that is also epoxied the the cut cross section of the case. adhesive thickness can u try both 5 and 10 thou",
+  "geometry": {
+    "fitting_description": "Hollow aluminium end rings with lips bonded to the cut cross section of the case",
+    "locations": "Both ends of the case",
+    "axial_bond_overlap_mm": 50.00625,
+    "overlap_basis": "Earlier user-supplied potted length, retained pending fitting detail",
+    "ring_position_relative_to_CFRP": null,
+    "position_evidence": "Original issue describes debonding at the innermost CF layer, suggesting an internal ring; awaiting cross-section confirmation.",
+    "ring_radial_wall_thickness_mm": null,
+    "lip_axial_thickness_mm": null,
+    "lip_radial_width_mm": null,
+    "lip_bonded_to": "Cut end face; extent across CFRP and/or phenolic not specified",
+    "corner_radius_mm": null,
+    "material_alloy": null
+  },
+  "adhesive_thickness_cases": [
+    {
+      "label": "5 thou",
+      "thickness_in": 0.005,
+      "thickness_mm": 0.127
+    },
+    {
+      "label": "10 thou",
+      "thickness_in": 0.01,
+      "thickness_mm": 0.254
+    }
+  ],
+  "apply_case_thickness_to_both_cylindrical_and_end_face_bonds": null,
+  "comparison_plan": {
+    "change": "Represent the cylindrical bond and the lip/end-face bond together in the revised fitting model, then compare the two specified bondline thicknesses.",
+    "hold_fixed": "Use the same cured-property assumption and same baseline laminate/loading across the thickness comparison. Preserve uncalibrated interface-law and numerical limitations.",
+    "existing_results": "Prior sleeve-only first-run results remain archived and do not validate the new lip load path.",
+    "native_launches": [],
+    "automatic_dispatch": false
+  }
+}

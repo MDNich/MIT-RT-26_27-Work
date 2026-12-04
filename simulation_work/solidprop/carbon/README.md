@@ -4,6 +4,8 @@ Study requested on 3 December 2026: [CFRP case FEA](https://github.com/MDNich/MI
 
 **Status: the bounded first run is complete. Native ACP/MAPDL pressure, local interface-damage and transient thermal results have been audited. Both cure schedules use identical final properties, as requested. A qualified minimum pass count or burst pressure has not been established.**
 
+**4 December update:** the user clarified hollow aluminium rings at both ends, each with a lip epoxied to the cut end face, and requested **5 and 10 thou adhesive (0.127 and 0.254 mm)**. The [revised fitting specification](configs/ring_lip_revision_20261204.json) records these inputs. Ring/lip dimensions and whether both bond surfaces share the selected thickness remain to be confirmed. The published deck below describes the former sleeve-only first run; it does not include the newly specified lip.
+
 [Six-slide RT-template Beamer deck](docs/first-run-slides.pdf) · [editable LaTeX](docs/first-run-slides.tex) · [source bundle](docs/first-run-slides-source.zip) · [build instructions](docs/BUILD.md) · [numerical audit](validation/first_run_results.json).
 
 At 850 psi, predicted mid-length radial expansion is about **0.083 / 0.021 / 0.013 mm** for **2 / 4 / 6 single passes**. The idealized two-pass joint develops assumed-law damage at about **790–840 psi equivalent axial load for CF/epoxy** and **480–600 psi for epoxy/aluminium**; the ply/ply model shows no damage through its applied load of about **1330 psi equivalent**. These are separate unit-width joint models, not measured failure pressures. The aluminium-interface onset changes by **20%** with mesh refinement and is not mesh converged; post-damage numerical termination is not burst.
@@ -25,7 +27,7 @@ The initial audit PDF predates the later user thickness and cure-hold clarificat
 ## Inputs needed for the design result
 
 1. Winding coverage/interweaving, manufacturing/void assumptions and final properties corresponding to the candidate cure schedules.
-2. Aluminium end-fitting geometry, alloy, location of the supplied potted length, bondline thickness, surface preparation, pressure seal diameter and axial load path. These determine the debonding stress field.
+2. Aluminium ring/lip dimensions, alloy, location of the supplied potted length, application of the specified 5/10-thou bondlines, surface preparation, pressure seal diameter and axial load path. These determine the debonding stress field.
 3. Pressure/time and wall-heating/exposure history, initial temperature, external cooling and liner/interface thermal properties. Previous Iris thermal histories are exploratory and are not silently reused.
 4. Temperature-dependent laminate properties and separate traction/separation or fracture data for ply/ply, CF/epoxy and epoxy/aluminium interfaces. Missing data may support explicitly labelled screening assumptions, but not a validated minimum layer count.
 5. Required design/proof factor and acceptance definition (damage initiation versus pressure containment).

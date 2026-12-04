@@ -7,7 +7,7 @@
     "transient thermal",
     "nonlinear structural with interface damage"
   ],
-  "evidence_status": "Bounded first-run screening complete under explicit assumptions; no qualified minimum pass count or hardware burst prediction",
+  "evidence_status": "Sleeve-only first run complete and archived. Revised hollow end rings with bonded end-face lips and 5/10-thou adhesive requested; ring dimensions pending.",
   "units": {
     "length": "mm",
     "stress": "MPa",
@@ -40,6 +40,11 @@
         "temperature_C": 55,
         "duration_s": 7200
       }
+    ],
+    "aluminium_fitting_description": "Hollow aluminium end rings with lips bonded to the cut cross section of the case at both ends",
+    "adhesive_thickness_cases_mm": [
+      0.127,
+      0.254
     ]
   },
   "unresolved": {
@@ -47,7 +52,6 @@
     "void_fraction": null,
     "aluminium_hardware_CAD": null,
     "aluminium_alloy": null,
-    "adhesive_thickness_mm": null,
     "surface_preparation": null,
     "effective_pressure_seal_diameter_mm": null,
     "pressure_time_history": null,
@@ -64,7 +68,12 @@
     "potted_region_location_and_bond_geometry": null,
     "cure_ramps_cooling_and_initial_material_state": null,
     "properties_after_each_candidate_cure": null,
-    "resin_cure_kinetics_if_cure_process_is_modelled": null
+    "resin_cure_kinetics_if_cure_process_is_modelled": null,
+    "ring_position_relative_to_CFRP": null,
+    "ring_radial_wall_thickness_mm": null,
+    "lip_axial_thickness_mm": null,
+    "lip_radial_width_mm": null,
+    "bondline_thickness_application_to_lip": null
   },
   "rules": [
     "Do not substitute Toray #2592 laminate allowables for T800S/MAX HTE properties.",
@@ -83,5 +92,6 @@
   "first_run_assumptions": "configs/first_run_assumptions.json",
   "user_authorized_simplification": "Treat final material properties as independent of the two supplied cure conditions for this first run; conduct the study and summarize in RT-template Beamer.",
   "first_run_result_audit": "validation/first_run_results.json",
-  "first_run_run_registry": "validation/first_run_registry.json"
+  "first_run_run_registry": "validation/first_run_registry.json",
+  "current_geometry_revision": "configs/ring_lip_revision_20261204.json"
 }
