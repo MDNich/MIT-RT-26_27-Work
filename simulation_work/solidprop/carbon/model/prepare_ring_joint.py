@@ -81,7 +81,8 @@ def create_mesh(thickness_mm,size_mm):
         field=gmsh.model.mesh.field
         field.add('Distance',1);field.setNumbers(1,'CurvesList',fine_edges);field.setNumber(1,'Sampling',600)
         field.add('Threshold',2)
-        for key,v in {'InField':1,'SizeMin':min(t/2,size_mm/4),'SizeMax':size_mm,'DistMin':t,'DistMax':2.0}.items():field.setNumber(2,key,v)
+        bond_h=min(t/2,.25)*size_mm
+        for key,v in {'InField':1,'SizeMin':bond_h,'SizeMax':size_mm,'DistMin':t,'DistMax':2.0}.items():field.setNumber(2,key,v)
         field.setAsBackgroundMesh(2)
         gmsh.option.setNumber('Mesh.MeshSizeFromPoints',0);gmsh.option.setNumber('Mesh.MeshSizeFromCurvature',0)
         gmsh.option.setNumber('Mesh.MeshSizeExtendFromBoundary',0)
@@ -103,7 +104,9 @@ def create_mesh(thickness_mm,size_mm):
                         for i in range(4):
                             u=p[(i-1)%4]-p[i];v=p[(i+1)%4]-p[i]
                             angles.append(math.degrees(math.acos(np.clip(np.dot(u,v)/np.linalg.norm(u)/np.linalg.norm(v),-1,1))))
-                        if max(angles)>150:
+                        directions=np.roll(p,-1,axis=0)-p
+                        parallel=[math.degrees(math.acos(np.clip(abs(np.dot(directions[i],directions[i+2]))/np.linalg.norm(directions[i])/np.linalg.norm(directions[i+2]),0,1))) for i in [0,1]]
+                        if max(angles)>150 or max(parallel)>65:
                             # Replace a rare poorly shaped recombined quad; retain its boundary nodes.
                             cells=[[ns[0],ns[1],ns[2]],[ns[0],ns[2],ns[3]]]
                     for cell in cells:
@@ -124,7 +127,7 @@ def create_mesh(thickness_mm,size_mm):
         assert abs(volumes[1]/cad['volume_mm3']-1)<1e-7
         meta={'native_CAD':cad['source'],'native_CAD_sha256':cad['sha256'],'aluminium_volume_mesh_mm3':volumes[1],
               'aluminium_volume_CAD_mm3':cad['volume_mm3'],'domain_volumes_mm3':volumes,'mesh_size_far_mm':size_mm,
-              'mesh_size_bond_mm':min(t/2,size_mm/4),'continuum_elements':len(triangles),
+              'mesh_size_bond_mm':bond_h,'continuum_elements':len(triangles),
               'continuum_triangles':sum(len(ns)==3 for _,_,ns in triangles),'nodes_before_split':len(coords),
               'bondline_mm':t,'overlap_mm':ov,'CF_inner_radius_mm':ri,'CF_outer_radius_mm':ri+2*ply,
               'lip_radius_mm':lip,'CF_pass_count':2,'passes_effectively_balanced':True,

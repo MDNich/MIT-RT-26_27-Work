@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "user clarification recorded; ring dimensions required before native geometry and solve",
+  "status": "Supplied native CAD audited; nozzle comparison active; forward-ring fit clarification pending",
   "source": "User clarification, 2026-12-04",
   "user_text": "aluminum is just a hollow ring on both sides with a lip that is also epoxied the the cut cross section of the case. adhesive thickness can u try both 5 and 10 thou",
   "geometry": {
@@ -8,14 +8,14 @@
     "locations": "Both ends of the case",
     "axial_bond_overlap_mm": 50.00625,
     "overlap_basis": "Earlier user-supplied potted length, retained pending fitting detail",
-    "ring_position_relative_to_CFRP": null,
-    "position_evidence": "Original issue describes debonding at the innermost CF layer, suggesting an internal ring; awaiting cross-section confirmation.",
+    "ring_position_relative_to_CFRP": "Nozzle is internal with bonded shoulder; forward ring cannot fit specified ID as supplied",
+    "position_evidence": "Native SolidWorks STEP meridian audit",
     "ring_radial_wall_thickness_mm": null,
     "lip_axial_thickness_mm": null,
     "lip_radial_width_mm": null,
     "lip_bonded_to": "Cut end face; extent across CFRP and/or phenolic not specified",
     "corner_radius_mm": null,
-    "material_alloy": null
+    "material_alloy": "Unspecified; retain elastic E=69 GPa, nu=0.33 screening assumption"
   },
   "adhesive_thickness_cases": [
     {
@@ -29,12 +29,20 @@
       "thickness_mm": 0.254
     }
   ],
-  "apply_case_thickness_to_both_cylindrical_and_end_face_bonds": null,
+  "apply_case_thickness_to_both_cylindrical_and_end_face_bonds": true,
   "comparison_plan": {
     "change": "Represent the cylindrical bond and the lip/end-face bond together in the revised fitting model, then compare the two specified bondline thicknesses.",
     "hold_fixed": "Use the same cured-property assumption and same baseline laminate/loading across the thickness comparison. Preserve uncalibrated interface-law and numerical limitations.",
     "existing_results": "Prior sleeve-only first-run results remain archived and do not validate the new lip load path.",
-    "native_launches": [],
+    "native_launches": [
+      "nozzle_5_cf_pilot_001",
+      "nozzle_5_cf_pilot_002",
+      "nozzle_5_cf_001",
+      "nozzle_10_cf_001",
+      "nozzle_5_al_001"
+    ],
     "automatic_dispatch": false
-  }
+  },
+  "source_CAD_manifest": "validation/ring_cad_source_manifest_20261204.json",
+  "bondline_application_basis": "Explicit screening assumption; preserve native metal and offset local carbon ID by twice bondline thickness"
 }
