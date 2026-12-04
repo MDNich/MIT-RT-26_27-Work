@@ -1,0 +1,285 @@
+{
+  "native_CAD": "inputs/geometry/end_rings_20261204/iris-prop-bst-nozzlecarrier-v1.STEP",
+  "native_CAD_sha256": "d6b83b199e48b0831d1fb93408b1f883b7d26ae15819fac76334d7b15b643432",
+  "aluminium_volume_mesh_mm3": 941859.3218509707,
+  "aluminium_volume_CAD_mm3": 941859.3218509709,
+  "domain_volumes_mm3": {
+    "1": 941859.3218509707,
+    "2": 16682.110542357546,
+    "3": 177479.56032110666,
+    "4": 186772.96856050743
+  },
+  "mesh_size_far_mm": 1.0,
+  "mesh_size_bond_mm": 0.0635,
+  "continuum_elements": 13008,
+  "continuum_triangles": 2,
+  "nodes_before_split": 13250,
+  "bondline_mm": 0.127,
+  "overlap_mm": 50.00625,
+  "CF_inner_radius_mm": 71.5645,
+  "CF_outer_radius_mm": 79.2607,
+  "lip_radius_mm": 78.359,
+  "CF_pass_count": 2,
+  "passes_effectively_balanced": true,
+  "polygon_r_z_mm": {
+    "1": [
+      [
+        63.50888535430749,
+        -84.21918520935441
+      ],
+      [
+        78.359,
+        -8.526512829121202e-14
+      ],
+      [
+        71.4375,
+        0.0
+      ],
+      [
+        71.43749999999999,
+        41.452799999999996
+      ],
+      [
+        67.1195,
+        41.4528
+      ],
+      [
+        67.1195,
+        48.59019999999998
+      ],
+      [
+        71.4375,
+        48.590199999999996
+      ],
+      [
+        71.43749999999999,
+        51.13019999999999
+      ],
+      [
+        67.1195,
+        51.1302
+      ],
+      [
+        67.1195,
+        58.26759999999999
+      ],
+      [
+        71.43750000000001,
+        58.2676
+      ],
+      [
+        71.4375,
+        60.807599999999994
+      ],
+      [
+        57.213499999999996,
+        60.807599999999994
+      ],
+      [
+        57.213499999999996,
+        -15.39240000000001
+      ],
+      [
+        47.64320924276169,
+        -51.10921134922114
+      ],
+      [
+        44.46820924276171,
+        -51.1092113492211
+      ],
+      [
+        53.33999999999999,
+        -84.21918520935441
+      ]
+    ],
+    "2": [
+      [
+        71.4375,
+        0.0
+      ],
+      [
+        78.359,
+        0.0
+      ],
+      [
+        78.359,
+        0.127
+      ],
+      [
+        71.5645,
+        0.127
+      ],
+      [
+        71.5645,
+        50.133250000000004
+      ],
+      [
+        71.4375,
+        50.133250000000004
+      ],
+      [
+        71.4375,
+        48.590199999999996
+      ],
+      [
+        67.1195,
+        48.590199999999996
+      ],
+      [
+        67.1195,
+        41.452799999999996
+      ],
+      [
+        71.4375,
+        41.452799999999996
+      ]
+    ],
+    "3": [
+      [
+        71.5645,
+        0.127
+      ],
+      [
+        75.4126,
+        0.127
+      ],
+      [
+        75.4126,
+        100.0125
+      ],
+      [
+        71.5645,
+        100.0125
+      ]
+    ],
+    "4": [
+      [
+        75.4126,
+        0.127
+      ],
+      [
+        79.2607,
+        0.127
+      ],
+      [
+        79.2607,
+        100.0125
+      ],
+      [
+        75.4126,
+        100.0125
+      ]
+    ]
+  },
+  "assumptions": [
+    "Metal geometry preserved; CFRP local ID enlarged by twice bondline thickness",
+    "Selected thickness applies to cylindrical land and cut-end lip; native groove is epoxy-filled",
+    "Bonded axial length 50.00625 mm; remaining inserted land unbonded and contact omitted",
+    "Local axial pull only; no hoop pressure, phenolic support, nozzle seating contact or thermal coupling",
+    "Full rotational geometry; balanced effective CFRP cannot recover individual tow stresses"
+  ],
+  "effective_CFRP_material": {
+    "coordinate_order": [
+      "radial",
+      "axial",
+      "hoop"
+    ],
+    "stiffness_Pa": [
+      [
+        6479099255.124419,
+        2255633120.4677134,
+        2227562884.8250885,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        2255633120.4677134,
+        27860057607.372467,
+        44015037084.323044,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        2227562884.825089,
+        44015037084.32304,
+        91004088602.25389,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        44303651668.19854,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2357915316.1047964,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2227854861.948757
+      ]
+    ],
+    "method": "Equal +/-54.73 deg rotated 3D lamina stiffness average; no extension-twist coupling",
+    "source": "configs/first_run_assumptions.json",
+    "properties_SI": {
+      "EX": 6213325035.616237,
+      "EY": 6355656983.510833,
+      "EZ": 21182932536.906395,
+      "PRXY": 0.1792902906552874,
+      "PRXZ": -0.06223792792411049,
+      "PRYZ": 0.47917086514912827,
+      "GXY": 2227854861.948757,
+      "GXZ": 2357915316.1047964,
+      "GYZ": 44303651668.19854
+    }
+  },
+  "run_id": "nozzle_5_cf_pilot_002",
+  "mode": "cf_epoxy",
+  "maximum_pull_mm": 0.005,
+  "maximum_time_increment": 0.25,
+  "native_nodes": 14149,
+  "cohesive_elements": 898,
+  "fixed_nodes": [
+    8197,
+    8198,
+    9154,
+    9155,
+    9156,
+    13389,
+    13545,
+    13546,
+    13547
+  ],
+  "loaded_nodes": [
+    1,
+    18,
+    1100,
+    1101,
+    1102,
+    1103,
+    1104,
+    1105,
+    1106,
+    1107,
+    1108,
+    1109,
+    1110
+  ],
+  "pressure_equivalence": "Full 360 degree axial reaction divided by pi*(0.0714375 m)^2; no radial pressure applied",
+  "cohesive_law": "Same uncalibrated 20/25 MPa, 250/750 J/m2 BILI surrogate as first run"
+}

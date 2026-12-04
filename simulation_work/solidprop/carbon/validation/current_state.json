@@ -1,24 +1,33 @@
 {
   "date": "2026-12-03",
-  "checked_at_utc": "2026-12-04T03:38:42Z",
-  "active_native_solver_processes": [],
+  "checked_at_utc": "2026-12-04T22:48:35.271636+00:00",
+  "active_native_solver_processes": [
+    {
+      "run": "nozzle_5_cf_001",
+      "pid": 9980
+    }
+  ],
   "last_guest_free_GB": 38.7,
   "last_host_free_GB": 298.4,
   "storage_reserve_GB": {
     "host": 250,
     "guest": 20
   },
-  "queue": "none; finite first-run case list complete",
+  "queue": "bounded nozzle comparison; see ring_revision_registry.json",
   "first_run_native_solves_completed": true,
   "production_solve_started": false,
   "production_status": "No qualified hardware design or firing campaign",
   "recurring_automation_created": false,
   "keep_awake_created": false,
-  "next_action": "Confirm ring cross-section dimensions and bondline application, then prepare the authorized 5/10-thou lip-and-ring comparison with fresh run IDs. No revised native run has been launched.",
+  "next_action": "Finish first nozzle case, audit it, then execute the remaining explicit comparison cases serially. Forward-ring fit clarification pending.",
   "pending_revision": {
     "date": "2026-12-04",
-    "config": "configs/ring_lip_revision_20261204.json",
-    "status": "awaiting geometric inputs",
-    "native_launches": []
+    "config": "validation/ring_revision_registry.json",
+    "status": "native nozzle comparison active; forward-ring fit unresolved",
+    "native_launches": [
+      "nozzle_5_cf_pilot_001",
+      "nozzle_5_cf_pilot_002",
+      "nozzle_5_cf_001"
+    ]
   }
 }
