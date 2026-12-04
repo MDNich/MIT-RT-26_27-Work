@@ -11,13 +11,13 @@
     "filament_diameter_um": 5,
     "specific_heat_J_kgK": 740,
     "thermal_conductivity_W_mK": 11.3,
-    "CTE_per_K": -4e-7,
+    "CTE_per_K": -4e-07,
     "qualification": "Fibre properties. Directional and temperature coverage must be established before a laminate card is accepted."
   },
   "reference_laminate_not_actual_matrix": {
     "matrix": "Toray #2592 epoxy",
     "cure_temperature_C": 130,
-    "normalisation_fibre_volume_fraction": 0.60,
+    "normalisation_fibre_volume_fraction": 0.6,
     "longitudinal_tensile_modulus_GPa": 163,
     "longitudinal_tensile_strength_MPa": 3290,
     "longitudinal_compressive_strength_MPa": 1490,
@@ -30,7 +30,7 @@
     "name": "MAX HTE A/B",
     "source": "inputs/sources/MAX_HTE_AB.pdf",
     "page": 1,
-    "reported_physical_density_g_cm3": 1.10,
+    "reported_physical_density_g_cm3": 1.1,
     "density_cured_state_confirmed": false,
     "test_cure": "3 h at 25 C plus 2 h at 155 C",
     "tensile_modulus_ksi_at_25C": 372,
@@ -38,18 +38,48 @@
     "compressive_strength_psi_at_25C": 15000,
     "reported_Tg_C": 205,
     "reported_tensile_shear": [
-      {"temperature_C": 25, "strength_psi": 4200},
-      {"temperature_C": 60, "strength_psi": 3300},
-      {"temperature_C": 80, "strength_psi": 2900},
-      {"temperature_C": 121, "strength_psi": 2200}
+      {
+        "temperature_C": 25,
+        "strength_psi": 4200
+      },
+      {
+        "temperature_C": 60,
+        "strength_psi": 3300
+      },
+      {
+        "temperature_C": 80,
+        "strength_psi": 2900
+      },
+      {
+        "temperature_C": 121,
+        "strength_psi": 2200
+      }
     ],
     "qualification": "Shear-test results are not independently calibrated local interface tractions. Tg is not an allowable service temperature or an abrupt failure criterion."
   },
-  "required_separate_interface_models": ["ply/ply", "CF/epoxy adjacent to fitting", "epoxy/aluminium"],
+  "required_separate_interface_models": [
+    "ply/ply",
+    "CF/epoxy adjacent to fitting",
+    "epoxy/aluminium"
+  ],
   "missing": [
     "Actual laminate E2, E3, shear moduli, Poisson ratios, directional strengths and temperature dependence",
     "Mode I/II fracture energies, cohesive strengths, mixed-mode law and temperature dependence for each interface",
-    "Cured ply thickness, tow spreading/coverage and void content",
+    "Tow spreading/coverage, interweaving representation and void content",
     "Matrix and phenolic thermal properties; actual laminate directional thermal data and contact conductance"
-  ]
+  ],
+  "user_cure_candidates": {
+    "date": "2026-12-03",
+    "holds": [
+      {
+        "temperature_C": 80,
+        "duration_s": 3600
+      },
+      {
+        "temperature_C": 55,
+        "duration_s": 7200
+      }
+    ],
+    "qualification": "These hold schedules differ from the datasheet specimen cure. Neither final cured properties nor cure kinetics for them are supplied. ACP can use appropriate final lamina properties without simulating cure; ACCS would require additional resin-specific characterization."
+  }
 }

@@ -2,28 +2,51 @@
   "schema_version": 1,
   "request": "https://github.com/MDNich/MIT-RT-Simulation-Requests/issues/13",
   "priority": "booster",
-  "requested_workflow": ["ANSYS ACP", "transient thermal", "nonlinear structural with interface damage"],
+  "requested_workflow": [
+    "ANSYS ACP",
+    "transient thermal",
+    "nonlinear structural with interface damage"
+  ],
   "evidence_status": "preparation; no design result",
-  "units": {"length": "mm", "stress": "MPa", "temperature": "degC", "time": "s"},
+  "units": {
+    "length": "mm",
+    "stress": "MPa",
+    "temperature": "degC",
+    "time": "s"
+  },
   "supplied": {
     "length_mm": 1219.2,
     "composite_inner_diameter_mm": 142.875,
     "operating_pressure_psi": 850,
     "operating_pressure_MPa": 5.860543699,
-    "winding_angles_deg_from_axis": [54.73, -54.73],
+    "winding_angles_deg_from_axis": [
+      54.73,
+      -54.73
+    ],
     "fibre_volume_fraction": 0.66,
     "fibre": "Toray T800SC-24K-10E",
     "matrix": "MAX HTE A/B",
-    "manufacturing_layer_definition": "forward/back pass pair; interwoven"
+    "manufacturing_layer_definition": "User clarification on 2026-12-03: one end-to-end winding pass without carbon fibre overlapping itself; supersedes the issue forward/back-pair terminology.",
+    "cured_single_pass_thickness_in": 0.1515,
+    "cured_single_pass_thickness_mm": 3.8481,
+    "potted_length_expression_in": "0.35 * 5.625",
+    "potted_length_mm": 50.00625,
+    "candidate_cure_holds": [
+      {
+        "temperature_C": 80,
+        "duration_s": 3600
+      },
+      {
+        "temperature_C": 55,
+        "duration_s": 7200
+      }
+    ]
   },
   "unresolved": {
-    "cured_pair_thickness_mm": null,
     "tow_width_mm": null,
-    "cure_cycle": null,
     "void_fraction": null,
     "aluminium_hardware_CAD": null,
     "aluminium_alloy": null,
-    "overlap_length_mm": null,
     "adhesive_thickness_mm": null,
     "surface_preparation": null,
     "effective_pressure_seal_diameter_mm": null,
@@ -36,13 +59,25 @@
     "fibre_epoxy_interface_cohesive_law": null,
     "epoxy_aluminium_interface_cohesive_law": null,
     "initial_defect_basis": null,
-    "design_factor_and_acceptance": null
+    "design_factor_and_acceptance": null,
+    "winding_coverage_and_interweaving_model": null,
+    "potted_region_location_and_bond_geometry": null,
+    "cure_ramps_cooling_and_initial_material_state": null,
+    "properties_after_each_candidate_cure": null,
+    "resin_cure_kinetics_if_cure_process_is_modelled": null
   },
   "rules": [
     "Do not substitute Toray #2592 laminate allowables for T800S/MAX HTE properties.",
     "Do not treat resin lap-shear or peel-test values as cohesive strengths or fracture energies without calibration.",
     "Do not equate a cylindrical membrane result with hardware debonding resistance.",
     "Preserve native, independent and CAD-only evidence labels.",
-    "Do not restart earlier simulation queues."
-  ]
+    "Do not restart earlier simulation queues.",
+    "Use the user-confirmed single-pass thickness and report pass counts separately from forward/return pair counts.",
+    "ACP structural inputs are cured lamina properties; do not infer final properties from cure hold temperature and duration alone.",
+    "A cure-process prediction requires resin-specific kinetics and a separately verified ACCS workflow. ACCS availability has not been checked."
+  ],
+  "derived": {
+    "nominal_forward_return_pair_thickness_mm": 7.6962,
+    "qualification": "Sum of two supplied single-pass thicknesses; uniform coverage, compaction and representation of interweaving remain modelling assumptions."
+  }
 }
