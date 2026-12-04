@@ -6,7 +6,43 @@
 
 All figures use **Matplotlib PGF, real pdfLaTeX, `text.usetex=True`, and Latin Modern serif**. PNGs are rendered from the same PDF figures. The deck follows the Madrid/CERN-blue triangular-leading-edge presentation in MIT-RT-Simulation-Requests.
 
-## Findings
+## Full-flight extension: apogees and landings relative to the launch pad
+
+[Standalone slide 4 with URRG imagery](docs/slides/iris-booster-slide4-satellite.pdf) · [editable LaTeX](docs/slides/iris-booster-slide4-satellite.tex)
+
+The original six-slide study below sampled **recovery from a prescribed 16,000 ft apogee**, with one calm native flight as a check. It did not simulate ascent for every wind case. The separate satellite slide adds **native OpenRocket flights from launch to booster ground hit**, using the same 2,000 wind profiles per regime (6,000 attempts), the source ORK recovery geometry, and each flight's actual apogee position, altitude, and velocity. The original deck is retained as the conditional 16,000 ft recovery comparison; its radii must not be substituted for the new pad-relative radii.
+
+| Assumed mean 10 m wind | Completed / attempted | Median apogee offset from pad | Median landing radius | 95th-percentile landing radius |
+|---|---:|---:|---:|---:|
+| 5 mph | 1,914 / 2,000 | 146 m | 0.325 km | 0.695 km |
+| 10 mph | 1,077 / 2,000 | 195 m | 0.447 km | 0.835 km |
+| 15 mph | 586 / 2,000 | 206 m | 0.483 km | 0.849 km |
+
+All position statistics in this table condition on completed native flights. The 10/15 mph groups' completed runs have only 6.09/6.44 mph mean surface winds: stronger-wind cases are preferentially missing. Their similar radii do not demonstrate a small effect of increasing wind. Bootstrap 95% sampling intervals for the conditional R95 estimates are 0.664--0.721, 0.814--0.849, and 0.811--0.865 km; these exclude model and wind-distribution uncertainty.
+
+The full-flight calculation preserves the source's **1 m vertical launch guide**. Stronger wind cases can abort immediately after rail clearance with `Stage began to tumble under thrust`. Every attempted case is retained in `results/fullflight.csv`; incomplete flights have no fabricated landing coordinate. The slide's radii apply **only to completed flights with both booster recovery deployments and a ground-hit event**. A low radius among the remaining successful flights does not mean a high-wind regime is safer: the aborted cases are excluded. Confirm the effective launch-guide length before treating this as a prediction for the actual launch system.
+
+**An engine abort is not a demonstrated physical failure or a measured failure probability.** The local `ModifiedEventSimulationEngine` still combines an instantaneous stall-margin check with `cg > cp` to trigger a tumble event, and aborts if thrust is present. That is the criterion implicated in [OpenRocket issue #3183](https://github.com/openrocket/openrocket/issues/3183); [upstream PR #3190](https://github.com/openrocket/openrocket/pull/3190) instead evaluates sustained angle of attack. The observed rail-exit aborts are consistent with this known limitation, but this study does not establish which aborted cases would recover physically. The full-flight map retains the archived MIT v6.6 engine and reports the missing outcomes explicitly. It cannot establish a 95% containment radius for all attempted flights.
+
+Full-stack ascent is simulated through stage separation. Only the detached sustainer branch is then stopped, because it cannot influence the booster. The booster continues through coast, apogee, drogue, main, and landing in the native engine. Calm and nonzero-wind checks against the unpruned simulation give identical booster apogee and landing coordinates (`results/fullflight-branch-verification.json`). The calm booster apogee is 4,736.484 m AGL (15,539.6 ft), essentially above the vertical pad axis (a 0.00655 m numerical horizontal residual); that calm offset is **not** reused for the wind cases.
+
+Native conditions are the stated URRG coordinates/elevation, ISA atmosphere, flat geodesy (no Coriolis acceleration), vertical guide, and random seed 12345. The source's disabled extra ensemble perturbations and absence of a flight-computer extension are retained. The prescribed altitude-dependent wind is supplied directly to the native engine and held fixed during each flight. Its shear reference remains 16,000 ft, so the same profile is used in both studies; the native flight is **not** forced to reach that altitude. Original wind inputs are paired by regime/case ID and checked exactly. Completion counts, apogee offsets, radius percentiles, and conditional bootstrap sampling intervals are in `results/fullflight-summary.json`.
+
+The installed MIT engine uses a 0.0025 s non-FC RK4 step. Halving it to 0.00125 s in the calm and nonzero-wind verification cases changes the landing position by at most **0.0155 m**, apogee altitude by **0.209 m**, and flight time by **0.0353 s**. Recovery/event stepping stays native. These are two numerical checks, not a validation of aerodynamic coefficients or a convergence bound for every wind case. Reproduce them with `python3 source/verify_fullflight_native.py`; raw reference results are in `results/fullflight_checks/` and differences in `results/fullflight-step-verification.json`.
+
+The map uses **USDA/USGS The National Map orthoimagery**, primarily aerial photography in a satellite-view presentation. The cached JPEG is exported directly in a WGS84 azimuthal-equidistant projection centered on the URRG pad. Native local east/north coordinates are overlaid in metres with the same origin; no Web Mercator pixel-to-metre approximation is used. The gold star marks the launch pad, red crosses mark completed flights' apogees, colored dots mark landings, and circles show the 50th/95th percentiles of **distance from the pad**. Flat ground at the launch elevation is retained: the photograph does not supply terrain interception or landing-surface elevation. The image request, returned extent, service metadata, and image hash are archived in `inputs/imagery/` and `results/satellite-map-provenance.json`.
+
+Rebuild only the standalone slide from committed numerical results and cached imagery:
+
+```bash
+python3 source/plot_satellite_slide.py
+cd docs/slides
+latexmk -pdf -interaction=nonstopmode -halt-on-error iris-booster-slide4-satellite.tex
+```
+
+To rerun the full-flight ensemble from the study directory, use `python3 -u source/run_fullflight.py` (Java 17; default 2,000 cases per regime, six separate JVMs, source 1 m guide). `--rail-length METRES` changes the guide for an explicit alternate scenario and overwrites the final full-flight results on completion. `--count N` selects the first N archived draws per regime. `OR_JAR` can select the exact native engine artifact. Refreshing the imagery is optional: `python3 source/fetch_urrg_imagery.py --refresh` replays the saved geographic export request; without `--refresh`, the archived image is retained. Refreshing may return imagery from a newer service revision, so the cached image is the reproducible deliverable.
+
+## Original conditional-recovery findings
 
 The updated ORK has an **8.01 ft main**, a **46.68 in drogue**, and **29.417 kg booster burnout mass**. With the supplied main Cd = 1.6, the model gives **25.34 ft/s** main descent at URRG ground density, close to the user's 25 ft/s estimate. The stored drogue gives **92.54 ft/s**, compared with the estimated 100 ft/s.
 

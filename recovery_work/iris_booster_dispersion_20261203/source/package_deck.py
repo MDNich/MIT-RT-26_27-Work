@@ -5,7 +5,8 @@ import zipfile
 root = Path(__file__).resolve().parents[1]
 assets = [*sorted((root/'docs/slides').glob('*.tex')),
           *sorted((root/'figures').glob('*.pdf')),
-          *sorted((root/'figures').glob('*.pgf'))]
+          *sorted((root/'figures').glob('*.pgf')),
+          *sorted((root/'figures').glob('*-img*.png'))]
 with zipfile.ZipFile(root/'docs/slides/iris-booster-dispersion_source.zip',
                      'w', compression=zipfile.ZIP_DEFLATED, compresslevel=9) as z:
     for path in assets:
@@ -15,9 +16,11 @@ with zipfile.ZipFile(root/'docs/slides/iris-booster-dispersion_source.zip',
 Build the deck with pdfLaTeX (TeX Live/MacTeX):
   cd docs/slides
   latexmk -pdf -interaction=nonstopmode -halt-on-error iris-booster-dispersion.tex
+  latexmk -pdf -interaction=nonstopmode -halt-on-error iris-booster-slide4-satellite.tex
 
 Requires Beamer and Latin Modern. Figure PDFs and their Matplotlib PGF sources
-are included. The PGF files use pdfLaTeX and Latin Modern serif.
+are included, along with the standalone full-flight satellite slide and its
+raster basemap assets. The PGF files use pdfLaTeX and Latin Modern serif.
 
 Full numerical sources, inputs, and results are in the 26-27 work repository:
 recovery_work/iris_booster_dispersion_20261203/

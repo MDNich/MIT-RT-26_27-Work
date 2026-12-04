@@ -1,0 +1,38 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+\usetheme{Madrid}
+\usecolortheme{default}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,array,booktabs,graphicx,xcolor}
+\definecolor{cernblue}{HTML}{08357E}
+\setbeamercolor{structure}{fg=cernblue}
+\setbeamercolor{frametitle}{fg=white,bg=cernblue}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}{\hfill\scriptsize Slide 4: full-flight map\hspace{1em}\vspace{.6em}}
+\graphicspath{{../../figures/}}
+\input{fullflight-results.tex}
+\title{Iris booster: full-flight landing dispersion at URRG}
+\author{M. Nichitiu}
+\date{3 December 2026}
+\begin{document}
+\begin{frame}{Iris booster: landing dispersion relative to the URRG pad}
+\small Native OpenRocket from launch to landing; \textbf{apogee and landing positions from the same flight}.
+\begin{center}
+\includegraphics[width=\textwidth,height=4.4cm,keepaspectratio]{landing_dispersion_urrg_satellite.pdf}
+\end{center}
+\vspace{-.5em}
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Mean 10 m wind & 5 mph & 10 mph & 15 mph\\
+Completed / attempted & \LightComplete/\FullFlightN & \ModerateComplete/\FullFlightN & \BreezyComplete/\FullFlightN\\
+Median / 95\% pad radius (km) & \LightMedian\ / \LightRadius & \ModerateMedian\ / \ModerateRadius & \BreezyMedian\ / \BreezyRadius\\
+\bottomrule
+\end{tabular}
+\end{center}
+\vspace{-.5em}
+\footnotesize \textbf{Radii describe completed runs only.} Aborts are model-limited cases, not physical failure probabilities (\href{https://github.com/openrocket/openrocket/issues/3183}{OR \#3183}). \RailLength\ m guide; flat ground; assumed winds, not a forecast.\\[.3em]
+\tiny URRG: 18TUN2061530290. Imagery: USDA / USGS The National Map orthoimagery (satellite-view background). Iris iteration 5, O7453; main at 1,500 ft AGL, recovery enabled for this study.
+\end{frame}
+\end{document}
