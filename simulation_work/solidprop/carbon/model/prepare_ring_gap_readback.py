@@ -34,7 +34,7 @@ for src in sources:
     b += [f'*CFOPEN,{src}_gap,csv','SET,FIRST','*DO,k,1,nsets','*GET,tm,ACTIVE,0,SET,TIME','*GET,ss,ACTIVE,0,SET,SBST','*IF,ss,EQ,999999,EXIT',
           f'*DO,j,1,{len(ids)}','nd=gnodes(j)','*GET,ux,NODE,nd,U,X','*GET,uy,NODE,nd,U,Y','*VWRITE,tm,nd,ux,uy',"(4(E24.16,','))",'*ENDDO',
           '*IF,k,LT,nsets,THEN','SET,NEXT','*ENDIF','*ENDDO','*CFCLOS']
-    manifest.append({'source':src,'source_binary_sha256':{ext:sha(p/('case.'+ext)) for ext in ['db','rst']},
+    manifest.append({'source':src,'initial_bondline_mm':m['bondline_mm'],'source_binary_sha256':{ext:sha(p/('case.'+ext)) for ext in ['db','rst']},
         'aluminium_boundary_edges':al_edges,'carbon_boundary_nodes':cf_nodes,'node_coordinates_m':{str(n):xy[n].tolist() for n in ids},
         'source_history_sha256':sha(p/'joint_history.csv')})
 b+=['FINISH','/EXIT,NOSAVE'];dest.mkdir();(dest/'model.inp').write_text('\n'.join(b)+'\n')

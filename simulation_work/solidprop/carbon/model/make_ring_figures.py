@@ -31,7 +31,35 @@ def main():
     axs[0].set(xlim=(-88,103),ylim=(42,83),title='Native metal and two-pass local joint')
     axs[1].set(xlim=(-2,54),ylim=(66,81),title='Bonded lip and epoxy-filled groove')
     axs[0].text(-50,60,'Aluminium',ha='center',fontsize=9)
-    axs[1].text(19,77,'CFRP',ha='center',fontsize=9)
+    axs[1].text(40,77,'CFRP',ha='center',fontsize=9)
     axs[1].annotate('Epoxy',xy=(44,69),xytext=(15,67),arrowprops={'arrowstyle':'->','color':'#FF7F0E'},color='#FF7F0E')
+    inset=axs[1].inset_axes([.14,.59,.42,.29])
+    for key,poly in meta['polygon_r_z_mm'].items():
+        p=np.array(poly);inset.add_patch(Polygon(p[:,[1,0]],fc=COL[int(key)],ec='#5B5B5B',lw=.5))
+    inset.set(xlim=(-.15,.5),ylim=(74.8,75.0),yticks=[],xticks=[],title='Lip: 0.127 mm (enlarged)')
+    inset.title.set_fontsize(7)
+    for spine in inset.spines.values():spine.set_visible(True);spine.set_linewidth(.6)
     save(fig,'ring_nozzle_model')
+    resultpath=ROOT/'validation/ring_revision_results.json'
+    if resultpath.exists():
+        results=json.loads(resultpath.read_text())
+        rows=results['primary_cases']
+        if all('readback_run' in r for r in rows):
+            fig,axs=plt.subplots(1,3,figsize=(9.0,3.1),layout='constrained',sharex=True,sharey=True)
+            for ax,mode,title in zip(axs,['cf_epoxy','epoxy_aluminium','ply_ply'],['Carbon/epoxy','Epoxy/aluminium','Ply/ply']):
+                for row in [r for r in rows if r['mode']==mode]:
+                    a=np.genfromtxt(ROOT/'runs'/row['readback_run']/'joint_history.csv',delimiter=',')[:,:6]
+                    gap=row.get('omitted_contact_applicability')
+                    if gap:a=a[a[:,0]<=gap['last_valid_load_time']+1e-12]
+                    x=a[:,0]*row['maximum_pull_mm'];y=-a[:,1]/(np.pi*.0714375**2)/6894.757293
+                    thin=row['bondline_mm']<.2;color='#08357E' if thin else '#38761D'
+                    ax.plot(x,y,color=color,ls='-' if thin else '--',label='5 thou' if thin else '10 thou')
+                    k=np.flatnonzero(a[:,3]>1e-8)
+                    if len(k):ax.plot(x[k[0]],y[k[0]],'o',color=color,ms=4)
+                    if gap and gap['first_closure_bracket_equivalent_psi']:
+                        ax.plot(x[-1],y[-1],'s',mfc='white',mec=color,ms=5)
+                ax.axhline(850,ls='--',color='#7A0101',lw=1)
+                ax.set(title=title,xlabel='Axial pull (mm)',xlim=(0,.61),ylim=(0,None));ax.grid(alpha=.2)
+            axs[0].set_ylabel('Equivalent axial pressure (psi)');axs[0].legend(fontsize=9)
+            save(fig,'ring_nozzle_curves')
 if __name__=='__main__':main()

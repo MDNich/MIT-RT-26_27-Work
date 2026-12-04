@@ -1,0 +1,118 @@
+{
+  "reviewed_at_utc": "2026-12-04T23:27:21.430710+00:00",
+  "status": "Nozzle revision publication checks passed; forward-ring fit unresolved",
+  "main_pdf": "docs/ring-revision-slides.pdf",
+  "page_count": 6,
+  "pages": [
+    {
+      "page": 1,
+      "render_sha256": "4dc5915e369d11b49bad0b6c8d27a60b620097fbce2ca50c4cd57533a35f28b4",
+      "visual_review": "Pass: readable labels, no clipping or overlap; evidence limitations visible",
+      "bundle_render_identical": true
+    },
+    {
+      "page": 2,
+      "render_sha256": "b20850a353f1b5256bbecb9e3882eeb0fac329946eeb0accb5883b49d3ea129d",
+      "visual_review": "Pass: readable labels, no clipping or overlap; evidence limitations visible",
+      "bundle_render_identical": true
+    },
+    {
+      "page": 3,
+      "render_sha256": "ba1f4ea7c385b0e6dabf8082b7009fc50ad5dbb3602d3d694489fbe1e528ea34",
+      "visual_review": "Pass: readable labels, no clipping or overlap; evidence limitations visible",
+      "bundle_render_identical": true
+    },
+    {
+      "page": 4,
+      "render_sha256": "d9d60dc82d026b2e9f8b3f4ca36648ced62692163a9b2f0fb1d5b1cdaa885536",
+      "visual_review": "Pass: readable labels, no clipping or overlap; evidence limitations visible",
+      "bundle_render_identical": true
+    },
+    {
+      "page": 5,
+      "render_sha256": "f64f8aaa86427d23427ff497211b7345dd24c9575bdc06f6ce4ef5a035f3536d",
+      "visual_review": "Pass: readable labels, no clipping or overlap; evidence limitations visible",
+      "bundle_render_identical": true
+    },
+    {
+      "page": 6,
+      "render_sha256": "7c5f803d3fac29bebc222f7f5b1bc0359c980072c7695bdaac9f6c644ab1788f",
+      "visual_review": "Pass: readable labels, no clipping or overlap; evidence limitations visible",
+      "bundle_render_identical": true
+    }
+  ],
+  "all_native_primary_and_selected_controls_completed": true,
+  "clearance_readback_completed": "nozzle_gap_readback_001",
+  "source_bundle_verification": "Extracted to isolated directory; regenerated tables and genuine PGF/pdfLaTeX figures; compiled twice; all six rendered pages byte-identical",
+  "build_diagnostics": "No LaTeX warnings, underfull/overfull boxes or errors in final main and isolated builds",
+  "figure_backend": "Matplotlib PGF with pdfLaTeX and text.usetex=True",
+  "build_commands": [
+    "python3 model/audit_ring_gap.py nozzle_gap_readback_001",
+    "python3 model/audit_ring_results.py",
+    "python3 model/make_ring_tables.py",
+    "PATH=/Library/TeX/texbin:$PATH python3 model/make_ring_figures.py",
+    "cd docs && pdflatex -interaction=nonstopmode -halt-on-error ring-revision-slides.tex (twice)"
+  ],
+  "artifacts": [
+    {
+      "path": "docs/figures/ring_native_cad.pdf",
+      "bytes": 60646,
+      "sha256": "bfc243879888107067e2048e382558f0d3a303bf096d8770f6e657537480d627"
+    },
+    {
+      "path": "docs/figures/ring_native_cad.pgf",
+      "bytes": 118321,
+      "sha256": "e96c67496c81c3af631bce13b30f04aeaca8f4f0310ab7288d1949d2a89a64a4"
+    },
+    {
+      "path": "docs/figures/ring_nozzle_curves.pdf",
+      "bytes": 55057,
+      "sha256": "e898b9f9c49123b14c60948b5502124bbe9efe94b3c007333f6039dbaa9c6f7c"
+    },
+    {
+      "path": "docs/figures/ring_nozzle_curves.pgf",
+      "bytes": 89458,
+      "sha256": "78725778a940e8ae84c602807cc3583f24e1a3f8ce436ebfa6cda40ad79769a4"
+    },
+    {
+      "path": "docs/figures/ring_nozzle_model.pdf",
+      "bytes": 64267,
+      "sha256": "54dba94ce15ea7515949292e19a8aaffbe593563bd0a654813f5321fcd15a9f3"
+    },
+    {
+      "path": "docs/figures/ring_nozzle_model.pgf",
+      "bytes": 62123,
+      "sha256": "15b202c40cc842369724083f549a2869f557d9335ff6c9f1c3e241838fb2af1b"
+    },
+    {
+      "path": "docs/ring-revision-checks.tex",
+      "bytes": 513,
+      "sha256": "f838c2285f1218a60b3647b6fb5fbaf969677cfd06494d085a03a77652f6c824"
+    },
+    {
+      "path": "docs/ring-revision-slides-source.zip",
+      "bytes": 346225,
+      "sha256": "09c036e258b9c90c06906bee9340d3333c1348066df90bc81fec99def6c32fe8"
+    },
+    {
+      "path": "docs/ring-revision-slides.pdf",
+      "bytes": 173577,
+      "sha256": "c80f98b3da30df72fe6c91a9ec717209e65393df9cf016198f1037f1c44c1f99"
+    },
+    {
+      "path": "docs/ring-revision-slides.tex",
+      "bytes": 6661,
+      "sha256": "35cb7ca1486232c3759730108f1337e155c7d16fe421620c72ffd82e12956dbc"
+    },
+    {
+      "path": "docs/ring-revision-summary.tex",
+      "bytes": 310,
+      "sha256": "3da86c163e0b981242fff8a65555534211bdaa70d60088f12a5bd2efd4aafe09"
+    },
+    {
+      "path": "docs/ring-revision-table.tex",
+      "bytes": 367,
+      "sha256": "55e8ea37c535256714a38b55af0da4e52ec26657d498c12b12f14869a0cd6d1c"
+    }
+  ]
+}

@@ -1,0 +1,4297 @@
+
+ Ansys Mechanical Enterprise                       
+
+
+ *------------------------------------------------------------------*
+ |                                                                  |
+ |   W E L C O M E   T O   T H E   A N S Y S (R)  P R O G R A M     |
+ |                                                                  |
+ *------------------------------------------------------------------*
+
+
+
+
+ ***************************************************************
+ *         ANSYS MAPDL 2026 R1.02       LEGAL NOTICES          *
+ ***************************************************************
+ *                                                             *
+ * Copyright (c) 2026 Synopsys, Inc. and ANSYS, Inc.           *
+ * All rights reserved.                                        *
+ * Unauthorized use, distribution or duplication is            *
+ * prohibited.                                                 *
+ *                                                             *
+ * Ansys is a registered trademark of Ansys, Inc. or its       *
+ * subsidiaries in the United States or other countries.       *
+ * See the Ansys, Inc. online documentation or the Ansys, Inc. *
+ * documentation CD or online help for the complete Legal      *
+ * Notice.                                                     *
+ *                                                             *
+ ***************************************************************
+ *                                                             *
+ * THIS ANSYS SOFTWARE PRODUCT AND PROGRAM DOCUMENTATION       *
+ * INCLUDE TRADE SECRETS AND CONFIDENTIAL AND PROPRIETARY      *
+ * PRODUCTS OF ANSYS, INC., ITS SUBSIDIARIES, OR LICENSORS.    *
+ * The software products and documentation are furnished by    *
+ * Ansys, Inc. or its subsidiaries under a software license    *
+ * agreement that contains provisions concerning               *
+ * non-disclosure, copying, length and nature of use,          *
+ * compliance with exporting laws, warranties, disclaimers,    *
+ * limitations of liability, and remedies, and other           *
+ * provisions.  The software products and documentation may be *
+ * used, disclosed, transferred, or copied only in accordance  *
+ * with the terms and conditions of that software license      *
+ * agreement.                                                  *
+ *                                                             *
+ * Ansys, Inc. is a UL registered                              *
+ * ISO 9001:2015 company.                                      *
+ *                                                             *
+ ***************************************************************
+ *                                                             *
+ * This product is subject to U.S. laws governing export and   *
+ * re-export.                                                  *
+ *                                                             *
+ * For U.S. Government users, except as specifically granted   *
+ * by the Ansys, Inc. software license agreement, the use,     *
+ * duplication, or disclosure by the United States Government  *
+ * is subject to restrictions stated in the Ansys, Inc.        *
+ * software license agreement and FAR 12.212 (for non-DOD      *
+ * licenses).                                                  *
+ *                                                             *
+ ***************************************************************
+
+ 2026 R1.02  
+     
+ Point Releases and Patches installed:   
+     
+ Ansys Service Pack 2026 R1.01   
+ Ansys Service Pack 2026 R1.02   
+ Ansys, Inc. License Manager 2026 R1 
+ Ansys, Inc. License Manager 2026 R1.01  
+ Ansys, Inc. License Manager 2026 R1.02  
+ Discovery (reduced install) 2026 R1 
+ Discovery (reduced install) 2026 R1.01  
+ Discovery (reduced install) 2026 R1.02  
+ Core WB Files 2026 R1   
+ Core WB Files 2026 R1.01
+ Core WB Files 2026 R1.02
+ BladeModeler 2026 R1
+ BladeModeler 2026 R1.01 
+ BladeModeler 2026 R1.02 
+ CFX (includes CFD-Post) 2026 R1 
+ CFX (includes CFD-Post) 2026 R1.01  
+ CFX (includes CFD-Post) 2026 R1.02  
+ CFD-Post only 2026 R1   
+ CFD-Post only 2026 R1.01
+ CFD-Post only 2026 R1.02
+ Chemkin 2026 R1 
+ Chemkin 2026 R1.01  
+ Chemkin 2026 R1.02  
+ EnSight 2026 R1 
+ EnSight 2026 R1.01  
+ EnSight 2026 R1.02  
+ FENSAP-ICE 2026 R1  
+ FENSAP-ICE 2026 R1.01   
+ FENSAP-ICE 2026 R1.02   
+ Fluent (includes CFD-Post) 2026 R1  
+ Fluent (includes CFD-Post) 2026 R1.01   
+ Fluent (includes CFD-Post) 2026 R1.02   
+ Polyflow (includes CFD-Post) 2026 R1
+ Polyflow (includes CFD-Post) 2026 R1.01 
+ Polyflow (includes CFD-Post) 2026 R1.02 
+ Forte (includes EnSight) 2026 R1
+ Forte (includes EnSight) 2026 R1.01 
+ Forte (includes EnSight) 2026 R1.02 
+ ICEM CFD 2026 R1
+ ICEM CFD 2026 R1.01 
+ ICEM CFD 2026 R1.02 
+ RBF Morph Fluids UDF 2026 R1
+ RBF Morph Fluids UDF 2026 R1.01 
+ RBF Morph Fluids UDF 2026 R1.02 
+ RBF Morph Libraries 2026 R1 
+ RBF Morph Libraries 2026 R1.01  
+ RBF Morph Libraries 2026 R1.02  
+ Rocky 2026 R1   
+ Rocky 2026 R1.01
+ Rocky 2026 R1.02
+ Thermal Desktop: AutoCAD 2026 R1
+ Thermal Desktop: AutoCAD 2026 R1.01 
+ Thermal Desktop: AutoCAD 2026 R1.02 
+ Thermal Desktop: Thermal Desktop and TD Designer  2026 R1   
+ Thermal Desktop: Thermal Desktop and TD Designer  2026 R1.01
+ Thermal Desktop: Thermal Desktop and TD Designer  2026 R1.02
+ Thermal Desktop: Sinda Solver 2026 R1   
+ Thermal Desktop: Sinda Solver 2026 R1.01
+ Thermal Desktop: Sinda Solver 2026 R1.02
+ TurboGrid 2026 R1   
+ TurboGrid 2026 R1.01
+ TurboGrid 2026 R1.02
+ Granta EduPack 2026 R1  
+ Granta EduPack 2026 R1.01   
+ Granta EduPack 2026 R1.02   
+ Granta Selector 2026 R1 
+ Granta Selector 2026 R1.01  
+ Granta Selector 2026 R1.02  
+ Dynamic Reporting 2026 R1   
+ Dynamic Reporting 2026 R1.01
+ Dynamic Reporting 2026 R1.02
+ Remote Solve Manager Standalone Services 2026 R1
+ Remote Solve Manager Standalone Services 2026 R1.01 
+ Remote Solve Manager Standalone Services 2026 R1.02 
+ Aqwa 2026 R1
+ Aqwa 2026 R1.01 
+ Aqwa 2026 R1.02 
+ Autodyn 2026 R1 
+ Autodyn 2026 R1.01  
+ Autodyn 2026 R1.02  
+ Customization Files for User Programmable Features 2026 R1  
+ Customization Files for User Programmable Features 2026 R1.01   
+ Customization Files for User Programmable Features 2026 R1.02   
+ LS-DYNA 2026 R1 
+ LS-DYNA 2026 R1.01  
+ LS-DYNA 2026 R1.02  
+ Material Calibration App 2026 R1
+ Material Calibration App 2026 R1.01 
+ Material Calibration App 2026 R1.02 
+ Material Designer 2026 R1   
+ Material Designer 2026 R1.01
+ Material Designer 2026 R1.02
+ Mechanical Products 2026 R1 
+ Mechanical Products 2026 R1.01  
+ Mechanical Products 2026 R1.02  
+ Motion 2026 R1  
+ Motion 2026 R1.01   
+ Motion 2026 R1.02   
+ RBF Morph 2026 R1   
+ RBF Morph 2026 R1.01
+ RBF Morph 2026 R1.02
+ Sherlock 2026 R1
+ Sherlock 2026 R1.01 
+ Sherlock 2026 R1.02 
+ Sound - SAS 2026 R1 
+ Sound - SAS 2026 R1.01  
+ Sound - SAS 2026 R1.02  
+ ACIS Geometry Interface 2026 R1 
+ ACIS Geometry Interface 2026 R1.01  
+ ACIS Geometry Interface 2026 R1.02  
+ AutoCAD Geometry Interface 2026 R1  
+ AutoCAD Geometry Interface 2026 R1.01   
+ AutoCAD Geometry Interface 2026 R1.02   
+ Catia, Version 4 Geometry Interface 2026 R1 
+ Catia, Version 4 Geometry Interface 2026 R1.01  
+ Catia, Version 4 Geometry Interface 2026 R1.02  
+ Catia, Version 5 Geometry Interface 2026 R1 
+ Catia, Version 5 Geometry Interface 2026 R1.01  
+ Catia, Version 5 Geometry Interface 2026 R1.02  
+ Catia, Version 6 Geometry Interface 2026 R1 
+ Catia, Version 6 Geometry Interface 2026 R1.01  
+ Catia, Version 6 Geometry Interface 2026 R1.02  
+ Creo Elements/Direct Modeling Geometry Interface 2026 R1
+ Creo Elements/Direct Modeling Geometry Interface 2026 R1.01 
+ Creo Elements/Direct Modeling Geometry Interface 2026 R1.02 
+ Creo Parametric Geometry Interface 2026 R1  
+ Creo Parametric Geometry Interface 2026 R1.01   
+ Creo Parametric Geometry Interface 2026 R1.02   
+ Inventor Geometry Interface 2026 R1 
+ Inventor Geometry Interface 2026 R1.01  
+ Inventor Geometry Interface 2026 R1.02  
+ JTOpen Geometry Interface 2026 R1   
+ JTOpen Geometry Interface 2026 R1.01
+ JTOpen Geometry Interface 2026 R1.02
+ NX Geometry Interface 2026 R1   
+ NX Geometry Interface 2026 R1.01
+ NX Geometry Interface 2026 R1.02
+ Parasolid Geometry Interface  2026 R1   
+ Parasolid Geometry Interface  2026 R1.01
+ Parasolid Geometry Interface  2026 R1.02
+ Solid Edge Geometry Interface 2026 R1   
+ Solid Edge Geometry Interface 2026 R1.01
+ Solid Edge Geometry Interface 2026 R1.02
+ SOLIDWORKS Geometry Interface 2026 R1   
+ SOLIDWORKS Geometry Interface 2026 R1.01
+ SOLIDWORKS Geometry Interface 2026 R1.02
+
+
+          *****  MAPDL COMMAND LINE ARGUMENTS  *****
+  INITIAL JOBNAME              = case                                                                                                                                                                                                                                                    
+  BATCH MODE REQUESTED (-b)    = LIST
+  INPUT FILE COPY MODE (-c)    = COPY
+  SHARED MEMORY PARALLEL REQUESTED
+    SINGLE PROCESS WITH   2 THREADS REQUESTED
+    TOTAL OF     2 CORES REQUESTED
+  INPUT FILE NAME              = \\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\.runtime\nozzle_gap_readback_001\model.inp
+  OUTPUT FILE NAME             = \\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\.runtime\nozzle_gap_readback_001\case.out
+
+ RELEASE= 2026 R1.02           BUILD= 26.1      UP20260202   VERSION=WINDOWS x64 
+ CURRENT JOBNAME=case  18:23:22  DEC 04, 2026  Elapsed Time=       0.141
+
+     1  /BATCH  
+     2  FINISH  
+     3  /CLEAR,NOSTART  
+     4  RESUME,'\\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_5_cf_001\case',db   
+     5  /POST1  
+     6  FILE,'\\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_5_cf_001\case',rst
+     7  SET,LAST
+     8  *GET,nsets,ACTIVE,0,SET,NSET
+     9  *DIM,gnodes,ARRAY,129   
+    10  gnodes(1)=4 
+    11  gnodes(2)=5 
+    12  gnodes(3)=6 
+    13  gnodes(4)=7 
+    14  gnodes(5)=8 
+    15  gnodes(6)=9 
+    16  gnodes(7)=10
+    17  gnodes(8)=11
+    18  gnodes(9)=12
+    19  gnodes(10)=13   
+    20  gnodes(11)=838  
+    21  gnodes(12)=839  
+    22  gnodes(13)=840  
+    23  gnodes(14)=841  
+    24  gnodes(15)=842  
+    25  gnodes(16)=843  
+    26  gnodes(17)=844  
+    27  gnodes(18)=845  
+    28  gnodes(19)=846  
+    29  gnodes(20)=847  
+    30  gnodes(21)=848  
+    31  gnodes(22)=849  
+    32  gnodes(23)=850  
+    33  gnodes(24)=851  
+    34  gnodes(25)=852  
+    35  gnodes(26)=853  
+    36  gnodes(27)=854  
+    37  gnodes(28)=855  
+    38  gnodes(29)=856  
+    39  gnodes(30)=857  
+    40  gnodes(31)=858  
+    41  gnodes(32)=859  
+    42  gnodes(33)=860  
+    43  gnodes(34)=861  
+    44  gnodes(35)=862  
+    45  gnodes(36)=863  
+    46  gnodes(37)=864  
+    47  gnodes(38)=865  
+    48  gnodes(39)=866  
+    49  gnodes(40)=867  
+    50  gnodes(41)=868  
+    51  gnodes(42)=869  
+    52  gnodes(43)=870  
+    53  gnodes(44)=871  
+    54  gnodes(45)=872  
+    55  gnodes(46)=873  
+    56  gnodes(47)=874  
+    57  gnodes(48)=875  
+    58  gnodes(49)=876  
+    59  gnodes(50)=877  
+    60  gnodes(51)=878  
+    61  gnodes(52)=879  
+    62  gnodes(53)=880  
+    63  gnodes(54)=881  
+    64  gnodes(55)=882  
+    65  gnodes(56)=883  
+    66  gnodes(57)=884  
+    67  gnodes(58)=885  
+    68  gnodes(59)=886  
+    69  gnodes(60)=887  
+    70  gnodes(61)=888  
+    71  gnodes(62)=889  
+    72  gnodes(63)=890  
+    73  gnodes(64)=891  
+    74  gnodes(65)=892  
+    75  gnodes(66)=893  
+    76  gnodes(67)=894  
+    77  gnodes(68)=895  
+    78  gnodes(69)=896  
+    79  gnodes(70)=897  
+    80  gnodes(71)=898  
+    81  gnodes(72)=899  
+    82  gnodes(73)=900  
+    83  gnodes(74)=901  
+    84  gnodes(75)=902  
+    85  gnodes(76)=903  
+    86  gnodes(77)=904  
+    87  gnodes(78)=905  
+    88  gnodes(79)=906  
+    89  gnodes(80)=907  
+    90  gnodes(81)=908  
+    91  gnodes(82)=909  
+    92  gnodes(83)=910  
+    93  gnodes(84)=911  
+    94  gnodes(85)=912  
+    95  gnodes(86)=913  
+    96  gnodes(87)=914  
+    97  gnodes(88)=915  
+    98  gnodes(89)=916  
+    99  gnodes(90)=917  
+   100  gnodes(91)=918  
+   101  gnodes(92)=919  
+   102  gnodes(93)=920  
+   103  gnodes(94)=921  
+   104  gnodes(95)=922  
+   105  gnodes(96)=923  
+   106  gnodes(97)=924  
+   107  gnodes(98)=925  
+   108  gnodes(99)=926  
+   109  gnodes(100)=927 
+   110  gnodes(101)=928 
+   111  gnodes(102)=929 
+   112  gnodes(103)=930 
+   113  gnodes(104)=931 
+   114  gnodes(105)=932 
+   115  gnodes(106)=933 
+   116  gnodes(107)=934 
+   117  gnodes(108)=935 
+   118  gnodes(109)=936 
+   119  gnodes(110)=937 
+   120  gnodes(111)=938 
+   121  gnodes(112)=8196
+   122  gnodes(113)=9195
+   123  gnodes(114)=9196
+   124  gnodes(115)=9197
+   125  gnodes(116)=9198
+   126  gnodes(117)=9199
+   127  gnodes(118)=9200
+   128  gnodes(119)=9201
+   129  gnodes(120)=9202
+   130  gnodes(121)=9203
+   131  gnodes(122)=9204
+   132  gnodes(123)=9205
+   133  gnodes(124)=9206
+   134  gnodes(125)=9207
+   135  gnodes(126)=9208
+   136  gnodes(127)=9209
+   137  gnodes(128)=9210
+   138  gnodes(129)=9211
+   139  *CFOPEN,nozzle_5_cf_001_gap,csv 
+   140  SET,FIRST   
+   141  *DO,k,1,nsets   
+   142  *GET,tm,ACTIVE,0,SET,TIME   
+   143  *GET,ss,ACTIVE,0,SET,SBST   
+   144  *IF,ss,EQ,999999,EXIT   
+   145  *DO,j,1,129 
+   146  nd=gnodes(j)
+   147  *GET,ux,NODE,nd,U,X 
+   148  *GET,uy,NODE,nd,U,Y 
+   149  *VWRITE,tm,nd,ux,uy 
+   150  (4(E24.16,',')) 
+   151  *ENDDO  
+   152  *IF,k,LT,nsets,THEN 
+   153  SET,NEXT
+   154  *ENDIF  
+   155  *ENDDO  
+   156  *CFCLOS 
+   157  FINISH  
+   158  /CLEAR,NOSTART  
+   159  RESUME,'\\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_10_cf_001\case',db  
+   160  /POST1  
+   161  FILE,'\\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_10_cf_001\case',rst   
+   162  SET,LAST
+   163  *GET,nsets,ACTIVE,0,SET,NSET
+   164  *DIM,gnodes,ARRAY,101   
+   165  gnodes(1)=4 
+   166  gnodes(2)=5 
+   167  gnodes(3)=6 
+   168  gnodes(4)=7 
+   169  gnodes(5)=8 
+   170  gnodes(6)=9 
+   171  gnodes(7)=10
+   172  gnodes(8)=11
+   173  gnodes(9)=12
+   174  gnodes(10)=13   
+   175  gnodes(11)=477  
+   176  gnodes(12)=478  
+   177  gnodes(13)=479  
+   178  gnodes(14)=480  
+   179  gnodes(15)=481  
+   180  gnodes(16)=482  
+   181  gnodes(17)=483  
+   182  gnodes(18)=484  
+   183  gnodes(19)=485  
+   184  gnodes(20)=486  
+   185  gnodes(21)=487  
+   186  gnodes(22)=488  
+   187  gnodes(23)=489  
+   188  gnodes(24)=490  
+   189  gnodes(25)=491  
+   190  gnodes(26)=492  
+   191  gnodes(27)=493  
+   192  gnodes(28)=494  
+   193  gnodes(29)=495  
+   194  gnodes(30)=496  
+   195  gnodes(31)=497  
+   196  gnodes(32)=498  
+   197  gnodes(33)=499  
+   198  gnodes(34)=500  
+   199  gnodes(35)=501  
+   200  gnodes(36)=502  
+   201  gnodes(37)=503  
+   202  gnodes(38)=504  
+   203  gnodes(39)=505  
+   204  gnodes(40)=506  
+   205  gnodes(41)=507  
+   206  gnodes(42)=508  
+   207  gnodes(43)=509  
+   208  gnodes(44)=510  
+   209  gnodes(45)=511  
+   210  gnodes(46)=512  
+   211  gnodes(47)=513  
+   212  gnodes(48)=514  
+   213  gnodes(49)=515  
+   214  gnodes(50)=516  
+   215  gnodes(51)=517  
+   216  gnodes(52)=518  
+   217  gnodes(53)=519  
+   218  gnodes(54)=520  
+   219  gnodes(55)=521  
+   220  gnodes(56)=522  
+   221  gnodes(57)=523  
+   222  gnodes(58)=524  
+   223  gnodes(59)=525  
+   224  gnodes(60)=526  
+   225  gnodes(61)=527  
+   226  gnodes(62)=528  
+   227  gnodes(63)=529  
+   228  gnodes(64)=530  
+   229  gnodes(65)=531  
+   230  gnodes(66)=532  
+   231  gnodes(67)=533  
+   232  gnodes(68)=534  
+   233  gnodes(69)=535  
+   234  gnodes(70)=536  
+   235  gnodes(71)=537  
+   236  gnodes(72)=538  
+   237  gnodes(73)=539  
+   238  gnodes(74)=540  
+   239  gnodes(75)=541  
+   240  gnodes(76)=542  
+   241  gnodes(77)=543  
+   242  gnodes(78)=544  
+   243  gnodes(79)=545  
+   244  gnodes(80)=546  
+   245  gnodes(81)=547  
+   246  gnodes(82)=548  
+   247  gnodes(83)=549  
+   248  gnodes(84)=550  
+   249  gnodes(85)=5698 
+   250  gnodes(86)=6272 
+   251  gnodes(87)=6273 
+   252  gnodes(88)=6274 
+   253  gnodes(89)=6275 
+   254  gnodes(90)=6276 
+   255  gnodes(91)=6277 
+   256  gnodes(92)=6278 
+   257  gnodes(93)=6279 
+   258  gnodes(94)=6280 
+   259  gnodes(95)=6281 
+   260  gnodes(96)=6282 
+   261  gnodes(97)=6283 
+   262  gnodes(98)=6284 
+   263  gnodes(99)=6285 
+   264  gnodes(100)=6286
+   265  gnodes(101)=6287
+   266  *CFOPEN,nozzle_10_cf_001_gap,csv
+   267  SET,FIRST   
+   268  *DO,k,1,nsets   
+   269  *GET,tm,ACTIVE,0,SET,TIME   
+   270  *GET,ss,ACTIVE,0,SET,SBST   
+   271  *IF,ss,EQ,999999,EXIT   
+   272  *DO,j,1,101 
+   273  nd=gnodes(j)
+   274  *GET,ux,NODE,nd,U,X 
+   275  *GET,uy,NODE,nd,U,Y 
+   276  *VWRITE,tm,nd,ux,uy 
+   277  (4(E24.16,',')) 
+   278  *ENDDO  
+   279  *IF,k,LT,nsets,THEN 
+   280  SET,NEXT
+   281  *ENDIF  
+   282  *ENDDO  
+   283  *CFCLOS 
+   284  FINISH  
+   285  /CLEAR,NOSTART  
+   286  RESUME,'\\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_5_al_001\case',db   
+   287  /POST1  
+   288  FILE,'\\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_5_al_001\case',rst
+   289  SET,LAST
+   290  *GET,nsets,ACTIVE,0,SET,NSET
+   291  *DIM,gnodes,ARRAY,129   
+   292  gnodes(1)=4 
+   293  gnodes(2)=5 
+   294  gnodes(3)=6 
+   295  gnodes(4)=7 
+   296  gnodes(5)=8 
+   297  gnodes(6)=9 
+   298  gnodes(7)=10
+   299  gnodes(8)=11
+   300  gnodes(9)=12
+   301  gnodes(10)=13   
+   302  gnodes(11)=838  
+   303  gnodes(12)=839  
+   304  gnodes(13)=840  
+   305  gnodes(14)=841  
+   306  gnodes(15)=842  
+   307  gnodes(16)=843  
+   308  gnodes(17)=844  
+   309  gnodes(18)=845  
+   310  gnodes(19)=846  
+   311  gnodes(20)=847  
+   312  gnodes(21)=848  
+   313  gnodes(22)=849  
+   314  gnodes(23)=850  
+   315  gnodes(24)=851  
+   316  gnodes(25)=852  
+   317  gnodes(26)=853  
+   318  gnodes(27)=854  
+   319  gnodes(28)=855  
+   320  gnodes(29)=856  
+   321  gnodes(30)=857  
+   322  gnodes(31)=858  
+   323  gnodes(32)=859  
+   324  gnodes(33)=860  
+   325  gnodes(34)=861  
+   326  gnodes(35)=862  
+   327  gnodes(36)=863  
+   328  gnodes(37)=864  
+   329  gnodes(38)=865  
+   330  gnodes(39)=866  
+   331  gnodes(40)=867  
+   332  gnodes(41)=868  
+   333  gnodes(42)=869  
+   334  gnodes(43)=870  
+   335  gnodes(44)=871  
+   336  gnodes(45)=872  
+   337  gnodes(46)=873  
+   338  gnodes(47)=874  
+   339  gnodes(48)=875  
+   340  gnodes(49)=876  
+   341  gnodes(50)=877  
+   342  gnodes(51)=878  
+   343  gnodes(52)=879  
+   344  gnodes(53)=880  
+   345  gnodes(54)=881  
+   346  gnodes(55)=882  
+   347  gnodes(56)=883  
+   348  gnodes(57)=884  
+   349  gnodes(58)=885  
+   350  gnodes(59)=886  
+   351  gnodes(60)=887  
+   352  gnodes(61)=888  
+   353  gnodes(62)=889  
+   354  gnodes(63)=890  
+   355  gnodes(64)=891  
+   356  gnodes(65)=892  
+   357  gnodes(66)=893  
+   358  gnodes(67)=894  
+   359  gnodes(68)=895  
+   360  gnodes(69)=896  
+   361  gnodes(70)=897  
+   362  gnodes(71)=898  
+   363  gnodes(72)=899  
+   364  gnodes(73)=900  
+   365  gnodes(74)=901  
+   366  gnodes(75)=902  
+   367  gnodes(76)=903  
+   368  gnodes(77)=904  
+   369  gnodes(78)=905  
+   370  gnodes(79)=906  
+   371  gnodes(80)=907  
+   372  gnodes(81)=908  
+   373  gnodes(82)=909  
+   374  gnodes(83)=910  
+   375  gnodes(84)=911  
+   376  gnodes(85)=912  
+   377  gnodes(86)=913  
+   378  gnodes(87)=914  
+   379  gnodes(88)=915  
+   380  gnodes(89)=916  
+   381  gnodes(90)=917  
+   382  gnodes(91)=918  
+   383  gnodes(92)=919  
+   384  gnodes(93)=920  
+   385  gnodes(94)=921  
+   386  gnodes(95)=922  
+   387  gnodes(96)=923  
+   388  gnodes(97)=924  
+   389  gnodes(98)=925  
+   390  gnodes(99)=926  
+   391  gnodes(100)=927 
+   392  gnodes(101)=928 
+   393  gnodes(102)=929 
+   394  gnodes(103)=930 
+   395  gnodes(104)=931 
+   396  gnodes(105)=932 
+   397  gnodes(106)=933 
+   398  gnodes(107)=934 
+   399  gnodes(108)=935 
+   400  gnodes(109)=936 
+   401  gnodes(110)=937 
+   402  gnodes(111)=938 
+   403  gnodes(112)=5692
+   404  gnodes(113)=9149
+   405  gnodes(114)=9150
+   406  gnodes(115)=9151
+   407  gnodes(116)=9152
+   408  gnodes(117)=9153
+   409  gnodes(118)=9154
+   410  gnodes(119)=9155
+   411  gnodes(120)=9156
+   412  gnodes(121)=9157
+   413  gnodes(122)=9158
+   414  gnodes(123)=9159
+   415  gnodes(124)=9160
+   416  gnodes(125)=9161
+   417  gnodes(126)=9162
+   418  gnodes(127)=9163
+   419  gnodes(128)=9164
+   420  gnodes(129)=9165
+   421  *CFOPEN,nozzle_5_al_001_gap,csv 
+   422  SET,FIRST   
+   423  *DO,k,1,nsets   
+   424  *GET,tm,ACTIVE,0,SET,TIME   
+   425  *GET,ss,ACTIVE,0,SET,SBST   
+   426  *IF,ss,EQ,999999,EXIT   
+   427  *DO,j,1,129 
+   428  nd=gnodes(j)
+   429  *GET,ux,NODE,nd,U,X 
+   430  *GET,uy,NODE,nd,U,Y 
+   431  *VWRITE,tm,nd,ux,uy 
+   432  (4(E24.16,',')) 
+   433  *ENDDO  
+   434  *IF,k,LT,nsets,THEN 
+   435  SET,NEXT
+   436  *ENDIF  
+   437  *ENDDO  
+   438  *CFCLOS 
+   439  FINISH  
+   440  /CLEAR,NOSTART  
+   441  RESUME,'\\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_10_al_001\case',db  
+   442  /POST1  
+   443  FILE,'\\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_10_al_001\case',rst   
+   444  SET,LAST
+   445  *GET,nsets,ACTIVE,0,SET,NSET
+   446  *DIM,gnodes,ARRAY,101   
+   447  gnodes(1)=4 
+   448  gnodes(2)=5 
+   449  gnodes(3)=6 
+   450  gnodes(4)=7 
+   451  gnodes(5)=8 
+   452  gnodes(6)=9 
+   453  gnodes(7)=10
+   454  gnodes(8)=11
+   455  gnodes(9)=12
+   456  gnodes(10)=13   
+   457  gnodes(11)=477  
+   458  gnodes(12)=478  
+   459  gnodes(13)=479  
+   460  gnodes(14)=480  
+   461  gnodes(15)=481  
+   462  gnodes(16)=482  
+   463  gnodes(17)=483  
+   464  gnodes(18)=484  
+   465  gnodes(19)=485  
+   466  gnodes(20)=486  
+   467  gnodes(21)=487  
+   468  gnodes(22)=488  
+   469  gnodes(23)=489  
+   470  gnodes(24)=490  
+   471  gnodes(25)=491  
+   472  gnodes(26)=492  
+   473  gnodes(27)=493  
+   474  gnodes(28)=494  
+   475  gnodes(29)=495  
+   476  gnodes(30)=496  
+   477  gnodes(31)=497  
+   478  gnodes(32)=498  
+   479  gnodes(33)=499  
+   480  gnodes(34)=500  
+   481  gnodes(35)=501  
+   482  gnodes(36)=502  
+   483  gnodes(37)=503  
+   484  gnodes(38)=504  
+   485  gnodes(39)=505  
+   486  gnodes(40)=506  
+   487  gnodes(41)=507  
+   488  gnodes(42)=508  
+   489  gnodes(43)=509  
+   490  gnodes(44)=510  
+   491  gnodes(45)=511  
+   492  gnodes(46)=512  
+   493  gnodes(47)=513  
+   494  gnodes(48)=514  
+   495  gnodes(49)=515  
+   496  gnodes(50)=516  
+   497  gnodes(51)=517  
+   498  gnodes(52)=518  
+   499  gnodes(53)=519  
+   500  gnodes(54)=520  
+   501  gnodes(55)=521  
+   502  gnodes(56)=522  
+   503  gnodes(57)=523  
+   504  gnodes(58)=524  
+   505  gnodes(59)=525  
+   506  gnodes(60)=526  
+   507  gnodes(61)=527  
+   508  gnodes(62)=528  
+   509  gnodes(63)=529  
+   510  gnodes(64)=530  
+   511  gnodes(65)=531  
+   512  gnodes(66)=532  
+   513  gnodes(67)=533  
+   514  gnodes(68)=534  
+   515  gnodes(69)=535  
+   516  gnodes(70)=536  
+   517  gnodes(71)=537  
+   518  gnodes(72)=538  
+   519  gnodes(73)=539  
+   520  gnodes(74)=540  
+   521  gnodes(75)=541  
+   522  gnodes(76)=542  
+   523  gnodes(77)=543  
+   524  gnodes(78)=544  
+   525  gnodes(79)=545  
+   526  gnodes(80)=546  
+   527  gnodes(81)=547  
+   528  gnodes(82)=548  
+   529  gnodes(83)=549  
+   530  gnodes(84)=550  
+   531  gnodes(85)=4233 
+   532  gnodes(86)=6266 
+   533  gnodes(87)=6267 
+   534  gnodes(88)=6268 
+   535  gnodes(89)=6269 
+   536  gnodes(90)=6270 
+   537  gnodes(91)=6271 
+   538  gnodes(92)=6272 
+   539  gnodes(93)=6273 
+   540  gnodes(94)=6274 
+   541  gnodes(95)=6275 
+   542  gnodes(96)=6276 
+   543  gnodes(97)=6277 
+   544  gnodes(98)=6278 
+   545  gnodes(99)=6279 
+   546  gnodes(100)=6280
+   547  gnodes(101)=6281
+   548  *CFOPEN,nozzle_10_al_001_gap,csv
+   549  SET,FIRST   
+   550  *DO,k,1,nsets   
+   551  *GET,tm,ACTIVE,0,SET,TIME   
+   552  *GET,ss,ACTIVE,0,SET,SBST   
+   553  *IF,ss,EQ,999999,EXIT   
+   554  *DO,j,1,101 
+   555  nd=gnodes(j)
+   556  *GET,ux,NODE,nd,U,X 
+   557  *GET,uy,NODE,nd,U,Y 
+   558  *VWRITE,tm,nd,ux,uy 
+   559  (4(E24.16,',')) 
+   560  *ENDDO  
+   561  *IF,k,LT,nsets,THEN 
+   562  SET,NEXT
+   563  *ENDIF  
+   564  *ENDDO  
+   565  *CFCLOS 
+   566  FINISH  
+   567  /CLEAR,NOSTART  
+   568  RESUME,'\\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_5_ply_001\case',db  
+   569  /POST1  
+   570  FILE,'\\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_5_ply_001\case',rst   
+   571  SET,LAST
+   572  *GET,nsets,ACTIVE,0,SET,NSET
+   573  *DIM,gnodes,ARRAY,129   
+   574  gnodes(1)=4 
+   575  gnodes(2)=5 
+   576  gnodes(3)=6 
+   577  gnodes(4)=7 
+   578  gnodes(5)=8 
+   579  gnodes(6)=9 
+   580  gnodes(7)=10
+   581  gnodes(8)=11
+   582  gnodes(9)=12
+   583  gnodes(10)=13   
+   584  gnodes(11)=838  
+   585  gnodes(12)=839  
+   586  gnodes(13)=840  
+   587  gnodes(14)=841  
+   588  gnodes(15)=842  
+   589  gnodes(16)=843  
+   590  gnodes(17)=844  
+   591  gnodes(18)=845  
+   592  gnodes(19)=846  
+   593  gnodes(20)=847  
+   594  gnodes(21)=848  
+   595  gnodes(22)=849  
+   596  gnodes(23)=850  
+   597  gnodes(24)=851  
+   598  gnodes(25)=852  
+   599  gnodes(26)=853  
+   600  gnodes(27)=854  
+   601  gnodes(28)=855  
+   602  gnodes(29)=856  
+   603  gnodes(30)=857  
+   604  gnodes(31)=858  
+   605  gnodes(32)=859  
+   606  gnodes(33)=860  
+   607  gnodes(34)=861  
+   608  gnodes(35)=862  
+   609  gnodes(36)=863  
+   610  gnodes(37)=864  
+   611  gnodes(38)=865  
+   612  gnodes(39)=866  
+   613  gnodes(40)=867  
+   614  gnodes(41)=868  
+   615  gnodes(42)=869  
+   616  gnodes(43)=870  
+   617  gnodes(44)=871  
+   618  gnodes(45)=872  
+   619  gnodes(46)=873  
+   620  gnodes(47)=874  
+   621  gnodes(48)=875  
+   622  gnodes(49)=876  
+   623  gnodes(50)=877  
+   624  gnodes(51)=878  
+   625  gnodes(52)=879  
+   626  gnodes(53)=880  
+   627  gnodes(54)=881  
+   628  gnodes(55)=882  
+   629  gnodes(56)=883  
+   630  gnodes(57)=884  
+   631  gnodes(58)=885  
+   632  gnodes(59)=886  
+   633  gnodes(60)=887  
+   634  gnodes(61)=888  
+   635  gnodes(62)=889  
+   636  gnodes(63)=890  
+   637  gnodes(64)=891  
+   638  gnodes(65)=892  
+   639  gnodes(66)=893  
+   640  gnodes(67)=894  
+   641  gnodes(68)=895  
+   642  gnodes(69)=896  
+   643  gnodes(70)=897  
+   644  gnodes(71)=898  
+   645  gnodes(72)=899  
+   646  gnodes(73)=900  
+   647  gnodes(74)=901  
+   648  gnodes(75)=902  
+   649  gnodes(76)=903  
+   650  gnodes(77)=904  
+   651  gnodes(78)=905  
+   652  gnodes(79)=906  
+   653  gnodes(80)=907  
+   654  gnodes(81)=908  
+   655  gnodes(82)=909  
+   656  gnodes(83)=910  
+   657  gnodes(84)=911  
+   658  gnodes(85)=912  
+   659  gnodes(86)=913  
+   660  gnodes(87)=914  
+   661  gnodes(88)=915  
+   662  gnodes(89)=916  
+   663  gnodes(90)=917  
+   664  gnodes(91)=918  
+   665  gnodes(92)=919  
+   666  gnodes(93)=920  
+   667  gnodes(94)=921  
+   668  gnodes(95)=922  
+   669  gnodes(96)=923  
+   670  gnodes(97)=924  
+   671  gnodes(98)=925  
+   672  gnodes(99)=926  
+   673  gnodes(100)=927 
+   674  gnodes(101)=928 
+   675  gnodes(102)=929 
+   676  gnodes(103)=930 
+   677  gnodes(104)=931 
+   678  gnodes(105)=932 
+   679  gnodes(106)=933 
+   680  gnodes(107)=934 
+   681  gnodes(108)=935 
+   682  gnodes(109)=936 
+   683  gnodes(110)=937 
+   684  gnodes(111)=938 
+   685  gnodes(112)=5685
+   686  gnodes(113)=8344
+   687  gnodes(114)=8345
+   688  gnodes(115)=8346
+   689  gnodes(116)=8347
+   690  gnodes(117)=8348
+   691  gnodes(118)=8349
+   692  gnodes(119)=8350
+   693  gnodes(120)=8351
+   694  gnodes(121)=8352
+   695  gnodes(122)=8353
+   696  gnodes(123)=8354
+   697  gnodes(124)=8355
+   698  gnodes(125)=8356
+   699  gnodes(126)=8357
+   700  gnodes(127)=8358
+   701  gnodes(128)=8359
+   702  gnodes(129)=8360
+   703  *CFOPEN,nozzle_5_ply_001_gap,csv
+   704  SET,FIRST   
+   705  *DO,k,1,nsets   
+   706  *GET,tm,ACTIVE,0,SET,TIME   
+   707  *GET,ss,ACTIVE,0,SET,SBST   
+   708  *IF,ss,EQ,999999,EXIT   
+   709  *DO,j,1,129 
+   710  nd=gnodes(j)
+   711  *GET,ux,NODE,nd,U,X 
+   712  *GET,uy,NODE,nd,U,Y 
+   713  *VWRITE,tm,nd,ux,uy 
+   714  (4(E24.16,',')) 
+   715  *ENDDO  
+   716  *IF,k,LT,nsets,THEN 
+   717  SET,NEXT
+   718  *ENDIF  
+   719  *ENDDO  
+   720  *CFCLOS 
+   721  FINISH  
+   722  /CLEAR,NOSTART  
+   723  RESUME,'\\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_10_ply_001\case',db 
+   724  /POST1  
+   725  FILE,'\\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_10_ply_001\case',rst  
+   726  SET,LAST
+   727  *GET,nsets,ACTIVE,0,SET,NSET
+   728  *DIM,gnodes,ARRAY,101   
+   729  gnodes(1)=4 
+   730  gnodes(2)=5 
+   731  gnodes(3)=6 
+   732  gnodes(4)=7 
+   733  gnodes(5)=8 
+   734  gnodes(6)=9 
+   735  gnodes(7)=10
+   736  gnodes(8)=11
+   737  gnodes(9)=12
+   738  gnodes(10)=13   
+   739  gnodes(11)=477  
+   740  gnodes(12)=478  
+   741  gnodes(13)=479  
+   742  gnodes(14)=480  
+   743  gnodes(15)=481  
+   744  gnodes(16)=482  
+   745  gnodes(17)=483  
+   746  gnodes(18)=484  
+   747  gnodes(19)=485  
+   748  gnodes(20)=486  
+   749  gnodes(21)=487  
+   750  gnodes(22)=488  
+   751  gnodes(23)=489  
+   752  gnodes(24)=490  
+   753  gnodes(25)=491  
+   754  gnodes(26)=492  
+   755  gnodes(27)=493  
+   756  gnodes(28)=494  
+   757  gnodes(29)=495  
+   758  gnodes(30)=496  
+   759  gnodes(31)=497  
+   760  gnodes(32)=498  
+   761  gnodes(33)=499  
+   762  gnodes(34)=500  
+   763  gnodes(35)=501  
+   764  gnodes(36)=502  
+   765  gnodes(37)=503  
+   766  gnodes(38)=504  
+   767  gnodes(39)=505  
+   768  gnodes(40)=506  
+   769  gnodes(41)=507  
+   770  gnodes(42)=508  
+   771  gnodes(43)=509  
+   772  gnodes(44)=510  
+   773  gnodes(45)=511  
+   774  gnodes(46)=512  
+   775  gnodes(47)=513  
+   776  gnodes(48)=514  
+   777  gnodes(49)=515  
+   778  gnodes(50)=516  
+   779  gnodes(51)=517  
+   780  gnodes(52)=518  
+   781  gnodes(53)=519  
+   782  gnodes(54)=520  
+   783  gnodes(55)=521  
+   784  gnodes(56)=522  
+   785  gnodes(57)=523  
+   786  gnodes(58)=524  
+   787  gnodes(59)=525  
+   788  gnodes(60)=526  
+   789  gnodes(61)=527  
+   790  gnodes(62)=528  
+   791  gnodes(63)=529  
+   792  gnodes(64)=530  
+   793  gnodes(65)=531  
+   794  gnodes(66)=532  
+   795  gnodes(67)=533  
+   796  gnodes(68)=534  
+   797  gnodes(69)=535  
+   798  gnodes(70)=536  
+   799  gnodes(71)=537  
+   800  gnodes(72)=538  
+   801  gnodes(73)=539  
+   802  gnodes(74)=540  
+   803  gnodes(75)=541  
+   804  gnodes(76)=542  
+   805  gnodes(77)=543  
+   806  gnodes(78)=544  
+   807  gnodes(79)=545  
+   808  gnodes(80)=546  
+   809  gnodes(81)=547  
+   810  gnodes(82)=548  
+   811  gnodes(83)=549  
+   812  gnodes(84)=550  
+   813  gnodes(85)=4226 
+   814  gnodes(86)=5845 
+   815  gnodes(87)=5846 
+   816  gnodes(88)=5847 
+   817  gnodes(89)=5848 
+   818  gnodes(90)=5849 
+   819  gnodes(91)=5850 
+   820  gnodes(92)=5851 
+   821  gnodes(93)=5852 
+   822  gnodes(94)=5853 
+   823  gnodes(95)=5854 
+   824  gnodes(96)=5855 
+   825  gnodes(97)=5856 
+   826  gnodes(98)=5857 
+   827  gnodes(99)=5858 
+   828  gnodes(100)=5859
+   829  gnodes(101)=5860
+   830  *CFOPEN,nozzle_10_ply_001_gap,csv   
+   831  SET,FIRST   
+   832  *DO,k,1,nsets   
+   833  *GET,tm,ACTIVE,0,SET,TIME   
+   834  *GET,ss,ACTIVE,0,SET,SBST   
+   835  *IF,ss,EQ,999999,EXIT   
+   836  *DO,j,1,101 
+   837  nd=gnodes(j)
+   838  *GET,ux,NODE,nd,U,X 
+   839  *GET,uy,NODE,nd,U,Y 
+   840  *VWRITE,tm,nd,ux,uy 
+   841  (4(E24.16,',')) 
+   842  *ENDDO  
+   843  *IF,k,LT,nsets,THEN 
+   844  SET,NEXT
+   845  *ENDIF  
+   846  *ENDDO  
+   847  *CFCLOS 
+   848  FINISH  
+   849  /CLEAR,NOSTART  
+   850  RESUME,'\\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_5_al_mesh_001\case',db  
+   851  /POST1  
+   852  FILE,'\\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_5_al_mesh_001\case',rst   
+   853  SET,LAST
+   854  *GET,nsets,ACTIVE,0,SET,NSET
+   855  *DIM,gnodes,ARRAY,161   
+   856  gnodes(1)=4 
+   857  gnodes(2)=5 
+   858  gnodes(3)=6 
+   859  gnodes(4)=7 
+   860  gnodes(5)=8 
+   861  gnodes(6)=9 
+   862  gnodes(7)=10
+   863  gnodes(8)=11
+   864  gnodes(9)=12
+   865  gnodes(10)=13   
+   866  gnodes(11)=1108 
+   867  gnodes(12)=1109 
+   868  gnodes(13)=1110 
+   869  gnodes(14)=1111 
+   870  gnodes(15)=1112 
+   871  gnodes(16)=1113 
+   872  gnodes(17)=1114 
+   873  gnodes(18)=1115 
+   874  gnodes(19)=1116 
+   875  gnodes(20)=1117 
+   876  gnodes(21)=1118 
+   877  gnodes(22)=1119 
+   878  gnodes(23)=1120 
+   879  gnodes(24)=1121 
+   880  gnodes(25)=1122 
+   881  gnodes(26)=1123 
+   882  gnodes(27)=1124 
+   883  gnodes(28)=1125 
+   884  gnodes(29)=1126 
+   885  gnodes(30)=1127 
+   886  gnodes(31)=1128 
+   887  gnodes(32)=1129 
+   888  gnodes(33)=1130 
+   889  gnodes(34)=1131 
+   890  gnodes(35)=1132 
+   891  gnodes(36)=1133 
+   892  gnodes(37)=1134 
+   893  gnodes(38)=1135 
+   894  gnodes(39)=1136 
+   895  gnodes(40)=1137 
+   896  gnodes(41)=1138 
+   897  gnodes(42)=1139 
+   898  gnodes(43)=1140 
+   899  gnodes(44)=1141 
+   900  gnodes(45)=1142 
+   901  gnodes(46)=1143 
+   902  gnodes(47)=1144 
+   903  gnodes(48)=1145 
+   904  gnodes(49)=1146 
+   905  gnodes(50)=1147 
+   906  gnodes(51)=1148 
+   907  gnodes(52)=1149 
+   908  gnodes(53)=1150 
+   909  gnodes(54)=1151 
+   910  gnodes(55)=1152 
+   911  gnodes(56)=1153 
+   912  gnodes(57)=1154 
+   913  gnodes(58)=1155 
+   914  gnodes(59)=1156 
+   915  gnodes(60)=1157 
+   916  gnodes(61)=1158 
+   917  gnodes(62)=1159 
+   918  gnodes(63)=1160 
+   919  gnodes(64)=1161 
+   920  gnodes(65)=1162 
+   921  gnodes(66)=1163 
+   922  gnodes(67)=1164 
+   923  gnodes(68)=1165 
+   924  gnodes(69)=1166 
+   925  gnodes(70)=1167 
+   926  gnodes(71)=1168 
+   927  gnodes(72)=1169 
+   928  gnodes(73)=1170 
+   929  gnodes(74)=1171 
+   930  gnodes(75)=1172 
+   931  gnodes(76)=1173 
+   932  gnodes(77)=1174 
+   933  gnodes(78)=1175 
+   934  gnodes(79)=1176 
+   935  gnodes(80)=1177 
+   936  gnodes(81)=1178 
+   937  gnodes(82)=1179 
+   938  gnodes(83)=1180 
+   939  gnodes(84)=1181 
+   940  gnodes(85)=1182 
+   941  gnodes(86)=1183 
+   942  gnodes(87)=1184 
+   943  gnodes(88)=1185 
+   944  gnodes(89)=1186 
+   945  gnodes(90)=1187 
+   946  gnodes(91)=1188 
+   947  gnodes(92)=1189 
+   948  gnodes(93)=1190 
+   949  gnodes(94)=1191 
+   950  gnodes(95)=1192 
+   951  gnodes(96)=1193 
+   952  gnodes(97)=1194 
+   953  gnodes(98)=1195 
+   954  gnodes(99)=1196 
+   955  gnodes(100)=1197
+   956  gnodes(101)=1198
+   957  gnodes(102)=1199
+   958  gnodes(103)=1200
+   959  gnodes(104)=1201
+   960  gnodes(105)=1202
+   961  gnodes(106)=1203
+   962  gnodes(107)=1204
+   963  gnodes(108)=1205
+   964  gnodes(109)=1206
+   965  gnodes(110)=1207
+   966  gnodes(111)=1208
+   967  gnodes(112)=1209
+   968  gnodes(113)=1210
+   969  gnodes(114)=1211
+   970  gnodes(115)=1212
+   971  gnodes(116)=1213
+   972  gnodes(117)=1214
+   973  gnodes(118)=1215
+   974  gnodes(119)=1216
+   975  gnodes(120)=1217
+   976  gnodes(121)=1218
+   977  gnodes(122)=1219
+   978  gnodes(123)=1220
+   979  gnodes(124)=1221
+   980  gnodes(125)=1222
+   981  gnodes(126)=1223
+   982  gnodes(127)=1224
+   983  gnodes(128)=1225
+   984  gnodes(129)=1226
+   985  gnodes(130)=1227
+   986  gnodes(131)=1228
+   987  gnodes(132)=1229
+   988  gnodes(133)=1230
+   989  gnodes(134)=1231
+   990  gnodes(135)=1232
+   991  gnodes(136)=1233
+   992  gnodes(137)=1234
+   993  gnodes(138)=1235
+   994  gnodes(139)=9364
+   995  gnodes(140)=14882   
+   996  gnodes(141)=14883   
+   997  gnodes(142)=14884   
+   998  gnodes(143)=14885   
+   999  gnodes(144)=14886   
+  1000  gnodes(145)=14887   
+  1001  gnodes(146)=14888   
+  1002  gnodes(147)=14889   
+  1003  gnodes(148)=14890   
+  1004  gnodes(149)=14891   
+  1005  gnodes(150)=14892   
+  1006  gnodes(151)=14893   
+  1007  gnodes(152)=14894   
+  1008  gnodes(153)=14895   
+  1009  gnodes(154)=14896   
+  1010  gnodes(155)=14897   
+  1011  gnodes(156)=14898   
+  1012  gnodes(157)=14899   
+  1013  gnodes(158)=14900   
+  1014  gnodes(159)=14901   
+  1015  gnodes(160)=14902   
+  1016  gnodes(161)=14903   
+  1017  *CFOPEN,nozzle_5_al_mesh_001_gap,csv
+  1018  SET,FIRST   
+  1019  *DO,k,1,nsets   
+  1020  *GET,tm,ACTIVE,0,SET,TIME   
+  1021  *GET,ss,ACTIVE,0,SET,SBST   
+  1022  *IF,ss,EQ,999999,EXIT   
+  1023  *DO,j,1,161 
+  1024  nd=gnodes(j)
+  1025  *GET,ux,NODE,nd,U,X 
+  1026  *GET,uy,NODE,nd,U,Y 
+  1027  *VWRITE,tm,nd,ux,uy 
+  1028  (4(E24.16,',')) 
+  1029  *ENDDO  
+  1030  *IF,k,LT,nsets,THEN 
+  1031  SET,NEXT
+  1032  *ENDIF  
+  1033  *ENDDO  
+  1034  *CFCLOS 
+  1035  FINISH  
+  1036  /CLEAR,NOSTART  
+  1037  RESUME,'\\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_5_al_time_001\case',db  
+  1038  /POST1  
+  1039  FILE,'\\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_5_al_time_001\case',rst   
+  1040  SET,LAST
+  1041  *GET,nsets,ACTIVE,0,SET,NSET
+  1042  *DIM,gnodes,ARRAY,129   
+  1043  gnodes(1)=4 
+  1044  gnodes(2)=5 
+  1045  gnodes(3)=6 
+  1046  gnodes(4)=7 
+  1047  gnodes(5)=8 
+  1048  gnodes(6)=9 
+  1049  gnodes(7)=10
+  1050  gnodes(8)=11
+  1051  gnodes(9)=12
+  1052  gnodes(10)=13   
+  1053  gnodes(11)=838  
+  1054  gnodes(12)=839  
+  1055  gnodes(13)=840  
+  1056  gnodes(14)=841  
+  1057  gnodes(15)=842  
+  1058  gnodes(16)=843  
+  1059  gnodes(17)=844  
+  1060  gnodes(18)=845  
+  1061  gnodes(19)=846  
+  1062  gnodes(20)=847  
+  1063  gnodes(21)=848  
+  1064  gnodes(22)=849  
+  1065  gnodes(23)=850  
+  1066  gnodes(24)=851  
+  1067  gnodes(25)=852  
+  1068  gnodes(26)=853  
+  1069  gnodes(27)=854  
+  1070  gnodes(28)=855  
+  1071  gnodes(29)=856  
+  1072  gnodes(30)=857  
+  1073  gnodes(31)=858  
+  1074  gnodes(32)=859  
+  1075  gnodes(33)=860  
+  1076  gnodes(34)=861  
+  1077  gnodes(35)=862  
+  1078  gnodes(36)=863  
+  1079  gnodes(37)=864  
+  1080  gnodes(38)=865  
+  1081  gnodes(39)=866  
+  1082  gnodes(40)=867  
+  1083  gnodes(41)=868  
+  1084  gnodes(42)=869  
+  1085  gnodes(43)=870  
+  1086  gnodes(44)=871  
+  1087  gnodes(45)=872  
+  1088  gnodes(46)=873  
+  1089  gnodes(47)=874  
+  1090  gnodes(48)=875  
+  1091  gnodes(49)=876  
+  1092  gnodes(50)=877  
+  1093  gnodes(51)=878  
+  1094  gnodes(52)=879  
+  1095  gnodes(53)=880  
+  1096  gnodes(54)=881  
+  1097  gnodes(55)=882  
+  1098  gnodes(56)=883  
+  1099  gnodes(57)=884  
+  1100  gnodes(58)=885  
+  1101  gnodes(59)=886  
+  1102  gnodes(60)=887  
+  1103  gnodes(61)=888  
+  1104  gnodes(62)=889  
+  1105  gnodes(63)=890  
+  1106  gnodes(64)=891  
+  1107  gnodes(65)=892  
+  1108  gnodes(66)=893  
+  1109  gnodes(67)=894  
+  1110  gnodes(68)=895  
+  1111  gnodes(69)=896  
+  1112  gnodes(70)=897  
+  1113  gnodes(71)=898  
+  1114  gnodes(72)=899  
+  1115  gnodes(73)=900  
+  1116  gnodes(74)=901  
+  1117  gnodes(75)=902  
+  1118  gnodes(76)=903  
+  1119  gnodes(77)=904  
+  1120  gnodes(78)=905  
+  1121  gnodes(79)=906  
+  1122  gnodes(80)=907  
+  1123  gnodes(81)=908  
+  1124  gnodes(82)=909  
+  1125  gnodes(83)=910  
+  1126  gnodes(84)=911  
+  1127  gnodes(85)=912  
+  1128  gnodes(86)=913  
+  1129  gnodes(87)=914  
+  1130  gnodes(88)=915  
+  1131  gnodes(89)=916  
+  1132  gnodes(90)=917  
+  1133  gnodes(91)=918  
+  1134  gnodes(92)=919  
+  1135  gnodes(93)=920  
+  1136  gnodes(94)=921  
+  1137  gnodes(95)=922  
+  1138  gnodes(96)=923  
+  1139  gnodes(97)=924  
+  1140  gnodes(98)=925  
+  1141  gnodes(99)=926  
+  1142  gnodes(100)=927 
+  1143  gnodes(101)=928 
+  1144  gnodes(102)=929 
+  1145  gnodes(103)=930 
+  1146  gnodes(104)=931 
+  1147  gnodes(105)=932 
+  1148  gnodes(106)=933 
+  1149  gnodes(107)=934 
+  1150  gnodes(108)=935 
+  1151  gnodes(109)=936 
+  1152  gnodes(110)=937 
+  1153  gnodes(111)=938 
+  1154  gnodes(112)=5692
+  1155  gnodes(113)=9149
+  1156  gnodes(114)=9150
+  1157  gnodes(115)=9151
+  1158  gnodes(116)=9152
+  1159  gnodes(117)=9153
+  1160  gnodes(118)=9154
+  1161  gnodes(119)=9155
+  1162  gnodes(120)=9156
+  1163  gnodes(121)=9157
+  1164  gnodes(122)=9158
+  1165  gnodes(123)=9159
+  1166  gnodes(124)=9160
+  1167  gnodes(125)=9161
+  1168  gnodes(126)=9162
+  1169  gnodes(127)=9163
+  1170  gnodes(128)=9164
+  1171  gnodes(129)=9165
+  1172  *CFOPEN,nozzle_5_al_time_001_gap,csv
+  1173  SET,FIRST   
+  1174  *DO,k,1,nsets   
+  1175  *GET,tm,ACTIVE,0,SET,TIME   
+  1176  *GET,ss,ACTIVE,0,SET,SBST   
+  1177  *IF,ss,EQ,999999,EXIT   
+  1178  *DO,j,1,129 
+  1179  nd=gnodes(j)
+  1180  *GET,ux,NODE,nd,U,X 
+  1181  *GET,uy,NODE,nd,U,Y 
+  1182  *VWRITE,tm,nd,ux,uy 
+  1183  (4(E24.16,',')) 
+  1184  *ENDDO  
+  1185  *IF,k,LT,nsets,THEN 
+  1186  SET,NEXT
+  1187  *ENDIF  
+  1188  *ENDDO  
+  1189  *CFCLOS 
+  1190  FINISH  
+  1191  /EXIT,NOSAVE
+
+ RUN SETUP PROCEDURE FROM FILE= C:\Program Files\ANSYS Inc\v261\Ansys\apdl\start.ans
+
+ /INPUT FILE= C:\Program Files\ANSYS Inc\v261\Ansys\apdl\start.ans  LINE=       0
+
+ CLEAR MAPDL DATABASE AND RESTART
+
+ Ansys Mechanical Enterprise                       
+
+ RESUME ANSYS DATA FROM FILE NAME=\\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_5_cf_001\case.db                                                                                                                                                                
+
+ *** MAPDL GLOBAL STATUS *** 
+
+ TITLE = Native nozzle CAD local bonded lip axial pull                         
+         2 ELEM TYPES DEFINED    MAX ELEM TYPE NUMBER =             2
+     13909 ELEMENTS DEFINED      MAX ELEMENT NUMBER =           13909
+     14149 NODES DEFINED         MAX NODE NUMBER =              14149
+         4 MATERIALS DEFINED     MAX MATERIAL NUMBER =             10
+         0 REAL CONSTS DEFINED   MAX REAL CONST NUMBER =            0
+         0 SECTIONS DEFINED      MAX SECTION NUMBER =               0
+         0 COORD SYS DEFINED     MAX COORD SYS NUMBER =             0
+ 
+ ACTIVE COORDINATE SYSTEM             =          0  (CARTESIAN)
+ NUMBER OF DEFINED NODAL CONSTRAINTS  =         22
+ NUMBER OF DEFINED NODAL LOADS        =          0
+ NUMBER OF DEFINED COMPONENTS         =          3
+ NUMBER OF DEFINED ELEM SURFACE LOADS =          0
+ NUMBER OF DEFINED ELEM BODY LOADS    =          0
+ NUMBER OF DEFINED NODE BODY FORCES   =          0
+
+ INITIAL JOBNAME = case
+ CURRENT JOBNAME = case
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1.02       26.1     ***
+ Ansys Mechanical Enterprise                       
+ 01196637  VERSION=WINDOWS x64   18:23:22  DEC 04, 2026 Elapsed Time=     20.047
+
+ Native nozzle CAD local bonded lip axial pull                                 
+
+
+
+          ***** MAPDL RESULTS INTERPRETATION (POST1) *****
+
+ *** NOTE ***                            ELAPSED TIME =      20.049   TIME= 18:23:22
+ Reading results into the database (SET command) will update the current 
+ displacement and force boundary conditions in the database with the     
+ values from the results file for that load set.  Note that any          
+ subsequent solutions will use these values unless action is taken to    
+ either SAVE the current values or not overwrite them (/EXIT,NOSAVE).    
+
+ DATA FILE CHANGED TO FILE= \\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_5_cf_001\case.rst
+
+
+ USE LAST SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=   100  CUMULATIVE ITERATION=   160
+   TIME/FREQUENCY=  1.0000    
+ TITLE= Native nozzle CAD local bonded lip axial pull                           
+
+ *GET  NSETS     FROM  ACTI  ITEM=SET  NSET  VALUE=  100.000000    
+
+ SET PARAMETER DIMENSIONS ON  GNODES TYPE=ARRA  DIMENSIONS=   129     1     1
+
+ PARAMETER GNODES(1) =     4.000000000    
+
+ PARAMETER GNODES(2) =     5.000000000    
+
+ PARAMETER GNODES(3) =     6.000000000    
+
+ PARAMETER GNODES(4) =     7.000000000    
+
+ PARAMETER GNODES(5) =     8.000000000    
+
+ PARAMETER GNODES(6) =     9.000000000    
+
+ PARAMETER GNODES(7) =     10.00000000    
+
+ PARAMETER GNODES(8) =     11.00000000    
+
+ PARAMETER GNODES(9) =     12.00000000    
+
+ PARAMETER GNODES(10) =     13.00000000    
+
+ PARAMETER GNODES(11) =     838.0000000    
+
+ PARAMETER GNODES(12) =     839.0000000    
+
+ PARAMETER GNODES(13) =     840.0000000    
+
+ PARAMETER GNODES(14) =     841.0000000    
+
+ PARAMETER GNODES(15) =     842.0000000    
+
+ PARAMETER GNODES(16) =     843.0000000    
+
+ PARAMETER GNODES(17) =     844.0000000    
+
+ PARAMETER GNODES(18) =     845.0000000    
+
+ PARAMETER GNODES(19) =     846.0000000    
+
+ PARAMETER GNODES(20) =     847.0000000    
+
+ PARAMETER GNODES(21) =     848.0000000    
+
+ PARAMETER GNODES(22) =     849.0000000    
+
+ PARAMETER GNODES(23) =     850.0000000    
+
+ PARAMETER GNODES(24) =     851.0000000    
+
+ PARAMETER GNODES(25) =     852.0000000    
+
+ PARAMETER GNODES(26) =     853.0000000    
+
+ PARAMETER GNODES(27) =     854.0000000    
+
+ PARAMETER GNODES(28) =     855.0000000    
+
+ PARAMETER GNODES(29) =     856.0000000    
+
+ PARAMETER GNODES(30) =     857.0000000    
+
+ PARAMETER GNODES(31) =     858.0000000    
+
+ PARAMETER GNODES(32) =     859.0000000    
+
+ PARAMETER GNODES(33) =     860.0000000    
+
+ PARAMETER GNODES(34) =     861.0000000    
+
+ PARAMETER GNODES(35) =     862.0000000    
+
+ PARAMETER GNODES(36) =     863.0000000    
+
+ PARAMETER GNODES(37) =     864.0000000    
+
+ PARAMETER GNODES(38) =     865.0000000    
+
+ PARAMETER GNODES(39) =     866.0000000    
+
+ PARAMETER GNODES(40) =     867.0000000    
+
+ PARAMETER GNODES(41) =     868.0000000    
+
+ PARAMETER GNODES(42) =     869.0000000    
+
+ PARAMETER GNODES(43) =     870.0000000    
+
+ PARAMETER GNODES(44) =     871.0000000    
+
+ PARAMETER GNODES(45) =     872.0000000    
+
+ PARAMETER GNODES(46) =     873.0000000    
+
+ PARAMETER GNODES(47) =     874.0000000    
+
+ PARAMETER GNODES(48) =     875.0000000    
+
+ PARAMETER GNODES(49) =     876.0000000    
+
+ PARAMETER GNODES(50) =     877.0000000    
+
+ PARAMETER GNODES(51) =     878.0000000    
+
+ PARAMETER GNODES(52) =     879.0000000    
+
+ PARAMETER GNODES(53) =     880.0000000    
+
+ PARAMETER GNODES(54) =     881.0000000    
+
+ PARAMETER GNODES(55) =     882.0000000    
+
+ PARAMETER GNODES(56) =     883.0000000    
+
+ PARAMETER GNODES(57) =     884.0000000    
+
+ PARAMETER GNODES(58) =     885.0000000    
+
+ PARAMETER GNODES(59) =     886.0000000    
+
+ PARAMETER GNODES(60) =     887.0000000    
+
+ PARAMETER GNODES(61) =     888.0000000    
+
+ PARAMETER GNODES(62) =     889.0000000    
+
+ PARAMETER GNODES(63) =     890.0000000    
+
+ PARAMETER GNODES(64) =     891.0000000    
+
+ PARAMETER GNODES(65) =     892.0000000    
+
+ PARAMETER GNODES(66) =     893.0000000    
+
+ PARAMETER GNODES(67) =     894.0000000    
+
+ PARAMETER GNODES(68) =     895.0000000    
+
+ PARAMETER GNODES(69) =     896.0000000    
+
+ PARAMETER GNODES(70) =     897.0000000    
+
+ PARAMETER GNODES(71) =     898.0000000    
+
+ PARAMETER GNODES(72) =     899.0000000    
+
+ PARAMETER GNODES(73) =     900.0000000    
+
+ PARAMETER GNODES(74) =     901.0000000    
+
+ PARAMETER GNODES(75) =     902.0000000    
+
+ PARAMETER GNODES(76) =     903.0000000    
+
+ PARAMETER GNODES(77) =     904.0000000    
+
+ PARAMETER GNODES(78) =     905.0000000    
+
+ PARAMETER GNODES(79) =     906.0000000    
+
+ PARAMETER GNODES(80) =     907.0000000    
+
+ PARAMETER GNODES(81) =     908.0000000    
+
+ PARAMETER GNODES(82) =     909.0000000    
+
+ PARAMETER GNODES(83) =     910.0000000    
+
+ PARAMETER GNODES(84) =     911.0000000    
+
+ PARAMETER GNODES(85) =     912.0000000    
+
+ PARAMETER GNODES(86) =     913.0000000    
+
+ PARAMETER GNODES(87) =     914.0000000    
+
+ PARAMETER GNODES(88) =     915.0000000    
+
+ PARAMETER GNODES(89) =     916.0000000    
+
+ PARAMETER GNODES(90) =     917.0000000    
+
+ PARAMETER GNODES(91) =     918.0000000    
+
+ PARAMETER GNODES(92) =     919.0000000    
+
+ PARAMETER GNODES(93) =     920.0000000    
+
+ PARAMETER GNODES(94) =     921.0000000    
+
+ PARAMETER GNODES(95) =     922.0000000    
+
+ PARAMETER GNODES(96) =     923.0000000    
+
+ PARAMETER GNODES(97) =     924.0000000    
+
+ PARAMETER GNODES(98) =     925.0000000    
+
+ PARAMETER GNODES(99) =     926.0000000    
+
+ PARAMETER GNODES(100) =     927.0000000    
+
+ PARAMETER GNODES(101) =     928.0000000    
+
+ PARAMETER GNODES(102) =     929.0000000    
+
+ PARAMETER GNODES(103) =     930.0000000    
+
+ PARAMETER GNODES(104) =     931.0000000    
+
+ PARAMETER GNODES(105) =     932.0000000    
+
+ PARAMETER GNODES(106) =     933.0000000    
+
+ PARAMETER GNODES(107) =     934.0000000    
+
+ PARAMETER GNODES(108) =     935.0000000    
+
+ PARAMETER GNODES(109) =     936.0000000    
+
+ PARAMETER GNODES(110) =     937.0000000    
+
+ PARAMETER GNODES(111) =     938.0000000    
+
+ PARAMETER GNODES(112) =     8196.000000    
+
+ PARAMETER GNODES(113) =     9195.000000    
+
+ PARAMETER GNODES(114) =     9196.000000    
+
+ PARAMETER GNODES(115) =     9197.000000    
+
+ PARAMETER GNODES(116) =     9198.000000    
+
+ PARAMETER GNODES(117) =     9199.000000    
+
+ PARAMETER GNODES(118) =     9200.000000    
+
+ PARAMETER GNODES(119) =     9201.000000    
+
+ PARAMETER GNODES(120) =     9202.000000    
+
+ PARAMETER GNODES(121) =     9203.000000    
+
+ PARAMETER GNODES(122) =     9204.000000    
+
+ PARAMETER GNODES(123) =     9205.000000    
+
+ PARAMETER GNODES(124) =     9206.000000    
+
+ PARAMETER GNODES(125) =     9207.000000    
+
+ PARAMETER GNODES(126) =     9208.000000    
+
+ PARAMETER GNODES(127) =     9209.000000    
+
+ PARAMETER GNODES(128) =     9210.000000    
+
+ PARAMETER GNODES(129) =     9211.000000    
+
+ OPENED FILE= nozzle_5_cf_001_gap.csv FOR COMMAND FILE DATA 
+
+
+
+ USE FIRST SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=     1  CUMULATIVE ITERATION=     2
+   TIME/FREQUENCY= 0.10000E-01
+ TITLE= Native nozzle CAD local bonded lip axial pull                           
+
+ *DO LOOP ON PARAMETER= K FROM  1.0000     TO  100.00     BY  1.0000    
+
+ *GET  TM        FROM  ACTI  ITEM=SET  TIME  VALUE= 0.100000000E-01
+
+ *GET  SS        FROM  ACTI  ITEM=SET  SBST  VALUE=  1.00000000    
+
+ *IF  ss  ( =   1.00000     )  EQ  
+      999999  ( =   999999.     )  EXIT    
+
+ *DO LOOP ON PARAMETER= J FROM  1.0000     TO  129.00     BY  1.0000    
+
+ PARAMETER ND =     4.000000000    
+
+ *GET  UX        FROM  NODE      4  ITEM=U    X     VALUE=-0.496328991E-06
+
+ *GET  UY        FROM  NODE      4  ITEM=U    Y     VALUE=-0.522812763E-05
+
+ *ENDDO  INDEX= J                               
+
+ *IF  k  ( =   1.00000     )  LT  
+      nsets  ( =   100.000     )  THEN    
+
+
+ USE NEXT SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=     2  CUMULATIVE ITERATION=     4
+   TIME/FREQUENCY= 0.20000E-01
+ TITLE= Native nozzle CAD local bonded lip axial pull                           
+
+ *ENDIF
+
+ *ENDDO  INDEX= K                               
+
+  COMMAND FILE CLOSED 
+
+
+ EXIT THE MAPDL POST1 DATABASE PROCESSOR
+
+
+ ***** ROUTINE COMPLETED *****  ELAPSED TIME =        28.679
+
+
+
+ CLEAR MAPDL DATABASE AND RESTART
+
+ Ansys Mechanical Enterprise                       
+
+ RESUME ANSYS DATA FROM FILE NAME=\\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_10_cf_001\case.db                                                                                                                                                               
+
+ *** MAPDL GLOBAL STATUS *** 
+
+ TITLE = Native nozzle CAD local bonded lip axial pull                         
+         2 ELEM TYPES DEFINED    MAX ELEM TYPE NUMBER =             2
+      8871 ELEMENTS DEFINED      MAX ELEMENT NUMBER =            8871
+      9110 NODES DEFINED         MAX NODE NUMBER =               9110
+         4 MATERIALS DEFINED     MAX MATERIAL NUMBER =             10
+         0 REAL CONSTS DEFINED   MAX REAL CONST NUMBER =            0
+         0 SECTIONS DEFINED      MAX SECTION NUMBER =               0
+         0 COORD SYS DEFINED     MAX COORD SYS NUMBER =             0
+ 
+ ACTIVE COORDINATE SYSTEM             =          0  (CARTESIAN)
+ NUMBER OF DEFINED NODAL CONSTRAINTS  =         22
+ NUMBER OF DEFINED NODAL LOADS        =          0
+ NUMBER OF DEFINED COMPONENTS         =          3
+ NUMBER OF DEFINED ELEM SURFACE LOADS =          0
+ NUMBER OF DEFINED ELEM BODY LOADS    =          0
+ NUMBER OF DEFINED NODE BODY FORCES   =          0
+
+ INITIAL JOBNAME = case
+ CURRENT JOBNAME = case
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1.02       26.1     ***
+ Ansys Mechanical Enterprise                       
+ 01196637  VERSION=WINDOWS x64   18:23:31  DEC 04, 2026 Elapsed Time=     28.845
+
+ Native nozzle CAD local bonded lip axial pull                                 
+
+
+
+          ***** MAPDL RESULTS INTERPRETATION (POST1) *****
+
+ DATA FILE CHANGED TO FILE= \\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_10_cf_001\case.rst
+
+
+ USE LAST SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=   100  CUMULATIVE ITERATION=   165
+   TIME/FREQUENCY=  1.0000    
+ TITLE= Native nozzle CAD local bonded lip axial pull                           
+
+ *GET  NSETS     FROM  ACTI  ITEM=SET  NSET  VALUE=  100.000000    
+
+ SET PARAMETER DIMENSIONS ON  GNODES TYPE=ARRA  DIMENSIONS=   101     1     1
+
+ PARAMETER GNODES(1) =     4.000000000    
+
+ PARAMETER GNODES(2) =     5.000000000    
+
+ PARAMETER GNODES(3) =     6.000000000    
+
+ PARAMETER GNODES(4) =     7.000000000    
+
+ PARAMETER GNODES(5) =     8.000000000    
+
+ PARAMETER GNODES(6) =     9.000000000    
+
+ PARAMETER GNODES(7) =     10.00000000    
+
+ PARAMETER GNODES(8) =     11.00000000    
+
+ PARAMETER GNODES(9) =     12.00000000    
+
+ PARAMETER GNODES(10) =     13.00000000    
+
+ PARAMETER GNODES(11) =     477.0000000    
+
+ PARAMETER GNODES(12) =     478.0000000    
+
+ PARAMETER GNODES(13) =     479.0000000    
+
+ PARAMETER GNODES(14) =     480.0000000    
+
+ PARAMETER GNODES(15) =     481.0000000    
+
+ PARAMETER GNODES(16) =     482.0000000    
+
+ PARAMETER GNODES(17) =     483.0000000    
+
+ PARAMETER GNODES(18) =     484.0000000    
+
+ PARAMETER GNODES(19) =     485.0000000    
+
+ PARAMETER GNODES(20) =     486.0000000    
+
+ PARAMETER GNODES(21) =     487.0000000    
+
+ PARAMETER GNODES(22) =     488.0000000    
+
+ PARAMETER GNODES(23) =     489.0000000    
+
+ PARAMETER GNODES(24) =     490.0000000    
+
+ PARAMETER GNODES(25) =     491.0000000    
+
+ PARAMETER GNODES(26) =     492.0000000    
+
+ PARAMETER GNODES(27) =     493.0000000    
+
+ PARAMETER GNODES(28) =     494.0000000    
+
+ PARAMETER GNODES(29) =     495.0000000    
+
+ PARAMETER GNODES(30) =     496.0000000    
+
+ PARAMETER GNODES(31) =     497.0000000    
+
+ PARAMETER GNODES(32) =     498.0000000    
+
+ PARAMETER GNODES(33) =     499.0000000    
+
+ PARAMETER GNODES(34) =     500.0000000    
+
+ PARAMETER GNODES(35) =     501.0000000    
+
+ PARAMETER GNODES(36) =     502.0000000    
+
+ PARAMETER GNODES(37) =     503.0000000    
+
+ PARAMETER GNODES(38) =     504.0000000    
+
+ PARAMETER GNODES(39) =     505.0000000    
+
+ PARAMETER GNODES(40) =     506.0000000    
+
+ PARAMETER GNODES(41) =     507.0000000    
+
+ PARAMETER GNODES(42) =     508.0000000    
+
+ PARAMETER GNODES(43) =     509.0000000    
+
+ PARAMETER GNODES(44) =     510.0000000    
+
+ PARAMETER GNODES(45) =     511.0000000    
+
+ PARAMETER GNODES(46) =     512.0000000    
+
+ PARAMETER GNODES(47) =     513.0000000    
+
+ PARAMETER GNODES(48) =     514.0000000    
+
+ PARAMETER GNODES(49) =     515.0000000    
+
+ PARAMETER GNODES(50) =     516.0000000    
+
+ PARAMETER GNODES(51) =     517.0000000    
+
+ PARAMETER GNODES(52) =     518.0000000    
+
+ PARAMETER GNODES(53) =     519.0000000    
+
+ PARAMETER GNODES(54) =     520.0000000    
+
+ PARAMETER GNODES(55) =     521.0000000    
+
+ PARAMETER GNODES(56) =     522.0000000    
+
+ PARAMETER GNODES(57) =     523.0000000    
+
+ PARAMETER GNODES(58) =     524.0000000    
+
+ PARAMETER GNODES(59) =     525.0000000    
+
+ PARAMETER GNODES(60) =     526.0000000    
+
+ PARAMETER GNODES(61) =     527.0000000    
+
+ PARAMETER GNODES(62) =     528.0000000    
+
+ PARAMETER GNODES(63) =     529.0000000    
+
+ PARAMETER GNODES(64) =     530.0000000    
+
+ PARAMETER GNODES(65) =     531.0000000    
+
+ PARAMETER GNODES(66) =     532.0000000    
+
+ PARAMETER GNODES(67) =     533.0000000    
+
+ PARAMETER GNODES(68) =     534.0000000    
+
+ PARAMETER GNODES(69) =     535.0000000    
+
+ PARAMETER GNODES(70) =     536.0000000    
+
+ PARAMETER GNODES(71) =     537.0000000    
+
+ PARAMETER GNODES(72) =     538.0000000    
+
+ PARAMETER GNODES(73) =     539.0000000    
+
+ PARAMETER GNODES(74) =     540.0000000    
+
+ PARAMETER GNODES(75) =     541.0000000    
+
+ PARAMETER GNODES(76) =     542.0000000    
+
+ PARAMETER GNODES(77) =     543.0000000    
+
+ PARAMETER GNODES(78) =     544.0000000    
+
+ PARAMETER GNODES(79) =     545.0000000    
+
+ PARAMETER GNODES(80) =     546.0000000    
+
+ PARAMETER GNODES(81) =     547.0000000    
+
+ PARAMETER GNODES(82) =     548.0000000    
+
+ PARAMETER GNODES(83) =     549.0000000    
+
+ PARAMETER GNODES(84) =     550.0000000    
+
+ PARAMETER GNODES(85) =     5698.000000    
+
+ PARAMETER GNODES(86) =     6272.000000    
+
+ PARAMETER GNODES(87) =     6273.000000    
+
+ PARAMETER GNODES(88) =     6274.000000    
+
+ PARAMETER GNODES(89) =     6275.000000    
+
+ PARAMETER GNODES(90) =     6276.000000    
+
+ PARAMETER GNODES(91) =     6277.000000    
+
+ PARAMETER GNODES(92) =     6278.000000    
+
+ PARAMETER GNODES(93) =     6279.000000    
+
+ PARAMETER GNODES(94) =     6280.000000    
+
+ PARAMETER GNODES(95) =     6281.000000    
+
+ PARAMETER GNODES(96) =     6282.000000    
+
+ PARAMETER GNODES(97) =     6283.000000    
+
+ PARAMETER GNODES(98) =     6284.000000    
+
+ PARAMETER GNODES(99) =     6285.000000    
+
+ PARAMETER GNODES(100) =     6286.000000    
+
+ PARAMETER GNODES(101) =     6287.000000    
+
+ OPENED FILE= nozzle_10_cf_001_gap.csv FOR COMMAND FILE DATA 
+
+
+
+ USE FIRST SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=     1  CUMULATIVE ITERATION=     2
+   TIME/FREQUENCY= 0.10000E-01
+ TITLE= Native nozzle CAD local bonded lip axial pull                           
+
+ *DO LOOP ON PARAMETER= K FROM  1.0000     TO  100.00     BY  1.0000    
+
+ *GET  TM        FROM  ACTI  ITEM=SET  TIME  VALUE= 0.100000000E-01
+
+ *GET  SS        FROM  ACTI  ITEM=SET  SBST  VALUE=  1.00000000    
+
+ *IF  ss  ( =   1.00000     )  EQ  
+      999999  ( =   999999.     )  EXIT    
+
+ *DO LOOP ON PARAMETER= J FROM  1.0000     TO  101.00     BY  1.0000    
+
+ PARAMETER ND =     4.000000000    
+
+ *GET  UX        FROM  NODE      4  ITEM=U    X     VALUE=-0.497082579E-06
+
+ *GET  UY        FROM  NODE      4  ITEM=U    Y     VALUE=-0.523296963E-05
+
+ *ENDDO  INDEX= J                               
+
+ *IF  k  ( =   1.00000     )  LT  
+      nsets  ( =   100.000     )  THEN    
+
+
+ USE NEXT SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=     2  CUMULATIVE ITERATION=     4
+   TIME/FREQUENCY= 0.20000E-01
+ TITLE= Native nozzle CAD local bonded lip axial pull                           
+
+ *ENDIF
+
+ *ENDDO  INDEX= K                               
+
+  COMMAND FILE CLOSED 
+
+
+ EXIT THE MAPDL POST1 DATABASE PROCESSOR
+
+
+ ***** ROUTINE COMPLETED *****  ELAPSED TIME =        34.410
+
+
+
+ CLEAR MAPDL DATABASE AND RESTART
+
+ Ansys Mechanical Enterprise                       
+
+ RESUME ANSYS DATA FROM FILE NAME=\\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_5_al_001\case.db                                                                                                                                                                
+
+ *** MAPDL GLOBAL STATUS *** 
+
+ TITLE = Native nozzle CAD local bonded lip axial pull                         
+         2 ELEM TYPES DEFINED    MAX ELEM TYPE NUMBER =             2
+     13815 ELEMENTS DEFINED      MAX ELEMENT NUMBER =           13815
+     14055 NODES DEFINED         MAX NODE NUMBER =              14055
+         4 MATERIALS DEFINED     MAX MATERIAL NUMBER =             10
+         0 REAL CONSTS DEFINED   MAX REAL CONST NUMBER =            0
+         0 SECTIONS DEFINED      MAX SECTION NUMBER =               0
+         0 COORD SYS DEFINED     MAX COORD SYS NUMBER =             0
+ 
+ ACTIVE COORDINATE SYSTEM             =          0  (CARTESIAN)
+ NUMBER OF DEFINED NODAL CONSTRAINTS  =         22
+ NUMBER OF DEFINED NODAL LOADS        =          0
+ NUMBER OF DEFINED COMPONENTS         =          3
+ NUMBER OF DEFINED ELEM SURFACE LOADS =          0
+ NUMBER OF DEFINED ELEM BODY LOADS    =          0
+ NUMBER OF DEFINED NODE BODY FORCES   =          0
+
+ INITIAL JOBNAME = case
+ CURRENT JOBNAME = case
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1.02       26.1     ***
+ Ansys Mechanical Enterprise                       
+ 01196637  VERSION=WINDOWS x64   18:23:37  DEC 04, 2026 Elapsed Time=     34.584
+
+ Native nozzle CAD local bonded lip axial pull                                 
+
+
+
+          ***** MAPDL RESULTS INTERPRETATION (POST1) *****
+
+ DATA FILE CHANGED TO FILE= \\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_5_al_001\case.rst
+
+
+ USE LAST SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=   100  CUMULATIVE ITERATION=   164
+   TIME/FREQUENCY=  1.0000    
+ TITLE= Native nozzle CAD local bonded lip axial pull                           
+
+ *GET  NSETS     FROM  ACTI  ITEM=SET  NSET  VALUE=  100.000000    
+
+ SET PARAMETER DIMENSIONS ON  GNODES TYPE=ARRA  DIMENSIONS=   129     1     1
+
+ PARAMETER GNODES(1) =     4.000000000    
+
+ PARAMETER GNODES(2) =     5.000000000    
+
+ PARAMETER GNODES(3) =     6.000000000    
+
+ PARAMETER GNODES(4) =     7.000000000    
+
+ PARAMETER GNODES(5) =     8.000000000    
+
+ PARAMETER GNODES(6) =     9.000000000    
+
+ PARAMETER GNODES(7) =     10.00000000    
+
+ PARAMETER GNODES(8) =     11.00000000    
+
+ PARAMETER GNODES(9) =     12.00000000    
+
+ PARAMETER GNODES(10) =     13.00000000    
+
+ PARAMETER GNODES(11) =     838.0000000    
+
+ PARAMETER GNODES(12) =     839.0000000    
+
+ PARAMETER GNODES(13) =     840.0000000    
+
+ PARAMETER GNODES(14) =     841.0000000    
+
+ PARAMETER GNODES(15) =     842.0000000    
+
+ PARAMETER GNODES(16) =     843.0000000    
+
+ PARAMETER GNODES(17) =     844.0000000    
+
+ PARAMETER GNODES(18) =     845.0000000    
+
+ PARAMETER GNODES(19) =     846.0000000    
+
+ PARAMETER GNODES(20) =     847.0000000    
+
+ PARAMETER GNODES(21) =     848.0000000    
+
+ PARAMETER GNODES(22) =     849.0000000    
+
+ PARAMETER GNODES(23) =     850.0000000    
+
+ PARAMETER GNODES(24) =     851.0000000    
+
+ PARAMETER GNODES(25) =     852.0000000    
+
+ PARAMETER GNODES(26) =     853.0000000    
+
+ PARAMETER GNODES(27) =     854.0000000    
+
+ PARAMETER GNODES(28) =     855.0000000    
+
+ PARAMETER GNODES(29) =     856.0000000    
+
+ PARAMETER GNODES(30) =     857.0000000    
+
+ PARAMETER GNODES(31) =     858.0000000    
+
+ PARAMETER GNODES(32) =     859.0000000    
+
+ PARAMETER GNODES(33) =     860.0000000    
+
+ PARAMETER GNODES(34) =     861.0000000    
+
+ PARAMETER GNODES(35) =     862.0000000    
+
+ PARAMETER GNODES(36) =     863.0000000    
+
+ PARAMETER GNODES(37) =     864.0000000    
+
+ PARAMETER GNODES(38) =     865.0000000    
+
+ PARAMETER GNODES(39) =     866.0000000    
+
+ PARAMETER GNODES(40) =     867.0000000    
+
+ PARAMETER GNODES(41) =     868.0000000    
+
+ PARAMETER GNODES(42) =     869.0000000    
+
+ PARAMETER GNODES(43) =     870.0000000    
+
+ PARAMETER GNODES(44) =     871.0000000    
+
+ PARAMETER GNODES(45) =     872.0000000    
+
+ PARAMETER GNODES(46) =     873.0000000    
+
+ PARAMETER GNODES(47) =     874.0000000    
+
+ PARAMETER GNODES(48) =     875.0000000    
+
+ PARAMETER GNODES(49) =     876.0000000    
+
+ PARAMETER GNODES(50) =     877.0000000    
+
+ PARAMETER GNODES(51) =     878.0000000    
+
+ PARAMETER GNODES(52) =     879.0000000    
+
+ PARAMETER GNODES(53) =     880.0000000    
+
+ PARAMETER GNODES(54) =     881.0000000    
+
+ PARAMETER GNODES(55) =     882.0000000    
+
+ PARAMETER GNODES(56) =     883.0000000    
+
+ PARAMETER GNODES(57) =     884.0000000    
+
+ PARAMETER GNODES(58) =     885.0000000    
+
+ PARAMETER GNODES(59) =     886.0000000    
+
+ PARAMETER GNODES(60) =     887.0000000    
+
+ PARAMETER GNODES(61) =     888.0000000    
+
+ PARAMETER GNODES(62) =     889.0000000    
+
+ PARAMETER GNODES(63) =     890.0000000    
+
+ PARAMETER GNODES(64) =     891.0000000    
+
+ PARAMETER GNODES(65) =     892.0000000    
+
+ PARAMETER GNODES(66) =     893.0000000    
+
+ PARAMETER GNODES(67) =     894.0000000    
+
+ PARAMETER GNODES(68) =     895.0000000    
+
+ PARAMETER GNODES(69) =     896.0000000    
+
+ PARAMETER GNODES(70) =     897.0000000    
+
+ PARAMETER GNODES(71) =     898.0000000    
+
+ PARAMETER GNODES(72) =     899.0000000    
+
+ PARAMETER GNODES(73) =     900.0000000    
+
+ PARAMETER GNODES(74) =     901.0000000    
+
+ PARAMETER GNODES(75) =     902.0000000    
+
+ PARAMETER GNODES(76) =     903.0000000    
+
+ PARAMETER GNODES(77) =     904.0000000    
+
+ PARAMETER GNODES(78) =     905.0000000    
+
+ PARAMETER GNODES(79) =     906.0000000    
+
+ PARAMETER GNODES(80) =     907.0000000    
+
+ PARAMETER GNODES(81) =     908.0000000    
+
+ PARAMETER GNODES(82) =     909.0000000    
+
+ PARAMETER GNODES(83) =     910.0000000    
+
+ PARAMETER GNODES(84) =     911.0000000    
+
+ PARAMETER GNODES(85) =     912.0000000    
+
+ PARAMETER GNODES(86) =     913.0000000    
+
+ PARAMETER GNODES(87) =     914.0000000    
+
+ PARAMETER GNODES(88) =     915.0000000    
+
+ PARAMETER GNODES(89) =     916.0000000    
+
+ PARAMETER GNODES(90) =     917.0000000    
+
+ PARAMETER GNODES(91) =     918.0000000    
+
+ PARAMETER GNODES(92) =     919.0000000    
+
+ PARAMETER GNODES(93) =     920.0000000    
+
+ PARAMETER GNODES(94) =     921.0000000    
+
+ PARAMETER GNODES(95) =     922.0000000    
+
+ PARAMETER GNODES(96) =     923.0000000    
+
+ PARAMETER GNODES(97) =     924.0000000    
+
+ PARAMETER GNODES(98) =     925.0000000    
+
+ PARAMETER GNODES(99) =     926.0000000    
+
+ PARAMETER GNODES(100) =     927.0000000    
+
+ PARAMETER GNODES(101) =     928.0000000    
+
+ PARAMETER GNODES(102) =     929.0000000    
+
+ PARAMETER GNODES(103) =     930.0000000    
+
+ PARAMETER GNODES(104) =     931.0000000    
+
+ PARAMETER GNODES(105) =     932.0000000    
+
+ PARAMETER GNODES(106) =     933.0000000    
+
+ PARAMETER GNODES(107) =     934.0000000    
+
+ PARAMETER GNODES(108) =     935.0000000    
+
+ PARAMETER GNODES(109) =     936.0000000    
+
+ PARAMETER GNODES(110) =     937.0000000    
+
+ PARAMETER GNODES(111) =     938.0000000    
+
+ PARAMETER GNODES(112) =     5692.000000    
+
+ PARAMETER GNODES(113) =     9149.000000    
+
+ PARAMETER GNODES(114) =     9150.000000    
+
+ PARAMETER GNODES(115) =     9151.000000    
+
+ PARAMETER GNODES(116) =     9152.000000    
+
+ PARAMETER GNODES(117) =     9153.000000    
+
+ PARAMETER GNODES(118) =     9154.000000    
+
+ PARAMETER GNODES(119) =     9155.000000    
+
+ PARAMETER GNODES(120) =     9156.000000    
+
+ PARAMETER GNODES(121) =     9157.000000    
+
+ PARAMETER GNODES(122) =     9158.000000    
+
+ PARAMETER GNODES(123) =     9159.000000    
+
+ PARAMETER GNODES(124) =     9160.000000    
+
+ PARAMETER GNODES(125) =     9161.000000    
+
+ PARAMETER GNODES(126) =     9162.000000    
+
+ PARAMETER GNODES(127) =     9163.000000    
+
+ PARAMETER GNODES(128) =     9164.000000    
+
+ PARAMETER GNODES(129) =     9165.000000    
+
+ OPENED FILE= nozzle_5_al_001_gap.csv FOR COMMAND FILE DATA 
+
+
+
+ USE FIRST SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=     1  CUMULATIVE ITERATION=     2
+   TIME/FREQUENCY= 0.10000E-01
+ TITLE= Native nozzle CAD local bonded lip axial pull                           
+
+ *DO LOOP ON PARAMETER= K FROM  1.0000     TO  100.00     BY  1.0000    
+
+ *GET  TM        FROM  ACTI  ITEM=SET  TIME  VALUE= 0.100000000E-01
+
+ *GET  SS        FROM  ACTI  ITEM=SET  SBST  VALUE=  1.00000000    
+
+ *IF  ss  ( =   1.00000     )  EQ  
+      999999  ( =   999999.     )  EXIT    
+
+ *DO LOOP ON PARAMETER= J FROM  1.0000     TO  129.00     BY  1.0000    
+
+ PARAMETER ND =     4.000000000    
+
+ *GET  UX        FROM  NODE      4  ITEM=U    X     VALUE=-0.495378475E-06
+
+ *GET  UY        FROM  NODE      4  ITEM=U    Y     VALUE=-0.522985226E-05
+
+ *ENDDO  INDEX= J                               
+
+ *IF  k  ( =   1.00000     )  LT  
+      nsets  ( =   100.000     )  THEN    
+
+
+ USE NEXT SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=     2  CUMULATIVE ITERATION=     4
+   TIME/FREQUENCY= 0.20000E-01
+ TITLE= Native nozzle CAD local bonded lip axial pull                           
+
+ *ENDIF
+
+ *ENDDO  INDEX= K                               
+
+  COMMAND FILE CLOSED 
+
+
+ EXIT THE MAPDL POST1 DATABASE PROCESSOR
+
+
+ ***** ROUTINE COMPLETED *****  ELAPSED TIME =        43.129
+
+
+
+ CLEAR MAPDL DATABASE AND RESTART
+
+ Ansys Mechanical Enterprise                       
+
+ RESUME ANSYS DATA FROM FILE NAME=\\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_10_al_001\case.db                                                                                                                                                               
+
+ *** MAPDL GLOBAL STATUS *** 
+
+ TITLE = Native nozzle CAD local bonded lip axial pull                         
+         2 ELEM TYPES DEFINED    MAX ELEM TYPE NUMBER =             2
+      8841 ELEMENTS DEFINED      MAX ELEMENT NUMBER =            8841
+      9080 NODES DEFINED         MAX NODE NUMBER =               9080
+         4 MATERIALS DEFINED     MAX MATERIAL NUMBER =             10
+         0 REAL CONSTS DEFINED   MAX REAL CONST NUMBER =            0
+         0 SECTIONS DEFINED      MAX SECTION NUMBER =               0
+         0 COORD SYS DEFINED     MAX COORD SYS NUMBER =             0
+ 
+ ACTIVE COORDINATE SYSTEM             =          0  (CARTESIAN)
+ NUMBER OF DEFINED NODAL CONSTRAINTS  =         22
+ NUMBER OF DEFINED NODAL LOADS        =          0
+ NUMBER OF DEFINED COMPONENTS         =          3
+ NUMBER OF DEFINED ELEM SURFACE LOADS =          0
+ NUMBER OF DEFINED ELEM BODY LOADS    =          0
+ NUMBER OF DEFINED NODE BODY FORCES   =          0
+
+ INITIAL JOBNAME = case
+ CURRENT JOBNAME = case
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1.02       26.1     ***
+ Ansys Mechanical Enterprise                       
+ 01196637  VERSION=WINDOWS x64   18:23:46  DEC 04, 2026 Elapsed Time=     43.291
+
+ Native nozzle CAD local bonded lip axial pull                                 
+
+
+
+          ***** MAPDL RESULTS INTERPRETATION (POST1) *****
+
+ DATA FILE CHANGED TO FILE= \\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_10_al_001\case.rst
+
+
+ USE LAST SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=   100  CUMULATIVE ITERATION=   173
+   TIME/FREQUENCY=  1.0000    
+ TITLE= Native nozzle CAD local bonded lip axial pull                           
+
+ *GET  NSETS     FROM  ACTI  ITEM=SET  NSET  VALUE=  100.000000    
+
+ SET PARAMETER DIMENSIONS ON  GNODES TYPE=ARRA  DIMENSIONS=   101     1     1
+
+ PARAMETER GNODES(1) =     4.000000000    
+
+ PARAMETER GNODES(2) =     5.000000000    
+
+ PARAMETER GNODES(3) =     6.000000000    
+
+ PARAMETER GNODES(4) =     7.000000000    
+
+ PARAMETER GNODES(5) =     8.000000000    
+
+ PARAMETER GNODES(6) =     9.000000000    
+
+ PARAMETER GNODES(7) =     10.00000000    
+
+ PARAMETER GNODES(8) =     11.00000000    
+
+ PARAMETER GNODES(9) =     12.00000000    
+
+ PARAMETER GNODES(10) =     13.00000000    
+
+ PARAMETER GNODES(11) =     477.0000000    
+
+ PARAMETER GNODES(12) =     478.0000000    
+
+ PARAMETER GNODES(13) =     479.0000000    
+
+ PARAMETER GNODES(14) =     480.0000000    
+
+ PARAMETER GNODES(15) =     481.0000000    
+
+ PARAMETER GNODES(16) =     482.0000000    
+
+ PARAMETER GNODES(17) =     483.0000000    
+
+ PARAMETER GNODES(18) =     484.0000000    
+
+ PARAMETER GNODES(19) =     485.0000000    
+
+ PARAMETER GNODES(20) =     486.0000000    
+
+ PARAMETER GNODES(21) =     487.0000000    
+
+ PARAMETER GNODES(22) =     488.0000000    
+
+ PARAMETER GNODES(23) =     489.0000000    
+
+ PARAMETER GNODES(24) =     490.0000000    
+
+ PARAMETER GNODES(25) =     491.0000000    
+
+ PARAMETER GNODES(26) =     492.0000000    
+
+ PARAMETER GNODES(27) =     493.0000000    
+
+ PARAMETER GNODES(28) =     494.0000000    
+
+ PARAMETER GNODES(29) =     495.0000000    
+
+ PARAMETER GNODES(30) =     496.0000000    
+
+ PARAMETER GNODES(31) =     497.0000000    
+
+ PARAMETER GNODES(32) =     498.0000000    
+
+ PARAMETER GNODES(33) =     499.0000000    
+
+ PARAMETER GNODES(34) =     500.0000000    
+
+ PARAMETER GNODES(35) =     501.0000000    
+
+ PARAMETER GNODES(36) =     502.0000000    
+
+ PARAMETER GNODES(37) =     503.0000000    
+
+ PARAMETER GNODES(38) =     504.0000000    
+
+ PARAMETER GNODES(39) =     505.0000000    
+
+ PARAMETER GNODES(40) =     506.0000000    
+
+ PARAMETER GNODES(41) =     507.0000000    
+
+ PARAMETER GNODES(42) =     508.0000000    
+
+ PARAMETER GNODES(43) =     509.0000000    
+
+ PARAMETER GNODES(44) =     510.0000000    
+
+ PARAMETER GNODES(45) =     511.0000000    
+
+ PARAMETER GNODES(46) =     512.0000000    
+
+ PARAMETER GNODES(47) =     513.0000000    
+
+ PARAMETER GNODES(48) =     514.0000000    
+
+ PARAMETER GNODES(49) =     515.0000000    
+
+ PARAMETER GNODES(50) =     516.0000000    
+
+ PARAMETER GNODES(51) =     517.0000000    
+
+ PARAMETER GNODES(52) =     518.0000000    
+
+ PARAMETER GNODES(53) =     519.0000000    
+
+ PARAMETER GNODES(54) =     520.0000000    
+
+ PARAMETER GNODES(55) =     521.0000000    
+
+ PARAMETER GNODES(56) =     522.0000000    
+
+ PARAMETER GNODES(57) =     523.0000000    
+
+ PARAMETER GNODES(58) =     524.0000000    
+
+ PARAMETER GNODES(59) =     525.0000000    
+
+ PARAMETER GNODES(60) =     526.0000000    
+
+ PARAMETER GNODES(61) =     527.0000000    
+
+ PARAMETER GNODES(62) =     528.0000000    
+
+ PARAMETER GNODES(63) =     529.0000000    
+
+ PARAMETER GNODES(64) =     530.0000000    
+
+ PARAMETER GNODES(65) =     531.0000000    
+
+ PARAMETER GNODES(66) =     532.0000000    
+
+ PARAMETER GNODES(67) =     533.0000000    
+
+ PARAMETER GNODES(68) =     534.0000000    
+
+ PARAMETER GNODES(69) =     535.0000000    
+
+ PARAMETER GNODES(70) =     536.0000000    
+
+ PARAMETER GNODES(71) =     537.0000000    
+
+ PARAMETER GNODES(72) =     538.0000000    
+
+ PARAMETER GNODES(73) =     539.0000000    
+
+ PARAMETER GNODES(74) =     540.0000000    
+
+ PARAMETER GNODES(75) =     541.0000000    
+
+ PARAMETER GNODES(76) =     542.0000000    
+
+ PARAMETER GNODES(77) =     543.0000000    
+
+ PARAMETER GNODES(78) =     544.0000000    
+
+ PARAMETER GNODES(79) =     545.0000000    
+
+ PARAMETER GNODES(80) =     546.0000000    
+
+ PARAMETER GNODES(81) =     547.0000000    
+
+ PARAMETER GNODES(82) =     548.0000000    
+
+ PARAMETER GNODES(83) =     549.0000000    
+
+ PARAMETER GNODES(84) =     550.0000000    
+
+ PARAMETER GNODES(85) =     4233.000000    
+
+ PARAMETER GNODES(86) =     6266.000000    
+
+ PARAMETER GNODES(87) =     6267.000000    
+
+ PARAMETER GNODES(88) =     6268.000000    
+
+ PARAMETER GNODES(89) =     6269.000000    
+
+ PARAMETER GNODES(90) =     6270.000000    
+
+ PARAMETER GNODES(91) =     6271.000000    
+
+ PARAMETER GNODES(92) =     6272.000000    
+
+ PARAMETER GNODES(93) =     6273.000000    
+
+ PARAMETER GNODES(94) =     6274.000000    
+
+ PARAMETER GNODES(95) =     6275.000000    
+
+ PARAMETER GNODES(96) =     6276.000000    
+
+ PARAMETER GNODES(97) =     6277.000000    
+
+ PARAMETER GNODES(98) =     6278.000000    
+
+ PARAMETER GNODES(99) =     6279.000000    
+
+ PARAMETER GNODES(100) =     6280.000000    
+
+ PARAMETER GNODES(101) =     6281.000000    
+
+ OPENED FILE= nozzle_10_al_001_gap.csv FOR COMMAND FILE DATA 
+
+
+
+ USE FIRST SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=     1  CUMULATIVE ITERATION=     2
+   TIME/FREQUENCY= 0.10000E-01
+ TITLE= Native nozzle CAD local bonded lip axial pull                           
+
+ *DO LOOP ON PARAMETER= K FROM  1.0000     TO  100.00     BY  1.0000    
+
+ *GET  TM        FROM  ACTI  ITEM=SET  TIME  VALUE= 0.100000000E-01
+
+ *GET  SS        FROM  ACTI  ITEM=SET  SBST  VALUE=  1.00000000    
+
+ *IF  ss  ( =   1.00000     )  EQ  
+      999999  ( =   999999.     )  EXIT    
+
+ *DO LOOP ON PARAMETER= J FROM  1.0000     TO  101.00     BY  1.0000    
+
+ PARAMETER ND =     4.000000000    
+
+ *GET  UX        FROM  NODE      4  ITEM=U    X     VALUE=-0.496089726E-06
+
+ *GET  UY        FROM  NODE      4  ITEM=U    Y     VALUE=-0.523474468E-05
+
+ *ENDDO  INDEX= J                               
+
+ *IF  k  ( =   1.00000     )  LT  
+      nsets  ( =   100.000     )  THEN    
+
+
+ USE NEXT SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=     2  CUMULATIVE ITERATION=     4
+   TIME/FREQUENCY= 0.20000E-01
+ TITLE= Native nozzle CAD local bonded lip axial pull                           
+
+ *ENDIF
+
+ *ENDDO  INDEX= K                               
+
+  COMMAND FILE CLOSED 
+
+
+ EXIT THE MAPDL POST1 DATABASE PROCESSOR
+
+
+ ***** ROUTINE COMPLETED *****  ELAPSED TIME =        48.913
+
+
+
+ CLEAR MAPDL DATABASE AND RESTART
+
+ Ansys Mechanical Enterprise                       
+
+ RESUME ANSYS DATA FROM FILE NAME=\\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_5_ply_001\case.db                                                                                                                                                               
+
+ *** MAPDL GLOBAL STATUS *** 
+
+ TITLE = Native nozzle CAD local bonded lip axial pull                         
+         2 ELEM TYPES DEFINED    MAX ELEM TYPE NUMBER =             2
+     13119 ELEMENTS DEFINED      MAX ELEMENT NUMBER =           13119
+     13358 NODES DEFINED         MAX NODE NUMBER =              13358
+         4 MATERIALS DEFINED     MAX MATERIAL NUMBER =             10
+         0 REAL CONSTS DEFINED   MAX REAL CONST NUMBER =            0
+         0 SECTIONS DEFINED      MAX SECTION NUMBER =               0
+         0 COORD SYS DEFINED     MAX COORD SYS NUMBER =             0
+ 
+ ACTIVE COORDINATE SYSTEM             =          0  (CARTESIAN)
+ NUMBER OF DEFINED NODAL CONSTRAINTS  =         23
+ NUMBER OF DEFINED NODAL LOADS        =          0
+ NUMBER OF DEFINED COMPONENTS         =          3
+ NUMBER OF DEFINED ELEM SURFACE LOADS =          0
+ NUMBER OF DEFINED ELEM BODY LOADS    =          0
+ NUMBER OF DEFINED NODE BODY FORCES   =          0
+
+ INITIAL JOBNAME = case
+ CURRENT JOBNAME = case
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1.02       26.1     ***
+ Ansys Mechanical Enterprise                       
+ 01196637  VERSION=WINDOWS x64   18:23:51  DEC 04, 2026 Elapsed Time=     49.082
+
+ Native nozzle CAD local bonded lip axial pull                                 
+
+
+
+          ***** MAPDL RESULTS INTERPRETATION (POST1) *****
+
+ DATA FILE CHANGED TO FILE= \\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_5_ply_001\case.rst
+
+
+ USE LAST SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=   100  CUMULATIVE ITERATION=   200
+   TIME/FREQUENCY=  1.0000    
+ TITLE= Native nozzle CAD local bonded lip axial pull                           
+
+ *GET  NSETS     FROM  ACTI  ITEM=SET  NSET  VALUE=  100.000000    
+
+ SET PARAMETER DIMENSIONS ON  GNODES TYPE=ARRA  DIMENSIONS=   129     1     1
+
+ PARAMETER GNODES(1) =     4.000000000    
+
+ PARAMETER GNODES(2) =     5.000000000    
+
+ PARAMETER GNODES(3) =     6.000000000    
+
+ PARAMETER GNODES(4) =     7.000000000    
+
+ PARAMETER GNODES(5) =     8.000000000    
+
+ PARAMETER GNODES(6) =     9.000000000    
+
+ PARAMETER GNODES(7) =     10.00000000    
+
+ PARAMETER GNODES(8) =     11.00000000    
+
+ PARAMETER GNODES(9) =     12.00000000    
+
+ PARAMETER GNODES(10) =     13.00000000    
+
+ PARAMETER GNODES(11) =     838.0000000    
+
+ PARAMETER GNODES(12) =     839.0000000    
+
+ PARAMETER GNODES(13) =     840.0000000    
+
+ PARAMETER GNODES(14) =     841.0000000    
+
+ PARAMETER GNODES(15) =     842.0000000    
+
+ PARAMETER GNODES(16) =     843.0000000    
+
+ PARAMETER GNODES(17) =     844.0000000    
+
+ PARAMETER GNODES(18) =     845.0000000    
+
+ PARAMETER GNODES(19) =     846.0000000    
+
+ PARAMETER GNODES(20) =     847.0000000    
+
+ PARAMETER GNODES(21) =     848.0000000    
+
+ PARAMETER GNODES(22) =     849.0000000    
+
+ PARAMETER GNODES(23) =     850.0000000    
+
+ PARAMETER GNODES(24) =     851.0000000    
+
+ PARAMETER GNODES(25) =     852.0000000    
+
+ PARAMETER GNODES(26) =     853.0000000    
+
+ PARAMETER GNODES(27) =     854.0000000    
+
+ PARAMETER GNODES(28) =     855.0000000    
+
+ PARAMETER GNODES(29) =     856.0000000    
+
+ PARAMETER GNODES(30) =     857.0000000    
+
+ PARAMETER GNODES(31) =     858.0000000    
+
+ PARAMETER GNODES(32) =     859.0000000    
+
+ PARAMETER GNODES(33) =     860.0000000    
+
+ PARAMETER GNODES(34) =     861.0000000    
+
+ PARAMETER GNODES(35) =     862.0000000    
+
+ PARAMETER GNODES(36) =     863.0000000    
+
+ PARAMETER GNODES(37) =     864.0000000    
+
+ PARAMETER GNODES(38) =     865.0000000    
+
+ PARAMETER GNODES(39) =     866.0000000    
+
+ PARAMETER GNODES(40) =     867.0000000    
+
+ PARAMETER GNODES(41) =     868.0000000    
+
+ PARAMETER GNODES(42) =     869.0000000    
+
+ PARAMETER GNODES(43) =     870.0000000    
+
+ PARAMETER GNODES(44) =     871.0000000    
+
+ PARAMETER GNODES(45) =     872.0000000    
+
+ PARAMETER GNODES(46) =     873.0000000    
+
+ PARAMETER GNODES(47) =     874.0000000    
+
+ PARAMETER GNODES(48) =     875.0000000    
+
+ PARAMETER GNODES(49) =     876.0000000    
+
+ PARAMETER GNODES(50) =     877.0000000    
+
+ PARAMETER GNODES(51) =     878.0000000    
+
+ PARAMETER GNODES(52) =     879.0000000    
+
+ PARAMETER GNODES(53) =     880.0000000    
+
+ PARAMETER GNODES(54) =     881.0000000    
+
+ PARAMETER GNODES(55) =     882.0000000    
+
+ PARAMETER GNODES(56) =     883.0000000    
+
+ PARAMETER GNODES(57) =     884.0000000    
+
+ PARAMETER GNODES(58) =     885.0000000    
+
+ PARAMETER GNODES(59) =     886.0000000    
+
+ PARAMETER GNODES(60) =     887.0000000    
+
+ PARAMETER GNODES(61) =     888.0000000    
+
+ PARAMETER GNODES(62) =     889.0000000    
+
+ PARAMETER GNODES(63) =     890.0000000    
+
+ PARAMETER GNODES(64) =     891.0000000    
+
+ PARAMETER GNODES(65) =     892.0000000    
+
+ PARAMETER GNODES(66) =     893.0000000    
+
+ PARAMETER GNODES(67) =     894.0000000    
+
+ PARAMETER GNODES(68) =     895.0000000    
+
+ PARAMETER GNODES(69) =     896.0000000    
+
+ PARAMETER GNODES(70) =     897.0000000    
+
+ PARAMETER GNODES(71) =     898.0000000    
+
+ PARAMETER GNODES(72) =     899.0000000    
+
+ PARAMETER GNODES(73) =     900.0000000    
+
+ PARAMETER GNODES(74) =     901.0000000    
+
+ PARAMETER GNODES(75) =     902.0000000    
+
+ PARAMETER GNODES(76) =     903.0000000    
+
+ PARAMETER GNODES(77) =     904.0000000    
+
+ PARAMETER GNODES(78) =     905.0000000    
+
+ PARAMETER GNODES(79) =     906.0000000    
+
+ PARAMETER GNODES(80) =     907.0000000    
+
+ PARAMETER GNODES(81) =     908.0000000    
+
+ PARAMETER GNODES(82) =     909.0000000    
+
+ PARAMETER GNODES(83) =     910.0000000    
+
+ PARAMETER GNODES(84) =     911.0000000    
+
+ PARAMETER GNODES(85) =     912.0000000    
+
+ PARAMETER GNODES(86) =     913.0000000    
+
+ PARAMETER GNODES(87) =     914.0000000    
+
+ PARAMETER GNODES(88) =     915.0000000    
+
+ PARAMETER GNODES(89) =     916.0000000    
+
+ PARAMETER GNODES(90) =     917.0000000    
+
+ PARAMETER GNODES(91) =     918.0000000    
+
+ PARAMETER GNODES(92) =     919.0000000    
+
+ PARAMETER GNODES(93) =     920.0000000    
+
+ PARAMETER GNODES(94) =     921.0000000    
+
+ PARAMETER GNODES(95) =     922.0000000    
+
+ PARAMETER GNODES(96) =     923.0000000    
+
+ PARAMETER GNODES(97) =     924.0000000    
+
+ PARAMETER GNODES(98) =     925.0000000    
+
+ PARAMETER GNODES(99) =     926.0000000    
+
+ PARAMETER GNODES(100) =     927.0000000    
+
+ PARAMETER GNODES(101) =     928.0000000    
+
+ PARAMETER GNODES(102) =     929.0000000    
+
+ PARAMETER GNODES(103) =     930.0000000    
+
+ PARAMETER GNODES(104) =     931.0000000    
+
+ PARAMETER GNODES(105) =     932.0000000    
+
+ PARAMETER GNODES(106) =     933.0000000    
+
+ PARAMETER GNODES(107) =     934.0000000    
+
+ PARAMETER GNODES(108) =     935.0000000    
+
+ PARAMETER GNODES(109) =     936.0000000    
+
+ PARAMETER GNODES(110) =     937.0000000    
+
+ PARAMETER GNODES(111) =     938.0000000    
+
+ PARAMETER GNODES(112) =     5685.000000    
+
+ PARAMETER GNODES(113) =     8344.000000    
+
+ PARAMETER GNODES(114) =     8345.000000    
+
+ PARAMETER GNODES(115) =     8346.000000    
+
+ PARAMETER GNODES(116) =     8347.000000    
+
+ PARAMETER GNODES(117) =     8348.000000    
+
+ PARAMETER GNODES(118) =     8349.000000    
+
+ PARAMETER GNODES(119) =     8350.000000    
+
+ PARAMETER GNODES(120) =     8351.000000    
+
+ PARAMETER GNODES(121) =     8352.000000    
+
+ PARAMETER GNODES(122) =     8353.000000    
+
+ PARAMETER GNODES(123) =     8354.000000    
+
+ PARAMETER GNODES(124) =     8355.000000    
+
+ PARAMETER GNODES(125) =     8356.000000    
+
+ PARAMETER GNODES(126) =     8357.000000    
+
+ PARAMETER GNODES(127) =     8358.000000    
+
+ PARAMETER GNODES(128) =     8359.000000    
+
+ PARAMETER GNODES(129) =     8360.000000    
+
+ OPENED FILE= nozzle_5_ply_001_gap.csv FOR COMMAND FILE DATA 
+
+
+
+ USE FIRST SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=     1  CUMULATIVE ITERATION=     2
+   TIME/FREQUENCY= 0.10000E-01
+ TITLE= Native nozzle CAD local bonded lip axial pull                           
+
+ *DO LOOP ON PARAMETER= K FROM  1.0000     TO  100.00     BY  1.0000    
+
+ *GET  TM        FROM  ACTI  ITEM=SET  TIME  VALUE= 0.100000000E-01
+
+ *GET  SS        FROM  ACTI  ITEM=SET  SBST  VALUE=  1.00000000    
+
+ *IF  ss  ( =   1.00000     )  EQ  
+      999999  ( =   999999.     )  EXIT    
+
+ *DO LOOP ON PARAMETER= J FROM  1.0000     TO  129.00     BY  1.0000    
+
+ PARAMETER ND =     4.000000000    
+
+ *GET  UX        FROM  NODE      4  ITEM=U    X     VALUE=-0.497569707E-06
+
+ *GET  UY        FROM  NODE      4  ITEM=U    Y     VALUE=-0.522508381E-05
+
+ *ENDDO  INDEX= J                               
+
+ *IF  k  ( =   1.00000     )  LT  
+      nsets  ( =   100.000     )  THEN    
+
+
+ USE NEXT SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=     2  CUMULATIVE ITERATION=     4
+   TIME/FREQUENCY= 0.20000E-01
+ TITLE= Native nozzle CAD local bonded lip axial pull                           
+
+ *ENDIF
+
+ *ENDDO  INDEX= K                               
+
+  COMMAND FILE CLOSED 
+
+
+ EXIT THE MAPDL POST1 DATABASE PROCESSOR
+
+
+ ***** ROUTINE COMPLETED *****  ELAPSED TIME =        57.290
+
+
+
+ CLEAR MAPDL DATABASE AND RESTART
+
+ Ansys Mechanical Enterprise                       
+
+ RESUME ANSYS DATA FROM FILE NAME=\\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_10_ply_001\case.db                                                                                                                                                              
+
+ *** MAPDL GLOBAL STATUS *** 
+
+ TITLE = Native nozzle CAD local bonded lip axial pull                         
+         2 ELEM TYPES DEFINED    MAX ELEM TYPE NUMBER =             2
+      8527 ELEMENTS DEFINED      MAX ELEMENT NUMBER =            8527
+      8765 NODES DEFINED         MAX NODE NUMBER =               8765
+         4 MATERIALS DEFINED     MAX MATERIAL NUMBER =             10
+         0 REAL CONSTS DEFINED   MAX REAL CONST NUMBER =            0
+         0 SECTIONS DEFINED      MAX SECTION NUMBER =               0
+         0 COORD SYS DEFINED     MAX COORD SYS NUMBER =             0
+ 
+ ACTIVE COORDINATE SYSTEM             =          0  (CARTESIAN)
+ NUMBER OF DEFINED NODAL CONSTRAINTS  =         23
+ NUMBER OF DEFINED NODAL LOADS        =          0
+ NUMBER OF DEFINED COMPONENTS         =          3
+ NUMBER OF DEFINED ELEM SURFACE LOADS =          0
+ NUMBER OF DEFINED ELEM BODY LOADS    =          0
+ NUMBER OF DEFINED NODE BODY FORCES   =          0
+
+ INITIAL JOBNAME = case
+ CURRENT JOBNAME = case
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1.02       26.1     ***
+ Ansys Mechanical Enterprise                       
+ 01196637  VERSION=WINDOWS x64   18:24:00  DEC 04, 2026 Elapsed Time=     57.454
+
+ Native nozzle CAD local bonded lip axial pull                                 
+
+
+
+          ***** MAPDL RESULTS INTERPRETATION (POST1) *****
+
+ DATA FILE CHANGED TO FILE= \\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_10_ply_001\case.rst
+
+
+ USE LAST SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=   100  CUMULATIVE ITERATION=   200
+   TIME/FREQUENCY=  1.0000    
+ TITLE= Native nozzle CAD local bonded lip axial pull                           
+
+ *GET  NSETS     FROM  ACTI  ITEM=SET  NSET  VALUE=  100.000000    
+
+ SET PARAMETER DIMENSIONS ON  GNODES TYPE=ARRA  DIMENSIONS=   101     1     1
+
+ PARAMETER GNODES(1) =     4.000000000    
+
+ PARAMETER GNODES(2) =     5.000000000    
+
+ PARAMETER GNODES(3) =     6.000000000    
+
+ PARAMETER GNODES(4) =     7.000000000    
+
+ PARAMETER GNODES(5) =     8.000000000    
+
+ PARAMETER GNODES(6) =     9.000000000    
+
+ PARAMETER GNODES(7) =     10.00000000    
+
+ PARAMETER GNODES(8) =     11.00000000    
+
+ PARAMETER GNODES(9) =     12.00000000    
+
+ PARAMETER GNODES(10) =     13.00000000    
+
+ PARAMETER GNODES(11) =     477.0000000    
+
+ PARAMETER GNODES(12) =     478.0000000    
+
+ PARAMETER GNODES(13) =     479.0000000    
+
+ PARAMETER GNODES(14) =     480.0000000    
+
+ PARAMETER GNODES(15) =     481.0000000    
+
+ PARAMETER GNODES(16) =     482.0000000    
+
+ PARAMETER GNODES(17) =     483.0000000    
+
+ PARAMETER GNODES(18) =     484.0000000    
+
+ PARAMETER GNODES(19) =     485.0000000    
+
+ PARAMETER GNODES(20) =     486.0000000    
+
+ PARAMETER GNODES(21) =     487.0000000    
+
+ PARAMETER GNODES(22) =     488.0000000    
+
+ PARAMETER GNODES(23) =     489.0000000    
+
+ PARAMETER GNODES(24) =     490.0000000    
+
+ PARAMETER GNODES(25) =     491.0000000    
+
+ PARAMETER GNODES(26) =     492.0000000    
+
+ PARAMETER GNODES(27) =     493.0000000    
+
+ PARAMETER GNODES(28) =     494.0000000    
+
+ PARAMETER GNODES(29) =     495.0000000    
+
+ PARAMETER GNODES(30) =     496.0000000    
+
+ PARAMETER GNODES(31) =     497.0000000    
+
+ PARAMETER GNODES(32) =     498.0000000    
+
+ PARAMETER GNODES(33) =     499.0000000    
+
+ PARAMETER GNODES(34) =     500.0000000    
+
+ PARAMETER GNODES(35) =     501.0000000    
+
+ PARAMETER GNODES(36) =     502.0000000    
+
+ PARAMETER GNODES(37) =     503.0000000    
+
+ PARAMETER GNODES(38) =     504.0000000    
+
+ PARAMETER GNODES(39) =     505.0000000    
+
+ PARAMETER GNODES(40) =     506.0000000    
+
+ PARAMETER GNODES(41) =     507.0000000    
+
+ PARAMETER GNODES(42) =     508.0000000    
+
+ PARAMETER GNODES(43) =     509.0000000    
+
+ PARAMETER GNODES(44) =     510.0000000    
+
+ PARAMETER GNODES(45) =     511.0000000    
+
+ PARAMETER GNODES(46) =     512.0000000    
+
+ PARAMETER GNODES(47) =     513.0000000    
+
+ PARAMETER GNODES(48) =     514.0000000    
+
+ PARAMETER GNODES(49) =     515.0000000    
+
+ PARAMETER GNODES(50) =     516.0000000    
+
+ PARAMETER GNODES(51) =     517.0000000    
+
+ PARAMETER GNODES(52) =     518.0000000    
+
+ PARAMETER GNODES(53) =     519.0000000    
+
+ PARAMETER GNODES(54) =     520.0000000    
+
+ PARAMETER GNODES(55) =     521.0000000    
+
+ PARAMETER GNODES(56) =     522.0000000    
+
+ PARAMETER GNODES(57) =     523.0000000    
+
+ PARAMETER GNODES(58) =     524.0000000    
+
+ PARAMETER GNODES(59) =     525.0000000    
+
+ PARAMETER GNODES(60) =     526.0000000    
+
+ PARAMETER GNODES(61) =     527.0000000    
+
+ PARAMETER GNODES(62) =     528.0000000    
+
+ PARAMETER GNODES(63) =     529.0000000    
+
+ PARAMETER GNODES(64) =     530.0000000    
+
+ PARAMETER GNODES(65) =     531.0000000    
+
+ PARAMETER GNODES(66) =     532.0000000    
+
+ PARAMETER GNODES(67) =     533.0000000    
+
+ PARAMETER GNODES(68) =     534.0000000    
+
+ PARAMETER GNODES(69) =     535.0000000    
+
+ PARAMETER GNODES(70) =     536.0000000    
+
+ PARAMETER GNODES(71) =     537.0000000    
+
+ PARAMETER GNODES(72) =     538.0000000    
+
+ PARAMETER GNODES(73) =     539.0000000    
+
+ PARAMETER GNODES(74) =     540.0000000    
+
+ PARAMETER GNODES(75) =     541.0000000    
+
+ PARAMETER GNODES(76) =     542.0000000    
+
+ PARAMETER GNODES(77) =     543.0000000    
+
+ PARAMETER GNODES(78) =     544.0000000    
+
+ PARAMETER GNODES(79) =     545.0000000    
+
+ PARAMETER GNODES(80) =     546.0000000    
+
+ PARAMETER GNODES(81) =     547.0000000    
+
+ PARAMETER GNODES(82) =     548.0000000    
+
+ PARAMETER GNODES(83) =     549.0000000    
+
+ PARAMETER GNODES(84) =     550.0000000    
+
+ PARAMETER GNODES(85) =     4226.000000    
+
+ PARAMETER GNODES(86) =     5845.000000    
+
+ PARAMETER GNODES(87) =     5846.000000    
+
+ PARAMETER GNODES(88) =     5847.000000    
+
+ PARAMETER GNODES(89) =     5848.000000    
+
+ PARAMETER GNODES(90) =     5849.000000    
+
+ PARAMETER GNODES(91) =     5850.000000    
+
+ PARAMETER GNODES(92) =     5851.000000    
+
+ PARAMETER GNODES(93) =     5852.000000    
+
+ PARAMETER GNODES(94) =     5853.000000    
+
+ PARAMETER GNODES(95) =     5854.000000    
+
+ PARAMETER GNODES(96) =     5855.000000    
+
+ PARAMETER GNODES(97) =     5856.000000    
+
+ PARAMETER GNODES(98) =     5857.000000    
+
+ PARAMETER GNODES(99) =     5858.000000    
+
+ PARAMETER GNODES(100) =     5859.000000    
+
+ PARAMETER GNODES(101) =     5860.000000    
+
+ OPENED FILE= nozzle_10_ply_001_gap.csv FOR COMMAND FILE DATA 
+
+
+
+ USE FIRST SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=     1  CUMULATIVE ITERATION=     2
+   TIME/FREQUENCY= 0.10000E-01
+ TITLE= Native nozzle CAD local bonded lip axial pull                           
+
+ *DO LOOP ON PARAMETER= K FROM  1.0000     TO  100.00     BY  1.0000    
+
+ *GET  TM        FROM  ACTI  ITEM=SET  TIME  VALUE= 0.100000000E-01
+
+ *GET  SS        FROM  ACTI  ITEM=SET  SBST  VALUE=  1.00000000    
+
+ *IF  ss  ( =   1.00000     )  EQ  
+      999999  ( =   999999.     )  EXIT    
+
+ *DO LOOP ON PARAMETER= J FROM  1.0000     TO  101.00     BY  1.0000    
+
+ PARAMETER ND =     4.000000000    
+
+ *GET  UX        FROM  NODE      4  ITEM=U    X     VALUE=-0.498067526E-06
+
+ *GET  UY        FROM  NODE      4  ITEM=U    Y     VALUE=-0.523059224E-05
+
+ *ENDDO  INDEX= J                               
+
+ *IF  k  ( =   1.00000     )  LT  
+      nsets  ( =   100.000     )  THEN    
+
+
+ USE NEXT SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=     2  CUMULATIVE ITERATION=     4
+   TIME/FREQUENCY= 0.20000E-01
+ TITLE= Native nozzle CAD local bonded lip axial pull                           
+
+ *ENDIF
+
+ *ENDDO  INDEX= K                               
+
+  COMMAND FILE CLOSED 
+
+
+ EXIT THE MAPDL POST1 DATABASE PROCESSOR
+
+
+ ***** ROUTINE COMPLETED *****  ELAPSED TIME =        62.931
+
+
+
+ CLEAR MAPDL DATABASE AND RESTART
+
+ Ansys Mechanical Enterprise                       
+
+ RESUME ANSYS DATA FROM FILE NAME=\\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_5_al_mesh_001\case.db                                                                                                                                                           
+
+ *** MAPDL GLOBAL STATUS *** 
+
+ TITLE = Native nozzle CAD local bonded lip axial pull                         
+         2 ELEM TYPES DEFINED    MAX ELEM TYPE NUMBER =             2
+     23319 ELEMENTS DEFINED      MAX ELEMENT NUMBER =           23319
+     23634 NODES DEFINED         MAX NODE NUMBER =              23634
+         4 MATERIALS DEFINED     MAX MATERIAL NUMBER =             10
+         0 REAL CONSTS DEFINED   MAX REAL CONST NUMBER =            0
+         0 SECTIONS DEFINED      MAX SECTION NUMBER =               0
+         0 COORD SYS DEFINED     MAX COORD SYS NUMBER =             0
+ 
+ ACTIVE COORDINATE SYSTEM             =          0  (CARTESIAN)
+ NUMBER OF DEFINED NODAL CONSTRAINTS  =         28
+ NUMBER OF DEFINED NODAL LOADS        =          0
+ NUMBER OF DEFINED COMPONENTS         =          3
+ NUMBER OF DEFINED ELEM SURFACE LOADS =          0
+ NUMBER OF DEFINED ELEM BODY LOADS    =          0
+ NUMBER OF DEFINED NODE BODY FORCES   =          0
+
+ INITIAL JOBNAME = case
+ CURRENT JOBNAME = case
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1.02       26.1     ***
+ Ansys Mechanical Enterprise                       
+ 01196637  VERSION=WINDOWS x64   18:24:06  DEC 04, 2026 Elapsed Time=     63.124
+
+ Native nozzle CAD local bonded lip axial pull                                 
+
+
+
+          ***** MAPDL RESULTS INTERPRETATION (POST1) *****
+
+ DATA FILE CHANGED TO FILE= \\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_5_al_mesh_001\case.rst
+
+
+ USE LAST SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=   100  CUMULATIVE ITERATION=   162
+   TIME/FREQUENCY=  1.0000    
+ TITLE= Native nozzle CAD local bonded lip axial pull                           
+
+ *GET  NSETS     FROM  ACTI  ITEM=SET  NSET  VALUE=  100.000000    
+
+ SET PARAMETER DIMENSIONS ON  GNODES TYPE=ARRA  DIMENSIONS=   161     1     1
+
+ PARAMETER GNODES(1) =     4.000000000    
+
+ PARAMETER GNODES(2) =     5.000000000    
+
+ PARAMETER GNODES(3) =     6.000000000    
+
+ PARAMETER GNODES(4) =     7.000000000    
+
+ PARAMETER GNODES(5) =     8.000000000    
+
+ PARAMETER GNODES(6) =     9.000000000    
+
+ PARAMETER GNODES(7) =     10.00000000    
+
+ PARAMETER GNODES(8) =     11.00000000    
+
+ PARAMETER GNODES(9) =     12.00000000    
+
+ PARAMETER GNODES(10) =     13.00000000    
+
+ PARAMETER GNODES(11) =     1108.000000    
+
+ PARAMETER GNODES(12) =     1109.000000    
+
+ PARAMETER GNODES(13) =     1110.000000    
+
+ PARAMETER GNODES(14) =     1111.000000    
+
+ PARAMETER GNODES(15) =     1112.000000    
+
+ PARAMETER GNODES(16) =     1113.000000    
+
+ PARAMETER GNODES(17) =     1114.000000    
+
+ PARAMETER GNODES(18) =     1115.000000    
+
+ PARAMETER GNODES(19) =     1116.000000    
+
+ PARAMETER GNODES(20) =     1117.000000    
+
+ PARAMETER GNODES(21) =     1118.000000    
+
+ PARAMETER GNODES(22) =     1119.000000    
+
+ PARAMETER GNODES(23) =     1120.000000    
+
+ PARAMETER GNODES(24) =     1121.000000    
+
+ PARAMETER GNODES(25) =     1122.000000    
+
+ PARAMETER GNODES(26) =     1123.000000    
+
+ PARAMETER GNODES(27) =     1124.000000    
+
+ PARAMETER GNODES(28) =     1125.000000    
+
+ PARAMETER GNODES(29) =     1126.000000    
+
+ PARAMETER GNODES(30) =     1127.000000    
+
+ PARAMETER GNODES(31) =     1128.000000    
+
+ PARAMETER GNODES(32) =     1129.000000    
+
+ PARAMETER GNODES(33) =     1130.000000    
+
+ PARAMETER GNODES(34) =     1131.000000    
+
+ PARAMETER GNODES(35) =     1132.000000    
+
+ PARAMETER GNODES(36) =     1133.000000    
+
+ PARAMETER GNODES(37) =     1134.000000    
+
+ PARAMETER GNODES(38) =     1135.000000    
+
+ PARAMETER GNODES(39) =     1136.000000    
+
+ PARAMETER GNODES(40) =     1137.000000    
+
+ PARAMETER GNODES(41) =     1138.000000    
+
+ PARAMETER GNODES(42) =     1139.000000    
+
+ PARAMETER GNODES(43) =     1140.000000    
+
+ PARAMETER GNODES(44) =     1141.000000    
+
+ PARAMETER GNODES(45) =     1142.000000    
+
+ PARAMETER GNODES(46) =     1143.000000    
+
+ PARAMETER GNODES(47) =     1144.000000    
+
+ PARAMETER GNODES(48) =     1145.000000    
+
+ PARAMETER GNODES(49) =     1146.000000    
+
+ PARAMETER GNODES(50) =     1147.000000    
+
+ PARAMETER GNODES(51) =     1148.000000    
+
+ PARAMETER GNODES(52) =     1149.000000    
+
+ PARAMETER GNODES(53) =     1150.000000    
+
+ PARAMETER GNODES(54) =     1151.000000    
+
+ PARAMETER GNODES(55) =     1152.000000    
+
+ PARAMETER GNODES(56) =     1153.000000    
+
+ PARAMETER GNODES(57) =     1154.000000    
+
+ PARAMETER GNODES(58) =     1155.000000    
+
+ PARAMETER GNODES(59) =     1156.000000    
+
+ PARAMETER GNODES(60) =     1157.000000    
+
+ PARAMETER GNODES(61) =     1158.000000    
+
+ PARAMETER GNODES(62) =     1159.000000    
+
+ PARAMETER GNODES(63) =     1160.000000    
+
+ PARAMETER GNODES(64) =     1161.000000    
+
+ PARAMETER GNODES(65) =     1162.000000    
+
+ PARAMETER GNODES(66) =     1163.000000    
+
+ PARAMETER GNODES(67) =     1164.000000    
+
+ PARAMETER GNODES(68) =     1165.000000    
+
+ PARAMETER GNODES(69) =     1166.000000    
+
+ PARAMETER GNODES(70) =     1167.000000    
+
+ PARAMETER GNODES(71) =     1168.000000    
+
+ PARAMETER GNODES(72) =     1169.000000    
+
+ PARAMETER GNODES(73) =     1170.000000    
+
+ PARAMETER GNODES(74) =     1171.000000    
+
+ PARAMETER GNODES(75) =     1172.000000    
+
+ PARAMETER GNODES(76) =     1173.000000    
+
+ PARAMETER GNODES(77) =     1174.000000    
+
+ PARAMETER GNODES(78) =     1175.000000    
+
+ PARAMETER GNODES(79) =     1176.000000    
+
+ PARAMETER GNODES(80) =     1177.000000    
+
+ PARAMETER GNODES(81) =     1178.000000    
+
+ PARAMETER GNODES(82) =     1179.000000    
+
+ PARAMETER GNODES(83) =     1180.000000    
+
+ PARAMETER GNODES(84) =     1181.000000    
+
+ PARAMETER GNODES(85) =     1182.000000    
+
+ PARAMETER GNODES(86) =     1183.000000    
+
+ PARAMETER GNODES(87) =     1184.000000    
+
+ PARAMETER GNODES(88) =     1185.000000    
+
+ PARAMETER GNODES(89) =     1186.000000    
+
+ PARAMETER GNODES(90) =     1187.000000    
+
+ PARAMETER GNODES(91) =     1188.000000    
+
+ PARAMETER GNODES(92) =     1189.000000    
+
+ PARAMETER GNODES(93) =     1190.000000    
+
+ PARAMETER GNODES(94) =     1191.000000    
+
+ PARAMETER GNODES(95) =     1192.000000    
+
+ PARAMETER GNODES(96) =     1193.000000    
+
+ PARAMETER GNODES(97) =     1194.000000    
+
+ PARAMETER GNODES(98) =     1195.000000    
+
+ PARAMETER GNODES(99) =     1196.000000    
+
+ PARAMETER GNODES(100) =     1197.000000    
+
+ PARAMETER GNODES(101) =     1198.000000    
+
+ PARAMETER GNODES(102) =     1199.000000    
+
+ PARAMETER GNODES(103) =     1200.000000    
+
+ PARAMETER GNODES(104) =     1201.000000    
+
+ PARAMETER GNODES(105) =     1202.000000    
+
+ PARAMETER GNODES(106) =     1203.000000    
+
+ PARAMETER GNODES(107) =     1204.000000    
+
+ PARAMETER GNODES(108) =     1205.000000    
+
+ PARAMETER GNODES(109) =     1206.000000    
+
+ PARAMETER GNODES(110) =     1207.000000    
+
+ PARAMETER GNODES(111) =     1208.000000    
+
+ PARAMETER GNODES(112) =     1209.000000    
+
+ PARAMETER GNODES(113) =     1210.000000    
+
+ PARAMETER GNODES(114) =     1211.000000    
+
+ PARAMETER GNODES(115) =     1212.000000    
+
+ PARAMETER GNODES(116) =     1213.000000    
+
+ PARAMETER GNODES(117) =     1214.000000    
+
+ PARAMETER GNODES(118) =     1215.000000    
+
+ PARAMETER GNODES(119) =     1216.000000    
+
+ PARAMETER GNODES(120) =     1217.000000    
+
+ PARAMETER GNODES(121) =     1218.000000    
+
+ PARAMETER GNODES(122) =     1219.000000    
+
+ PARAMETER GNODES(123) =     1220.000000    
+
+ PARAMETER GNODES(124) =     1221.000000    
+
+ PARAMETER GNODES(125) =     1222.000000    
+
+ PARAMETER GNODES(126) =     1223.000000    
+
+ PARAMETER GNODES(127) =     1224.000000    
+
+ PARAMETER GNODES(128) =     1225.000000    
+
+ PARAMETER GNODES(129) =     1226.000000    
+
+ PARAMETER GNODES(130) =     1227.000000    
+
+ PARAMETER GNODES(131) =     1228.000000    
+
+ PARAMETER GNODES(132) =     1229.000000    
+
+ PARAMETER GNODES(133) =     1230.000000    
+
+ PARAMETER GNODES(134) =     1231.000000    
+
+ PARAMETER GNODES(135) =     1232.000000    
+
+ PARAMETER GNODES(136) =     1233.000000    
+
+ PARAMETER GNODES(137) =     1234.000000    
+
+ PARAMETER GNODES(138) =     1235.000000    
+
+ PARAMETER GNODES(139) =     9364.000000    
+
+ PARAMETER GNODES(140) =     14882.00000    
+
+ PARAMETER GNODES(141) =     14883.00000    
+
+ PARAMETER GNODES(142) =     14884.00000    
+
+ PARAMETER GNODES(143) =     14885.00000    
+
+ PARAMETER GNODES(144) =     14886.00000    
+
+ PARAMETER GNODES(145) =     14887.00000    
+
+ PARAMETER GNODES(146) =     14888.00000    
+
+ PARAMETER GNODES(147) =     14889.00000    
+
+ PARAMETER GNODES(148) =     14890.00000    
+
+ PARAMETER GNODES(149) =     14891.00000    
+
+ PARAMETER GNODES(150) =     14892.00000    
+
+ PARAMETER GNODES(151) =     14893.00000    
+
+ PARAMETER GNODES(152) =     14894.00000    
+
+ PARAMETER GNODES(153) =     14895.00000    
+
+ PARAMETER GNODES(154) =     14896.00000    
+
+ PARAMETER GNODES(155) =     14897.00000    
+
+ PARAMETER GNODES(156) =     14898.00000    
+
+ PARAMETER GNODES(157) =     14899.00000    
+
+ PARAMETER GNODES(158) =     14900.00000    
+
+ PARAMETER GNODES(159) =     14901.00000    
+
+ PARAMETER GNODES(160) =     14902.00000    
+
+ PARAMETER GNODES(161) =     14903.00000    
+
+ OPENED FILE= nozzle_5_al_mesh_001_gap.csv FOR COMMAND FILE DATA 
+
+
+
+ USE FIRST SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=     1  CUMULATIVE ITERATION=     2
+   TIME/FREQUENCY= 0.10000E-01
+ TITLE= Native nozzle CAD local bonded lip axial pull                           
+
+ *DO LOOP ON PARAMETER= K FROM  1.0000     TO  100.00     BY  1.0000    
+
+ *GET  TM        FROM  ACTI  ITEM=SET  TIME  VALUE= 0.100000000E-01
+
+ *GET  SS        FROM  ACTI  ITEM=SET  SBST  VALUE=  1.00000000    
+
+ *IF  ss  ( =   1.00000     )  EQ  
+      999999  ( =   999999.     )  EXIT    
+
+ *DO LOOP ON PARAMETER= J FROM  1.0000     TO  161.00     BY  1.0000    
+
+ PARAMETER ND =     4.000000000    
+
+ *GET  UX        FROM  NODE      4  ITEM=U    X     VALUE=-0.495589780E-06
+
+ *GET  UY        FROM  NODE      4  ITEM=U    Y     VALUE=-0.522975651E-05
+
+ *ENDDO  INDEX= J                               
+
+ *IF  k  ( =   1.00000     )  LT  
+      nsets  ( =   100.000     )  THEN    
+
+
+ USE NEXT SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=     2  CUMULATIVE ITERATION=     4
+   TIME/FREQUENCY= 0.20000E-01
+ TITLE= Native nozzle CAD local bonded lip axial pull                           
+
+ *ENDIF
+
+ *ENDDO  INDEX= K                               
+
+  COMMAND FILE CLOSED 
+
+
+ EXIT THE MAPDL POST1 DATABASE PROCESSOR
+
+
+ ***** ROUTINE COMPLETED *****  ELAPSED TIME =        77.808
+
+
+
+ CLEAR MAPDL DATABASE AND RESTART
+
+ Ansys Mechanical Enterprise                       
+
+ RESUME ANSYS DATA FROM FILE NAME=\\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_5_al_time_001\case.db                                                                                                                                                           
+
+ *** MAPDL GLOBAL STATUS *** 
+
+ TITLE = Native nozzle CAD local bonded lip axial pull                         
+         2 ELEM TYPES DEFINED    MAX ELEM TYPE NUMBER =             2
+     13815 ELEMENTS DEFINED      MAX ELEMENT NUMBER =           13815
+     14055 NODES DEFINED         MAX NODE NUMBER =              14055
+         4 MATERIALS DEFINED     MAX MATERIAL NUMBER =             10
+         0 REAL CONSTS DEFINED   MAX REAL CONST NUMBER =            0
+         0 SECTIONS DEFINED      MAX SECTION NUMBER =               0
+         0 COORD SYS DEFINED     MAX COORD SYS NUMBER =             0
+ 
+ ACTIVE COORDINATE SYSTEM             =          0  (CARTESIAN)
+ NUMBER OF DEFINED NODAL CONSTRAINTS  =         22
+ NUMBER OF DEFINED NODAL LOADS        =          0
+ NUMBER OF DEFINED COMPONENTS         =          3
+ NUMBER OF DEFINED ELEM SURFACE LOADS =          0
+ NUMBER OF DEFINED ELEM BODY LOADS    =          0
+ NUMBER OF DEFINED NODE BODY FORCES   =          0
+
+ INITIAL JOBNAME = case
+ CURRENT JOBNAME = case
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1.02       26.1     ***
+ Ansys Mechanical Enterprise                       
+ 01196637  VERSION=WINDOWS x64   18:24:20  DEC 04, 2026 Elapsed Time=     77.986
+
+ Native nozzle CAD local bonded lip axial pull                                 
+
+
+
+          ***** MAPDL RESULTS INTERPRETATION (POST1) *****
+
+ DATA FILE CHANGED TO FILE= \\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\runs\nozzle_5_al_time_001\case.rst
+
+
+ USE LAST SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=   200  CUMULATIVE ITERATION=   330
+   TIME/FREQUENCY=  1.0000    
+ TITLE= Native nozzle CAD local bonded lip axial pull                           
+
+ *GET  NSETS     FROM  ACTI  ITEM=SET  NSET  VALUE=  200.000000    
+
+ SET PARAMETER DIMENSIONS ON  GNODES TYPE=ARRA  DIMENSIONS=   129     1     1
+
+ PARAMETER GNODES(1) =     4.000000000    
+
+ PARAMETER GNODES(2) =     5.000000000    
+
+ PARAMETER GNODES(3) =     6.000000000    
+
+ PARAMETER GNODES(4) =     7.000000000    
+
+ PARAMETER GNODES(5) =     8.000000000    
+
+ PARAMETER GNODES(6) =     9.000000000    
+
+ PARAMETER GNODES(7) =     10.00000000    
+
+ PARAMETER GNODES(8) =     11.00000000    
+
+ PARAMETER GNODES(9) =     12.00000000    
+
+ PARAMETER GNODES(10) =     13.00000000    
+
+ PARAMETER GNODES(11) =     838.0000000    
+
+ PARAMETER GNODES(12) =     839.0000000    
+
+ PARAMETER GNODES(13) =     840.0000000    
+
+ PARAMETER GNODES(14) =     841.0000000    
+
+ PARAMETER GNODES(15) =     842.0000000    
+
+ PARAMETER GNODES(16) =     843.0000000    
+
+ PARAMETER GNODES(17) =     844.0000000    
+
+ PARAMETER GNODES(18) =     845.0000000    
+
+ PARAMETER GNODES(19) =     846.0000000    
+
+ PARAMETER GNODES(20) =     847.0000000    
+
+ PARAMETER GNODES(21) =     848.0000000    
+
+ PARAMETER GNODES(22) =     849.0000000    
+
+ PARAMETER GNODES(23) =     850.0000000    
+
+ PARAMETER GNODES(24) =     851.0000000    
+
+ PARAMETER GNODES(25) =     852.0000000    
+
+ PARAMETER GNODES(26) =     853.0000000    
+
+ PARAMETER GNODES(27) =     854.0000000    
+
+ PARAMETER GNODES(28) =     855.0000000    
+
+ PARAMETER GNODES(29) =     856.0000000    
+
+ PARAMETER GNODES(30) =     857.0000000    
+
+ PARAMETER GNODES(31) =     858.0000000    
+
+ PARAMETER GNODES(32) =     859.0000000    
+
+ PARAMETER GNODES(33) =     860.0000000    
+
+ PARAMETER GNODES(34) =     861.0000000    
+
+ PARAMETER GNODES(35) =     862.0000000    
+
+ PARAMETER GNODES(36) =     863.0000000    
+
+ PARAMETER GNODES(37) =     864.0000000    
+
+ PARAMETER GNODES(38) =     865.0000000    
+
+ PARAMETER GNODES(39) =     866.0000000    
+
+ PARAMETER GNODES(40) =     867.0000000    
+
+ PARAMETER GNODES(41) =     868.0000000    
+
+ PARAMETER GNODES(42) =     869.0000000    
+
+ PARAMETER GNODES(43) =     870.0000000    
+
+ PARAMETER GNODES(44) =     871.0000000    
+
+ PARAMETER GNODES(45) =     872.0000000    
+
+ PARAMETER GNODES(46) =     873.0000000    
+
+ PARAMETER GNODES(47) =     874.0000000    
+
+ PARAMETER GNODES(48) =     875.0000000    
+
+ PARAMETER GNODES(49) =     876.0000000    
+
+ PARAMETER GNODES(50) =     877.0000000    
+
+ PARAMETER GNODES(51) =     878.0000000    
+
+ PARAMETER GNODES(52) =     879.0000000    
+
+ PARAMETER GNODES(53) =     880.0000000    
+
+ PARAMETER GNODES(54) =     881.0000000    
+
+ PARAMETER GNODES(55) =     882.0000000    
+
+ PARAMETER GNODES(56) =     883.0000000    
+
+ PARAMETER GNODES(57) =     884.0000000    
+
+ PARAMETER GNODES(58) =     885.0000000    
+
+ PARAMETER GNODES(59) =     886.0000000    
+
+ PARAMETER GNODES(60) =     887.0000000    
+
+ PARAMETER GNODES(61) =     888.0000000    
+
+ PARAMETER GNODES(62) =     889.0000000    
+
+ PARAMETER GNODES(63) =     890.0000000    
+
+ PARAMETER GNODES(64) =     891.0000000    
+
+ PARAMETER GNODES(65) =     892.0000000    
+
+ PARAMETER GNODES(66) =     893.0000000    
+
+ PARAMETER GNODES(67) =     894.0000000    
+
+ PARAMETER GNODES(68) =     895.0000000    
+
+ PARAMETER GNODES(69) =     896.0000000    
+
+ PARAMETER GNODES(70) =     897.0000000    
+
+ PARAMETER GNODES(71) =     898.0000000    
+
+ PARAMETER GNODES(72) =     899.0000000    
+
+ PARAMETER GNODES(73) =     900.0000000    
+
+ PARAMETER GNODES(74) =     901.0000000    
+
+ PARAMETER GNODES(75) =     902.0000000    
+
+ PARAMETER GNODES(76) =     903.0000000    
+
+ PARAMETER GNODES(77) =     904.0000000    
+
+ PARAMETER GNODES(78) =     905.0000000    
+
+ PARAMETER GNODES(79) =     906.0000000    
+
+ PARAMETER GNODES(80) =     907.0000000    
+
+ PARAMETER GNODES(81) =     908.0000000    
+
+ PARAMETER GNODES(82) =     909.0000000    
+
+ PARAMETER GNODES(83) =     910.0000000    
+
+ PARAMETER GNODES(84) =     911.0000000    
+
+ PARAMETER GNODES(85) =     912.0000000    
+
+ PARAMETER GNODES(86) =     913.0000000    
+
+ PARAMETER GNODES(87) =     914.0000000    
+
+ PARAMETER GNODES(88) =     915.0000000    
+
+ PARAMETER GNODES(89) =     916.0000000    
+
+ PARAMETER GNODES(90) =     917.0000000    
+
+ PARAMETER GNODES(91) =     918.0000000    
+
+ PARAMETER GNODES(92) =     919.0000000    
+
+ PARAMETER GNODES(93) =     920.0000000    
+
+ PARAMETER GNODES(94) =     921.0000000    
+
+ PARAMETER GNODES(95) =     922.0000000    
+
+ PARAMETER GNODES(96) =     923.0000000    
+
+ PARAMETER GNODES(97) =     924.0000000    
+
+ PARAMETER GNODES(98) =     925.0000000    
+
+ PARAMETER GNODES(99) =     926.0000000    
+
+ PARAMETER GNODES(100) =     927.0000000    
+
+ PARAMETER GNODES(101) =     928.0000000    
+
+ PARAMETER GNODES(102) =     929.0000000    
+
+ PARAMETER GNODES(103) =     930.0000000    
+
+ PARAMETER GNODES(104) =     931.0000000    
+
+ PARAMETER GNODES(105) =     932.0000000    
+
+ PARAMETER GNODES(106) =     933.0000000    
+
+ PARAMETER GNODES(107) =     934.0000000    
+
+ PARAMETER GNODES(108) =     935.0000000    
+
+ PARAMETER GNODES(109) =     936.0000000    
+
+ PARAMETER GNODES(110) =     937.0000000    
+
+ PARAMETER GNODES(111) =     938.0000000    
+
+ PARAMETER GNODES(112) =     5692.000000    
+
+ PARAMETER GNODES(113) =     9149.000000    
+
+ PARAMETER GNODES(114) =     9150.000000    
+
+ PARAMETER GNODES(115) =     9151.000000    
+
+ PARAMETER GNODES(116) =     9152.000000    
+
+ PARAMETER GNODES(117) =     9153.000000    
+
+ PARAMETER GNODES(118) =     9154.000000    
+
+ PARAMETER GNODES(119) =     9155.000000    
+
+ PARAMETER GNODES(120) =     9156.000000    
+
+ PARAMETER GNODES(121) =     9157.000000    
+
+ PARAMETER GNODES(122) =     9158.000000    
+
+ PARAMETER GNODES(123) =     9159.000000    
+
+ PARAMETER GNODES(124) =     9160.000000    
+
+ PARAMETER GNODES(125) =     9161.000000    
+
+ PARAMETER GNODES(126) =     9162.000000    
+
+ PARAMETER GNODES(127) =     9163.000000    
+
+ PARAMETER GNODES(128) =     9164.000000    
+
+ PARAMETER GNODES(129) =     9165.000000    
+
+ OPENED FILE= nozzle_5_al_time_001_gap.csv FOR COMMAND FILE DATA 
+
+
+
+ USE FIRST SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=     1  CUMULATIVE ITERATION=     2
+   TIME/FREQUENCY= 0.50000E-02
+ TITLE= Native nozzle CAD local bonded lip axial pull                           
+
+ *DO LOOP ON PARAMETER= K FROM  1.0000     TO  200.00     BY  1.0000    
+
+ *GET  TM        FROM  ACTI  ITEM=SET  TIME  VALUE= 0.500000000E-02
+
+ *GET  SS        FROM  ACTI  ITEM=SET  SBST  VALUE=  1.00000000    
+
+ *IF  ss  ( =   1.00000     )  EQ  
+      999999  ( =   999999.     )  EXIT    
+
+ *DO LOOP ON PARAMETER= J FROM  1.0000     TO  129.00     BY  1.0000    
+
+ PARAMETER ND =     4.000000000    
+
+ *GET  UX        FROM  NODE      4  ITEM=U    X     VALUE=-0.247678746E-06
+
+ *GET  UY        FROM  NODE      4  ITEM=U    Y     VALUE=-0.261492733E-05
+
+ *ENDDO  INDEX= J                               
+
+ *IF  k  ( =   1.00000     )  LT  
+      nsets  ( =   200.000     )  THEN    
+
+
+ USE NEXT SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=     2  CUMULATIVE ITERATION=     3
+   TIME/FREQUENCY= 0.10000E-01
+ TITLE= Native nozzle CAD local bonded lip axial pull                           
+
+ *ENDIF
+
+ *ENDDO  INDEX= K                               
+
+  COMMAND FILE CLOSED 
+
+
+ EXIT THE MAPDL POST1 DATABASE PROCESSOR
+
+
+ ***** ROUTINE COMPLETED *****  ELAPSED TIME =        95.126
+
+
+
+ EXIT MAPDL WITHOUT SAVING DATABASE
+
+
+ NUMBER OF WARNING MESSAGES ENCOUNTERED=          0
+ NUMBER OF ERROR   MESSAGES ENCOUNTERED=          0
+
++--------------------- M A P D L   S T A T I S T I C S ------------------------+
+
+Release: 2026 R1.02         Build: 26.1       Update: UP20260202   Platform: WINDOWS x64 
+Date Run: 12/04/2026   Time: 18:24     Process ID: 8604
+Operating System: Windows 11  (Build: 26200)
+
+Processor Model:                           Virtual CPU @ 3.20GHz
+
+Compiler: Intel(R) Fortran Compiler Classic Version 2021.9  (Build: 20230302)
+          Intel(R) C/C++ Compiler Classic Version 2021.9  (Build: 20230302)
+          AOCL-BLAS 5.1.1 Build 20251008
+          Intel(R) oneAPI Math Kernel Library Version 2024.2.3-Product Build 20250403
+
+Number of machines requested            :    1
+Total number of cores available         :   14
+Number of physical cores available      :   14
+Number of processes requested           :    1
+Number of threads per process requested :    2
+Total number of cores requested         :    2 (Shared Memory Parallel)                    
+
+GPU Acceleration: Not Requested
+
+Job Name: case
+Input File: model.inp
+Working Directory: \\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\.runtime\nozzle_gap_readback_001
+
+Total CPU time for main thread                    :       72.2 seconds
+Total CPU time summed for all threads             :       72.2 seconds
+
+Elapsed time spent obtaining a license            :       15.3 seconds
+Elapsed time spent pre-processing model (/PREP7)  :        0.0 seconds
+Elapsed time spent solution - preprocessing       :        0.0 seconds
+Elapsed time spent computing solution             :        0.0 seconds
+   Elapsed time in element formation & assembly   :        0.0 seconds
+   Elapsed time in equation solver                :        0.0 seconds
+   Elapsed time in element result calculations    :        0.0 seconds
+Elapsed time spent solution - postprocessing      :        0.0 seconds
+Elapsed time spent post-processing model (/POST1) :       73.9 seconds
+ 
+
+Sum of disk space used on all processes           :        0.0 MB
+
+Sum of memory used on all processes               :       59.0 MB
+Sum of memory allocated on all processes          :     2304.0 MB
+Physical memory available                         :        112 GB
+Total amount of I/O written to disk               :        0.0 GB
+Total amount of I/O read from disk                :        1.5 GB
+
++------------------ E N D   M A P D L   S T A T I S T I C S -------------------+
+
+
+ *-----------------------------------------------------------------------------*
+ |                                                                             |
+ |                               RUN COMPLETED                                 |
+ |                                                                             |
+ |-----------------------------------------------------------------------------|
+ |                                                                             |
+ |  Ansys MAPDL 2026 R1.02      Build 26.1         UP20260202    WINDOWS x64   |
+ |                                                                             |
+ |-----------------------------------------------------------------------------|
+ |                                                                             |
+ |  Database Requested(-db)  1024 MB     Scratch Memory Requested      1024 MB |
+ |  Maximum Database Used      45 MB     Maximum Scratch Memory Used     14 MB |
+ |                                                                             |
+ |-----------------------------------------------------------------------------|
+ |                                                                             |
+ |        CP Time      (sec) =         72.203       Time  =  18:24:49          |
+ |        Elapsed Time (sec) =        106.239       Date  =  12/04/2026        |
+ |                                                                             |
+ *-----------------------------------------------------------------------------*

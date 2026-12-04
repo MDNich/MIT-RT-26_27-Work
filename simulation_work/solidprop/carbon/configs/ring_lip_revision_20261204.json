@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "Supplied native CAD audited; nozzle comparison active; forward-ring fit clarification pending",
+  "status": "Supplied native CAD audited; nozzle comparison and selected controls complete; forward-ring fit clarification pending",
   "source": "User clarification, 2026-12-04",
   "user_text": "aluminum is just a hollow ring on both sides with a lip that is also epoxied the the cut cross section of the case. adhesive thickness can u try both 5 and 10 thou",
   "geometry": {
@@ -10,12 +10,9 @@
     "overlap_basis": "Earlier user-supplied potted length, retained pending fitting detail",
     "ring_position_relative_to_CFRP": "Nozzle is internal with bonded shoulder; forward ring cannot fit specified ID as supplied",
     "position_evidence": "Native SolidWorks STEP meridian audit",
-    "ring_radial_wall_thickness_mm": null,
-    "lip_axial_thickness_mm": null,
-    "lip_radial_width_mm": null,
     "lip_bonded_to": "Cut end face; extent across CFRP and/or phenolic not specified",
-    "corner_radius_mm": null,
-    "material_alloy": "Unspecified; retain elastic E=69 GPa, nu=0.33 screening assumption"
+    "material_alloy": "Unspecified; retain elastic E=69 GPa, nu=0.33 screening assumption",
+    "dimension_source": "Native STEP geometry and meridian sections in validation/ring_cad_audit_20261204.json; variable thickness/shape retained, not replaced by scalar sleeve dimensions"
   },
   "adhesive_thickness_cases": [
     {
@@ -38,8 +35,13 @@
       "nozzle_5_cf_pilot_001",
       "nozzle_5_cf_pilot_002",
       "nozzle_5_cf_001",
+      "nozzle_5_al_001",
+      "nozzle_5_ply_001",
       "nozzle_10_cf_001",
-      "nozzle_5_al_001"
+      "nozzle_10_al_001",
+      "nozzle_10_ply_001",
+      "nozzle_5_al_mesh_001",
+      "nozzle_5_al_time_001"
     ],
     "automatic_dispatch": false
   },

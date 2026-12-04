@@ -50,6 +50,16 @@ def case(tag):
         'pull_mm_at_850_interpolated':float(np.interp(850,p[:crossidx+1],a[:crossidx+1,0]*meta['maximum_pull_mm'])) if crossidx is not None else None,
         'physical_burst_established':False,
         'source_warnings':(path/'case.err').read_text(errors='replace')}
+    result['raw_path_peak_qualification']='Numerical path maximum; must be limited by omitted-contact clearance audit before physical interpretation'
+    gapfile=ROOT/'validation/ring_unbonded_gap_audit.json'
+    if gapfile.exists():
+        gap=json.loads(gapfile.read_text())['cases'].get(tag)
+        if gap:
+            valid=a[:,0]<=gap['last_valid_load_time']+1e-12
+            result['omitted_contact_applicability']=gap
+            result['valid_prefix_peak_equivalent_psi']=float(max(p[valid]))
+            result['onset_before_omitted_contact_limit']=bool(onset is None or a[onset,0]<=gap['last_valid_load_time']+1e-12)
+            result['onset_interpretation']='No initiation before the model applicability limit' if onset is None else 'Initiation before omitted unbonded contact closes'
     if meta['mode']=='cf_epoxy':
         mesh=json.loads((path/'mesh.json').read_text());xy={int(n):np.array(p) for n,p in mesh['nodes_m'].items()}
         es={e['element']:e for e in mesh['cohesive']};forces={'lip':0.,'cylinder':0.}
@@ -69,6 +79,17 @@ def main():
         'primary_cases':[case(tag) for tag in MAIN],
         'controls':[case(p.name) for p in sorted((ROOT/'runs').glob('nozzle_*')) if ('pilot' in p.name or 'mesh' in p.name or 'time' in p.name) and not p.name.endswith('_post')],
         'interpretation':'Assumed-law damage and equivalent axial load, not physical burst or minimum certified winding count'}
+    completed={x['run']:x for x in result['primary_cases']+result['controls'] if 'first_damage_equivalent_psi' in x}
+    comparison={}
+    for mode in ['al','cf']:
+        thin=completed.get(f'nozzle_5_{mode}_001');thick=completed.get(f'nozzle_10_{mode}_001')
+        if thin and thick:
+            comparison[mode+'_nominal_onset_relative_change_10_vs_5']=thick['first_damage_equivalent_psi']/thin['first_damage_equivalent_psi']-1
+            comparison[mode+'_initial_stiffness_relative_change_10_vs_5']=thick['initial_axial_stiffness_kN_per_mm']/thin['initial_axial_stiffness_kN_per_mm']-1
+    for kind in ['mesh','time']:
+        control=completed.get(f'nozzle_5_al_{kind}_001');base=completed.get('nozzle_5_al_001')
+        if control and base:comparison['al_5_'+kind+'_onset_relative_change']=control['first_damage_equivalent_psi']/base['first_damage_equivalent_psi']-1
+    result['comparison']=comparison
     (ROOT/'validation/ring_revision_results.json').write_text(json.dumps(result,indent=2)+'\n')
     for r in result['primary_cases']+result['controls']:
         print(r['run'],r['status'],{k:r[k] for k in ['first_damage_equivalent_psi','peak_equivalent_psi','max_relative_axial_force_imbalance'] if k in r})

@@ -7,7 +7,7 @@
     "transient thermal",
     "nonlinear structural with interface damage"
   ],
-  "evidence_status": "Sleeve-only first run complete and archived. Revised hollow end rings with bonded end-face lips and 5/10-thou adhesive requested; ring dimensions pending.",
+  "evidence_status": "Original first run archived. Native nozzle lip/bondline comparison active; supplied forward-ring fit unresolved.",
   "units": {
     "length": "mm",
     "stress": "MPa",
@@ -45,12 +45,12 @@
     "adhesive_thickness_cases_mm": [
       0.127,
       0.254
-    ]
+    ],
+    "aluminium_hardware_CAD_manifest": "validation/ring_cad_source_manifest_20261204.json"
   },
   "unresolved": {
     "tow_width_mm": null,
     "void_fraction": null,
-    "aluminium_hardware_CAD": null,
     "aluminium_alloy": null,
     "surface_preparation": null,
     "effective_pressure_seal_diameter_mm": null,
@@ -70,10 +70,8 @@
     "properties_after_each_candidate_cure": null,
     "resin_cure_kinetics_if_cure_process_is_modelled": null,
     "ring_position_relative_to_CFRP": null,
-    "ring_radial_wall_thickness_mm": null,
-    "lip_axial_thickness_mm": null,
-    "lip_radial_width_mm": null,
-    "bondline_thickness_application_to_lip": null
+    "bondline_thickness_application_to_lip": "Screening applies selected thickness to both land and lip; production assembly specification not yet confirmed",
+    "forward_ring_case_diameter_fit": "Native ring main OD 147.32 mm versus specified carbon ID 142.875 mm"
   },
   "rules": [
     "Do not substitute Toray #2592 laminate allowables for T800S/MAX HTE properties.",
@@ -87,7 +85,8 @@
   ],
   "derived": {
     "nominal_forward_return_pair_thickness_mm": 7.6962,
-    "qualification": "Sum of two supplied single-pass thicknesses; uniform coverage, compaction and representation of interweaving remain modelling assumptions."
+    "qualification": "Sum of two supplied single-pass thicknesses; uniform coverage, compaction and representation of interweaving remain modelling assumptions.",
+    "native_ring_geometry_audit": "validation/ring_cad_audit_20261204.json"
   },
   "first_run_assumptions": "configs/first_run_assumptions.json",
   "user_authorized_simplification": "Treat final material properties as independent of the two supplied cure conditions for this first run; conduct the study and summarize in RT-template Beamer.",

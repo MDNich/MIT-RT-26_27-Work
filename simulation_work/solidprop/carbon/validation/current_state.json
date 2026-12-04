@@ -1,33 +1,37 @@
 {
-  "date": "2026-12-03",
-  "checked_at_utc": "2026-12-04T22:48:35.271636+00:00",
-  "active_native_solver_processes": [
-    {
-      "run": "nozzle_5_cf_001",
-      "pid": 9980
-    }
-  ],
-  "last_guest_free_GB": 38.7,
-  "last_host_free_GB": 298.4,
+  "date": "2026-12-04",
+  "checked_at_utc": "2026-12-04T23:27:41.411238+00:00",
+  "active_native_solver_processes": [],
+  "last_guest_free_GB": 38.22,
+  "last_host_free_GB": 286.92,
   "storage_reserve_GB": {
     "host": 250,
     "guest": 20
   },
-  "queue": "bounded nozzle comparison; see ring_revision_registry.json",
+  "queue": "Closed: six nozzle primary cases, two selected controls and one saved-result readback complete",
   "first_run_native_solves_completed": true,
   "production_solve_started": false,
   "production_status": "No qualified hardware design or firing campaign",
   "recurring_automation_created": false,
   "keep_awake_created": false,
-  "next_action": "Finish first nozzle case, audit it, then execute the remaining explicit comparison cases serially. Forward-ring fit clarification pending.",
+  "next_action": "Await forward-ring assembly fit decision; no native solve queued",
   "pending_revision": {
     "date": "2026-12-04",
     "config": "validation/ring_revision_registry.json",
-    "status": "native nozzle comparison active; forward-ring fit unresolved",
+    "status": "Nozzle comparison complete; six-slide PDF and source bundle reviewed; forward-ring fit unresolved",
     "native_launches": [
       "nozzle_5_cf_pilot_001",
       "nozzle_5_cf_pilot_002",
-      "nozzle_5_cf_001"
+      "nozzle_5_cf_001",
+      "nozzle_5_al_001",
+      "nozzle_5_ply_001",
+      "nozzle_10_cf_001",
+      "nozzle_10_al_001",
+      "nozzle_10_ply_001",
+      "nozzle_5_al_mesh_001",
+      "nozzle_5_al_time_001",
+      "nozzle_gap_readback_001"
     ]
-  }
+  },
+  "publication_review": "validation/ring_revision_publication_review.json"
 }
