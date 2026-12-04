@@ -1,0 +1,166 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+\usetheme{Madrid}
+\usecolortheme{default}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,array,booktabs,graphicx,xcolor}
+\definecolor{cernblue}{HTML}{08357E}
+\definecolor{cernlightblue}{HTML}{8AAEE8}
+\definecolor{cerngreen}{HTML}{38761D}
+\definecolor{cernorange}{HTML}{FF7F0E}
+\definecolor{cernred}{HTML}{7A0101}
+\setbeamercolor{structure}{fg=cernblue}
+\setbeamercolor{frametitle}{fg=white,bg=cernblue}
+\setbeamercolor{block title}{fg=white,bg=cernblue}
+\setbeamercolor{block body}{bg=cernlightblue!10}
+\setbeamercolor{alerted text}{fg=cernred}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+\graphicspath{{../../figures/}}
+\input{results.tex}
+\title{Iris booster: main-only recovery at URRG}
+\author{M. Nichitiu}
+\date{4 December 2026}
+\begin{document}
+
+\begin{frame}{Main-only booster recovery: slower landing, more drift}
+\small
+{\bfseries\color{cernblue}M. Nichitiu (MIT Rocket Team Simulations)}\hfill 4 December 2026\\[.5em]
+\textbf{Question:} can a main deployed at apogee replace the booster's drogue/main sequence?
+\begin{columns}[T,totalwidth=\textwidth]
+\begin{column}{.49\textwidth}
+\begin{block}{Requested case}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Main diameter & 10 ft (3.048 m)\\
+Drag coefficient & 1.6, user-confirmed\\
+Deployment & Apogee; zero delay\\
+Drogue & No deployment / no drag\\
+Booster mass & \BoosterMass\ kg\\
+Descent target & 25 ft/s vertical\\
+\bottomrule
+\end{tabular}
+\end{block}
+\footnotesize Iris iteration 5 with the current O7453 booster motor. The source lumped recovery mass is retained until a replacement hardware mass is available.
+\end{column}
+\begin{column}{.48\textwidth}
+\begin{block}{10 ft predicts \TenSpeed\ ft/s near the ground}
+At the stated mass and $C_D$, the 10 ft canopy descends \textbf{slower than the 25 ft/s target}.\\[.5em]
+The idealized diameter for 25 ft/s is \textbf{\RefDiameter\ ft} at the same $C_D$. This is a sizing reference; the requested case remains 10 ft.
+\end{block}
+\begin{block}{Main-at-apogee extends the drift time}
+Calm descent from apogee: \textbf{\TenDescentMin\ min}, versus \textbf{\BaseDescentMin\ min} for the existing drogue/main sequence.
+\end{block}
+\end{column}
+\end{columns}
+\vfill
+\footnotesize $V_t=\sqrt{2mg/(\rho C_D A)}$, $A=\pi D^2/4$; URRG ground density \GroundDensity\ kg/m$^3$. Target and quoted landing rates are vertical; horizontal drift is retained.\\[.25em]
+\tiny \href{https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/flight-equations-with-drag/}{NASA: drag and terminal velocity}. Constant $C_D$, circular reference area, successful inflation assumed.
+\end{frame}
+
+\begin{frame}{Full-flight references retain the actual ascent and apogee}
+\small Same rocket, mass, motors and calm ascent; simulated booster apogee is \textbf{\ApogeeFt\ ft above launch}.
+\begin{center}
+\includegraphics[width=\textwidth,height=4.7cm,keepaspectratio]{descent_comparison.pdf}
+\end{center}
+\vspace{-.6em}
+\begin{center}\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & Drogue/main & 10 ft main at apogee & 25 ft/s sizing reference\\
+Apogee-to-ground (min) & \BaseDescentMin & \TenDescentMin & \RefDescentMin\\
+Vertical touchdown (ft/s) & \BaseTouchdown & \TenTouchdown & \RefTouchdown\\
+\bottomrule
+\end{tabular}
+\end{center}
+\footnotesize Baseline: 46.68 in drogue at apogee, 8.01 ft main at 1,500 ft; both stay deployed. Main-only cases deploy one canopy at apogee. Lower density aloft raises the descent speed above its ground value.
+\end{frame}
+
+\begin{frame}{10 ft main at apogee: landings relative to the launch pad}
+\small Mean wind speed is specified at \textbf{10 m (33 ft) above ground}. Directions and shear vary between cases.
+\begin{center}
+\includegraphics[width=\textwidth,height=4.5cm,keepaspectratio]{main10_footprints.pdf}
+\end{center}
+\vspace{-.6em}
+\begin{center}\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Mean wind & 5 mph & 10 mph & 15 mph\\
+Median / 95\% radius (km) & \TenLightMedian\ / \TenLightUpper & \TenModerateMedian\ / \TenModerateUpper & \TenBreezyMedian\ / \TenBreezyUpper\\
+Usable native ascents / attempts & 1,914 / 2,000 & 1,077 / 2,000 & 586 / 2,000\\
+\bottomrule
+\end{tabular}
+\end{center}
+\footnotesize Radii condition on the usable ascent cohort and successful deployment; excluded solver-aborted ascents have no landing prediction. Flat ground, assumed weather distributions, not a forecast.\\[.2em]
+\tiny URRG launch: 18TUN2061530290. Satellite-view background: USDA / USGS The National Map orthoimagery; common map scale and pad origin in every panel.
+\end{frame}
+
+\begin{frame}{The main-only drift penalty remains at a 25 ft/s landing rate}
+\small \textbf{Same 1,077 native ascents} from the 10 mph scenario; only recovery changes. All maps use the same scale.
+\begin{center}
+\includegraphics[width=\textwidth,height=4.9cm,keepaspectratio]{paired_footprints.pdf}
+\end{center}
+\vspace{-.3em}
+\small The 10 ft main's conditional $R_{95}$ is \textbf{\DriftFactor\ times} the drogue/main value. The \RefDiameter\ ft, 25 ft/s reference still has a \textbf{\RefModerateUpper\ km} radius: the long descent from apogee drives most of the increase.\\[.4em]
+\footnotesize These compare the same modeled weather cases, not all-weather containment probabilities. The 25 ft/s reference is a diameter sensitivity at $C_D=1.6$, not a change to the requested 10 ft case.\\[.2em]
+\tiny USDA / USGS The National Map orthoimagery. All locations are east/north of the launch pad; the apogee offset and horizontal momentum are included.
+\end{frame}
+
+\begin{frame}{Paired ascent states preserve the full-flight connection}
+\small
+\begin{columns}[T,totalwidth=\textwidth]
+\begin{column}{.49\textwidth}
+\begin{block}{What was calculated}
+\begin{itemize}
+\item Reuse 3,577 completed native launch-to-apogee states from the 6,000-attempt study.
+\item Carry each apogee's position, altitude and horizontal velocity into vector-drag recovery; vertical velocity is zero at the turning point.
+\item Integrate 7,154 new descents: 10 ft and 25 ft/s sizing-reference cases, with no drogue drag.
+\item Preserve the source mass budget, ISA atmosphere, 1 m vertical guide and flat-ground model.
+\end{itemize}
+\end{block}
+\end{column}
+\begin{column}{.48\textwidth}
+\begin{block}{Fresh native-engine checks}
+\begin{itemize}
+\item \NativeChecks\ full-flight attempts: \NativeComplete\ complete flights and four reproduced source-abort controls.
+\item Ascent results unchanged to stored numerical precision; every completed flight deploys exactly one main.
+\item Maximum endpoint difference: \textbf{\NativeError\ m}; maximum flight-time difference: \NativeTimeError\ s.
+\item RK4 step refinement and analytic terminal-descent checks passed.
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+\vfill
+\footnotesize Wind: Weibull shape 2 with 5/10/15 mph means; uniform direction; speed multiplier 1--2.5 and direction turn $\sigma=25^\circ$ by 16,000 ft. Profiles remain fixed during a flight; no forecast or gust model.\\[.3em]
+\footnotesize \textbf{2,423 source ascents aborted.} The old rod-exit criterion has a \href{https://github.com/openrocket/openrocket/issues/3183}{documented solver limitation}; those counts are not physical failure probabilities. Strong-wind cases are preferentially missing, so no all-attempts 95\% recovery boundary is established.
+\end{frame}
+
+\begin{frame}{A simpler sequence trades for a much larger retrieval area}
+\small
+\begin{block}{What the model supports}
+With a successful main opening at apogee, the 10 ft, $C_D=1.6$ canopy brings the modeled booster down at \textbf{\TenSpeed\ ft/s vertically}. The descent lasts about \textbf{\TenDescentMin\ minutes}; the mapped conditional 95\% radii are \textbf{\TenLightUpper--\TenBreezyUpper\ km} from the pad.
+\end{block}
+\begin{columns}[T,totalwidth=\textwidth]
+\begin{column}{.49\textwidth}
+\begin{block}{What must be demonstrated on hardware}
+\begin{itemize}
+\item Main extraction, line deployment and inflation without a drogue, with the actual booster attitude and packing.
+\item Canopy, lines, attachments and airframe withstand opening and landing loads.
+\item Replacement hardware mass and effective drag area match the model.
+\end{itemize}
+\end{block}
+\end{column}
+\begin{column}{.48\textwidth}
+\begin{block}{What must be checked for a flight}
+\begin{itemize}
+\item Replace illustrative wind distributions with a measured or forecast vertical profile.
+\item Confirm actual launch guidance and resolve solver-aborted ascent cases.
+\item Assess terrain, land access and the acceptable retrieval area over the longer drift distance.
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+\vfill
+\footnotesize \textbf{Conclusion:} main-only recovery is supported as an idealized descent concept. These calculations do not establish reliable deployment, opening-load margins, or field recoverability. The satellite image is a geographic reference; terrain interception is not modeled.
+\end{frame}
+\end{document}

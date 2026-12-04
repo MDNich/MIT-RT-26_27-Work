@@ -1,0 +1,163 @@
+{
+  "samples_per_regime": 2000,
+  "rail_length_m": 1.0,
+  "jar_sha256": "6f62f0685259e9695586cf0b19e7872703f0b6db08bdfcb384a0e6224f848088",
+  "source_sha256": "86135353c671ee23d834d949eda344dc4880152384348360fc645d6ac45e388d",
+  "apogee_prescribed": false,
+  "coordinates": "native east/north in meters relative to URRG pad",
+  "stage_handling": "full stack until separation; detached sustainer stopped; booster integrated to ground",
+  "regimes": {
+    "light": {
+      "attempted": 2000,
+      "complete": 1914,
+      "aborted_or_incomplete": 86,
+      "pad_radius_m": {
+        "p5": 84.866346139385,
+        "p50": 324.786146916,
+        "p95": 695.0006921004998
+      },
+      "apogee_agl_m": {
+        "p5": 4724.2182044535,
+        "p50": 4732.525978924999,
+        "p95": 4736.1544157225
+      },
+      "landing_time_s": {
+        "p5": 220.30025829669998,
+        "p50": 220.5453216175,
+        "p95": 220.65944179245
+      },
+      "landing_vertical_mps": {
+        "p5": 7.724226988727501,
+        "p50": 7.72422847551,
+        "p95": 7.7242299670595
+      },
+      "apogee_horizontal_offset_m": {
+        "p50": 145.8756180021499,
+        "p95": 250.68895476207084
+      },
+      "completion_fraction": 0.957,
+      "abort_messages": {
+        "Simulation abort:Stage began to tumble under thrust.": 86
+      },
+      "attempted_mean_wind10_mph": 4.936443469701525,
+      "completed_mean_wind10_mph": 4.656989513652904,
+      "r95_bootstrap_95pct_interval_m": [
+        663.87813586426,
+        720.608035474
+      ],
+      "apogee_to_landing_displacement_m": {
+        "p50": 469.81922518667216,
+        "p95": 925.8219566284612
+      },
+      "maximum_completed_pad_radius_m": 972.106029407
+    },
+    "moderate": {
+      "attempted": 2000,
+      "complete": 1077,
+      "aborted_or_incomplete": 923,
+      "pad_radius_m": {
+        "p5": 129.0766153822,
+        "p50": 446.944613661,
+        "p95": 834.8457718806
+      },
+      "apogee_agl_m": {
+        "p5": 4721.748514016,
+        "p50": 4729.37185207,
+        "p95": 4735.691533174
+      },
+      "landing_time_s": {
+        "p5": 220.208948288,
+        "p50": 220.47072225,
+        "p95": 220.64913743740001
+      },
+      "landing_vertical_mps": {
+        "p5": 7.724226625306,
+        "p50": 7.72422846824,
+        "p95": 7.724230396526
+      },
+      "apogee_horizontal_offset_m": {
+        "p50": 195.0695798656552,
+        "p95": 271.42377402540086
+      },
+      "completion_fraction": 0.5385,
+      "abort_messages": {
+        "Simulation abort:Stage began to tumble under thrust.": 923
+      },
+      "attempted_mean_wind10_mph": 9.87288693940305,
+      "completed_mean_wind10_mph": 6.093388137852556,
+      "r95_bootstrap_95pct_interval_m": [
+        814.1739610761999,
+        848.537373935
+      ],
+      "apogee_to_landing_displacement_m": {
+        "p50": 639.3468513009568,
+        "p95": 1080.4803771363297
+      },
+      "maximum_completed_pad_radius_m": 1011.0720759
+    },
+    "breezy": {
+      "attempted": 2000,
+      "complete": 586,
+      "aborted_or_incomplete": 1414,
+      "pad_radius_m": {
+        "p5": 144.244598037,
+        "p50": 482.6472687125,
+        "p95": 849.03818730175
+      },
+      "apogee_agl_m": {
+        "p5": 4721.3853139375005,
+        "p50": 4728.45551375,
+        "p95": 4735.6420371475
+      },
+      "landing_time_s": {
+        "p5": 220.18044102275002,
+        "p50": 220.4479413905,
+        "p95": 220.6426824655
+      },
+      "landing_vertical_mps": {
+        "p5": 7.72422652871,
+        "p50": 7.724228461565,
+        "p95": 7.7242304511225
+      },
+      "apogee_horizontal_offset_m": {
+        "p50": 205.73989662485897,
+        "p95": 274.69102988724126
+      },
+      "completion_fraction": 0.293,
+      "abort_messages": {
+        "Simulation abort:Stage began to tumble under thrust.": 1414
+      },
+      "attempted_mean_wind10_mph": 14.809330409104575,
+      "completed_mean_wind10_mph": 6.437427125877461,
+      "r95_bootstrap_95pct_interval_m": [
+        810.686122978,
+        865.164491943
+      ],
+      "apogee_to_landing_displacement_m": {
+        "p50": 687.7259773957439,
+        "p95": 1095.1555489822138
+      },
+      "maximum_completed_pad_radius_m": 998.347106455
+    }
+  },
+  "csv_sha256": "7aa73923f68d48242503cf2894ccdd77d2038581954e4d407187cc874ecbdd78",
+  "input_sha256": {
+    "sustainer_4_cdr.eng": "a96499025ff8bfe297332c8417fd898d10d87b2ecdfb1dd3f7403f53cd91e586",
+    "booster_17_cdr.eng": "44acd4adb81d9a6029cba8621e11db384461d7e45c7de72e255b5d436bb9fd8d",
+    "Iris-iteration5.ork": "1182b8bf1a2ebef53ba7667de239afdb91ac05e2ed65f4dcd72653ee9c430104"
+  },
+  "validation": {
+    "unique_case_ids_and_expected_counts": true,
+    "exact_same_wind_draws_as_original_recovery_ensemble": true,
+    "no_fabricated_landings_for_missing_ground_hits": true,
+    "complete_cases_have_apogee_two_deployments_ground_hit_and_expected_mass": true,
+    "distances_recomputed_from_pad_coordinates": true,
+    "radius_statistics_condition_on_complete_native_flights": true
+  },
+  "bootstrap": {
+    "resamples": 1000,
+    "seed": 20261205,
+    "method": "PCG64, resample completed pad radii within each regime; percentile interval",
+    "scope": "finite-sample variation conditional on completion; not wind/model uncertainty"
+  }
+}
