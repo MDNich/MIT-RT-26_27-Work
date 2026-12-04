@@ -48,7 +48,7 @@ def make(tag,mode,nx=80,nt=4,step=.01,npass=2,temperature=25):
  interface(ep,cf1,nx//2,2,'cf_epoxy')
  interface(cf1,cf2,nx,nt,'ply_ply')
  fixed=[al[0,j] for j in range(nt+1)]
- loaded=[cf1[nx,j] for j in range(nt+1)]+[cf2[nx,j] for j in range(nt+1)]
+ loaded=[cf1[nx,j] for j in range(nt+1)]+[cf2[nx,j] for j in range(nt+1) if j>0 or mode=='ply_ply']
  b+=['NSEL,NONE']+[f'NSEL,A,NODE,,{n}' for n in fixed]+['CM,FIXED,NODE','D,ALL,ALL,0','ALLSEL,ALL']
  b+=['NSEL,NONE']+[f'NSEL,A,NODE,,{n}' for n in loaded]+['CM,LOADED,NODE','D,ALL,UY,0','D,ALL,UX,.0005','ALLSEL,ALL']
  b+=['ESEL,NONE']+[f'ESEL,A,ELEM,,{e}' for e in cz]+['CM,COHESIVE,ELEM','ALLSEL,ALL','TREF,25',f'BF,ALL,TEMP,{temperature}',
