@@ -1,0 +1,114 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+
+\usetheme{Madrid}
+\usecolortheme{default}
+\usepackage{amsmath}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usetikzlibrary{arrows.meta,positioning,calc,fit}
+
+\definecolor{cernblue}{HTML}{08357E}
+\definecolor{cernlightblue}{HTML}{8AAEE8}
+\definecolor{cerngreen}{HTML}{38761D}
+\definecolor{cernorange}{HTML}{FF7F0E}
+\definecolor{cernred}{HTML}{7A0101}
+\definecolor{cerngray}{HTML}{5B5B5B}
+
+\setbeamercolor{structure}{fg=cernblue}
+\setbeamercolor{frametitle}{fg=white,bg=cernblue}
+\setbeamercolor{block title}{fg=white,bg=cernblue}
+\setbeamercolor{block body}{bg=cernlightblue!10}
+\setbeamercolor{alerted text}{fg=cernred}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\title{Triangular Leading Edges for OpenRocket Fins}
+\author{M. Nichitiu}
+\date{23 June 2026}
+
+\begin{document}
+
+\begin{frame}{OpenRocket Development: Triangular Fin Leading Edges}
+\scriptsize
+{\bfseries\color{cernblue}M. Nichitiu (MIT Rocket Team Simulations)}\\[0em]
+\vspace{-0.65em}
+\begin{columns}[T,totalwidth=\textwidth]
+\begin{column}{0.51\textwidth}
+\begin{block}{Changes}
+\begin{itemize}
+  \item Added \texttt{FinSet.CrossSection.TRIANGULAR}: square-plate fin with a symmetric leading-edge bevel.
+  \item Stored parameter is included angle \(\phi\); UI can also edit vertex distance \(d=(t/2)/\tan(\phi/2)\).
+  \item Trapezoid, elliptical, and freeform fin dialogs get dynamic angle/distance controls and cross-section preview.
+  \item \texttt{.ork} save/load persists \texttt{triangular} plus optional leading-edge angle in degrees.
+\end{itemize}
+\end{block}
+
+\begin{block}{Aerodynamic implementation}
+\begin{itemize}
+  \item Subsonic pressure drag: rounded-edge correlation at leading-edge-normal Mach.
+  \item Supersonic pressure drag: attached symmetric wedge shock model; square stagnation fallback.
+  \item Roll forcing/damping include leading-edge projected area; normal-force planform unchanged.
+  \item RockSim/RASAero exports degrade to square; RASAero emits a warning.
+\end{itemize}
+\end{block}
+\end{column}
+
+\begin{column}{0.46\textwidth}
+\vspace{0.1em}
+\centering
+~\\[-1.4em]
+\begin{figure}[H]
+\begin{tikzpicture}[scale=0.72, every node/.style={font=\tiny}]
+  \coordinate (nose) at (0,0);
+  \coordinate (top) at (2.35,0.72);
+  \coordinate (bot) at (2.35,-0.72);
+  \coordinate (rtop) at (5.15,0.72);
+  \coordinate (rbot) at (5.15,-0.72);
+  \fill[cernlightblue!25] (nose)--(top)--(bot)--cycle;
+  \fill[cerngray!12] (top)--(rtop)--(rbot)--(bot)--cycle;
+  \draw[cernblue,line width=0.8pt] (nose)--(top)--(rtop)--(rbot)--(bot)--cycle;
+  \draw[cernblue,line width=0.8pt] (top)--(bot);
+  \draw[<->,draw=cerngreen,line width=0.7pt] (2.55,-0.72)--node[right]{\(t\)}(2.55,0.72);
+  \draw[<->,draw=cernorange,line width=0.7pt] (0,-1.05)--node[below]{\(d\)}(2.35,-1.05);
+  \draw[cernred,line width=0.7pt] (0.68,-0.18) arc[start angle=-15,end angle=15,radius=0.7];
+  \node[cernred] at (0.92,0) {\(\phi\)};
+  \node[align=center,cernblue] at (1.05,1.08) {triangular\\leading edge};
+  \node[align=center,cerngray] at (4.0,1.08) {square-section\\fin body};
+\end{tikzpicture}
+
+
+{\tiny \color{cernblue} Triangular Leading Edge.}
+\end{figure}
+\vspace{-1em}
+\begin{block}{Zephyrus comparison metric}
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{L{2.5cm} L{1.25cm} L{2.05cm} L{2.15cm}}
+\toprule
+Tool & Motor & Apogee & Time to apogee\\
+\midrule
+RAS Aero & N8406-P   & 11620 ft & 24.24 s\\
+OpenRocket & N8406-P  & 11758 ft & 25.70 s\\
+\midrule
+OR - RAS Aero & same & +138 ft & +1.46 s\\
+\bottomrule
+\end{tabular}
+}%
+\end{block}
+\begin{block}{Verification added}
+\begin{itemize}
+  \item Tests cover pressure drag, base drag, angle-distance conversion, roll damping area, and \texttt{.ork} round trip.
+  \item Compile/test checks run for core and Swing paths.
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+\end{frame}
+
+\end{document}

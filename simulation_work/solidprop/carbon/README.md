@@ -2,7 +2,13 @@
 
 Study requested on 3 December 2026: [CFRP case FEA](https://github.com/MDNich/MIT-RT-Simulation-Requests/issues/13). Start with the booster using ANSYS Composite PrepPost (ACP), structural analysis and transient thermal analysis. All durable study work belongs here. The former Iris and power-board campaigns remain closed.
 
-**Status: first-run screening in progress. The user authorized identical final properties for the two cure schedules. ACP layups are built and the two-pass pressure case has solved; a validated minimum layer count or firing lifetime has not been established.**
+**Status: the bounded first run is complete. Native ACP/MAPDL pressure, local interface-damage and transient thermal results have been audited. Both cure schedules use identical final properties, as requested. A qualified minimum pass count or burst pressure has not been established.**
+
+[Six-slide RT-template Beamer deck](docs/first-run-slides.pdf) · [editable LaTeX](docs/first-run-slides.tex) · [source bundle](docs/first-run-slides-source.zip) · [build instructions](docs/BUILD.md) · [numerical audit](validation/first_run_results.json).
+
+At 850 psi, predicted mid-length radial expansion is about **0.083 / 0.021 / 0.013 mm** for **2 / 4 / 6 single passes**. The idealized two-pass joint develops assumed-law damage at about **790–840 psi equivalent axial load for CF/epoxy** and **480–600 psi for epoxy/aluminium**; the ply/ply model shows no damage through its applied load of about **1330 psi equivalent**. These are separate unit-width joint models, not measured failure pressures. The aluminium-interface onset changes by **20%** with mesh refinement and is not mesh converged; post-damage numerical termination is not burst.
+
+An illustrative 100 K, 10 s solid-bore-temperature pulse produces a **3.5 K** peak rise at the liner/CFRP interface after about **43 s**. Native and independent thermal peaks differ by about **0.5%**. This is not a firing or cure simulation, and the thermal field was not applied to the joint. The first-run decision is to characterize the actual bond and fitting before selecting a minimum winding count.
 
 [First-run assumptions](configs/first_run_assumptions.json) separate supplied dimensions from estimated lamina constants, surrogate cohesive laws, an idealized bonded sleeve and a normalized thermal pulse. These are screening inputs, not measured failure allowables.
 
@@ -26,13 +32,13 @@ The initial audit PDF predates the later user thickness and cure-hold clarificat
 
 See `configs/study_scope.json` for supplied values and unresolved fields. Single-pass thickness, potted length and candidate cure holds are recorded from the user. End-fitting/bond geometry and heating history remain outstanding.
 
-## Intended analysis and acceptance
+## Implemented first-run analysis and limits
 
 ACP uses the final cured lamina material properties; modelling the cure process is not a prerequisite for the structural study. Predicting differences between the two cure schedules requires corresponding final-property data, or a resin-calibrated ACCS cure workflow. ACCS installation and licensing have not been verified.
 
-ACP defines the balanced helical layup and local fibre directions, then exports a layered solid/interface model for structural solving. A separate thermal model supplies the temperature history to the structural model. Interlaminar failure and the two distinct hardware-bond failure locations are tracked separately. An intact cylindrical membrane check verifies the load path; it cannot establish delamination or end-fitting debonding.
+ACP defines alternating +/-54.73 degree ideal plies and exports layered SHELL181 models for native MAPDL pressure solving. Separate native 2D plane-stress joint models activate one cohesive interface at a time; they are not ACP layered-solid exports. The native axisymmetric thermal model is a separate response to a specified wall pulse. Thermal fields were not transferred to the structural or joint models because actual firing loads and local thermal geometry are absent. The unsymmetric two-pass stack can couple extension and bending/twist, and the thicker alternatives need caution with the shell approximation.
 
-Validate native runtime and ACP export first. Then check geometry, equilibrium, energy balance, fibre orientations, through-thickness temperature transfer, mesh and increment convergence before interpreting damage. Preserve failed runs and distinguish numerical nonconvergence, material-range limits, damage initiation and loss of pressure containment. Do not select a production layer count from uncalibrated cohesive parameters.
+Native runtime, ACP export, geometry, force equilibrium, thermal mesh/time-step sensitivity and an independent heat balance were checked. The two-pass pressure mesh change is about 6% in radial displacement. CF/epoxy onset changes about 6% with joint mesh refinement; epoxy/aluminium onset changes about 20%, while its increment control changes less than 0.1%. These finite controls disclose an unresolved joint mesh limit rather than claiming universal convergence. Preserve failed runs and distinguish numerical nonconvergence, material-range limits, damage initiation and loss of pressure containment. Do not select a production layer count from uncalibrated cohesive parameters.
 
 ## Reproduction
 
@@ -56,4 +62,4 @@ pdflatex -interaction=nonstopmode -halt-on-error input-audit.tex
 pdflatex -interaction=nonstopmode -halt-on-error input-audit.tex
 ```
 
-The current native ACP file is `runs/acp_probe_004/booster_reference.acph5`; keep its sibling `booster_reference.cdb` beside it. It contains a reference surface and axial rosette, **not a design laminate**. The native launchers use immutable run IDs and refuse an existing run folder or an already active native process. Before any rerun, read the operations record; these are completed verification jobs, not a queued production campaign.
+The preliminary ACP reference is `runs/acp_probe_004/booster_reference.acph5`. The actual first-run laminates are `runs/acp_build_002/passes_{2,4,6}.acph5` and the refined two-pass `runs/acp_build_003/passes_2.acph5`; keep sibling CDB files with them. [Final run registry](validation/first_run_registry.json) distinguishes published evidence, superseded attempts and unused prepared inputs. The native launchers use immutable run IDs and refuse an existing run folder or an already active native process. Before any rerun, read the operations record; the bounded first-run queue is complete and no further solver cases are queued.

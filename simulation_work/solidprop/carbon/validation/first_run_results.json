@@ -1,0 +1,296 @@
+{
+  "evidence": "Native ACP/MAPDL first-run screening, not validated hardware performance",
+  "pressure": [
+    {
+      "warnings": 0,
+      "errors": 0,
+      "input_hashes_verified": true,
+      "native_result_read_back": true,
+      "exit_code": 0,
+      "run": "pressure_fine_002",
+      "passes": 2,
+      "thickness_mm": 7.6962,
+      "mid_reference_radial_displacement_mm": 0.08337592599189383,
+      "mid_fibre_stress_max_MPa": 74.97636,
+      "mid_transverse_stress_max_MPa": 7.6170925,
+      "mid_inplane_shear_absmax_MPa": 2.676293875,
+      "axial_reaction_N": -93959.40907560918,
+      "expected_end_force_N": 93959.4090752899,
+      "relative_force_imbalance": 3.3979462328731514e-12
+    },
+    {
+      "warnings": 0,
+      "errors": 0,
+      "input_hashes_verified": true,
+      "native_result_read_back": true,
+      "exit_code": 0,
+      "run": "pressure_p4_003",
+      "passes": 4,
+      "thickness_mm": 15.3924,
+      "mid_reference_radial_displacement_mm": 0.02104074990634672,
+      "mid_fibre_stress_max_MPa": 53.432232,
+      "mid_transverse_stress_max_MPa": 1.79876053125,
+      "mid_inplane_shear_absmax_MPa": 0.61034225,
+      "axial_reaction_N": -93959.40907515236,
+      "expected_end_force_N": 93959.4090752899,
+      "relative_force_imbalance": 1.463873645994395e-12
+    },
+    {
+      "warnings": 0,
+      "errors": 0,
+      "input_hashes_verified": true,
+      "native_result_read_back": true,
+      "exit_code": 0,
+      "run": "pressure_p6_003",
+      "passes": 6,
+      "thickness_mm": 23.0886,
+      "mid_reference_radial_displacement_mm": 0.01286714040773497,
+      "mid_fibre_stress_max_MPa": 34.18131,
+      "mid_transverse_stress_max_MPa": 1.030731984375,
+      "mid_inplane_shear_absmax_MPa": 0.3447418359375,
+      "axial_reaction_N": -93959.40907511789,
+      "expected_end_force_N": 93959.4090752899,
+      "relative_force_imbalance": 1.8307713044117377e-12
+    }
+  ],
+  "thermal": [
+    {
+      "warnings": 0,
+      "errors": 0,
+      "input_hashes_verified": true,
+      "native_result_read_back": true,
+      "exit_code": 0,
+      "run": "thermal_001",
+      "peak_interface_rise_K": 3.5183742778634794,
+      "time_at_peak_s": 43.5,
+      "outer_rise_at_120s_K": 1.995299592029351,
+      "last_time_s": 120.0,
+      "output_sets": 240
+    },
+    {
+      "warnings": 0,
+      "errors": 0,
+      "input_hashes_verified": true,
+      "native_result_read_back": true,
+      "exit_code": 0,
+      "run": "thermal_mesh_001",
+      "peak_interface_rise_K": 3.521623035358431,
+      "time_at_peak_s": 43.5,
+      "outer_rise_at_120s_K": 1.9957564805677208,
+      "last_time_s": 120.0,
+      "output_sets": 240
+    },
+    {
+      "warnings": 0,
+      "errors": 0,
+      "input_hashes_verified": true,
+      "native_result_read_back": true,
+      "exit_code": 0,
+      "run": "thermal_time_001",
+      "peak_interface_rise_K": 3.538308845273999,
+      "time_at_peak_s": 43.25,
+      "outer_rise_at_120s_K": 1.9991559252210713,
+      "last_time_s": 120.0,
+      "output_sets": 480
+    }
+  ],
+  "joints": [
+    {
+      "warnings": 0,
+      "errors": 0,
+      "input_hashes_verified": true,
+      "native_result_read_back": true,
+      "exit_code": 0,
+      "source_status": {
+        "source_solve": "joint_cf_epoxy_001",
+        "source_exit_code": 1,
+        "scope": "converged prefix of numerically terminated solve",
+        "physical_burst_established": false
+      },
+      "run": "joint_cf_epoxy_post_002",
+      "metadata": {
+        "mode": "cf_epoxy",
+        "nx": 80,
+        "through_each_CF_half": 4,
+        "passes": 2,
+        "temperature_C": 25,
+        "step_max": 0.01,
+        "Eax_Pa": 6355656983.51083,
+        "unit_depth_m": 1,
+        "scope": "idealized plane-stress joint; no hoop/radial pressure"
+      },
+      "peak_equivalent_axial_pressure_psi": 956.3788470188164,
+      "first_damage_equivalent_pressure_psi": 843.9363281706638,
+      "first_damage_step": 0.6500000000000004,
+      "peak_step": 0.8100000000000005,
+      "max_relative_force_imbalance": 5.689682966011963e-06,
+      "last_time": 0.8292523867187503,
+      "sets": 124,
+      "max_damage_energy_density": 250.0
+    },
+    {
+      "warnings": 0,
+      "errors": 0,
+      "input_hashes_verified": true,
+      "native_result_read_back": true,
+      "exit_code": 0,
+      "source_status": {
+        "source_solve": "joint_ply_ply_002",
+        "source_exit_code": 0,
+        "scope": "completed prescribed displacement",
+        "physical_burst_established": false
+      },
+      "run": "joint_ply_ply_002",
+      "metadata": {
+        "mode": "ply_ply",
+        "nx": 80,
+        "through_each_CF_half": 4,
+        "passes": 2,
+        "temperature_C": 25,
+        "step_max": 0.01,
+        "Eax_Pa": 6355656983.51083,
+        "unit_depth_m": 1,
+        "scope": "idealized plane-stress joint; no hoop/radial pressure"
+      },
+      "peak_equivalent_axial_pressure_psi": 1330.6027840378952,
+      "first_damage_equivalent_pressure_psi": null,
+      "first_damage_step": null,
+      "peak_step": 1.0,
+      "max_relative_force_imbalance": 2.0914901413851613e-08,
+      "last_time": 1.0,
+      "sets": 100,
+      "max_damage_energy_density": 0.0
+    },
+    {
+      "warnings": 0,
+      "errors": 0,
+      "input_hashes_verified": true,
+      "native_result_read_back": true,
+      "exit_code": 0,
+      "source_status": {
+        "source_solve": "joint_epoxy_aluminium_002",
+        "source_exit_code": 1,
+        "scope": "converged prefix of numerically terminated solve",
+        "physical_burst_established": false
+      },
+      "run": "joint_epoxy_aluminium_post_001",
+      "metadata": {
+        "mode": "epoxy_aluminium",
+        "nx": 80,
+        "through_each_CF_half": 4,
+        "passes": 2,
+        "temperature_C": 25,
+        "step_max": 0.01,
+        "Eax_Pa": 6355656983.51083,
+        "unit_depth_m": 1,
+        "scope": "idealized plane-stress joint; no hoop/radial pressure",
+        "source_solve": "joint_epoxy_aluminium_002",
+        "source_exit_code": 1,
+        "converged_frames_only": true,
+        "unconverged_debug_substep_excluded": 999999
+      },
+      "peak_equivalent_axial_pressure_psi": 1062.6968357948674,
+      "first_damage_equivalent_pressure_psi": 601.8112575739663,
+      "first_damage_step": 0.4600000000000002,
+      "peak_step": 0.8229362500000006,
+      "max_relative_force_imbalance": 0.002561591181512873,
+      "last_time": 0.8277292656250006,
+      "sets": 107,
+      "max_damage_energy_density": 250.0
+    }
+  ],
+  "assumptions": "configs/first_run_assumptions.json",
+  "thermal_checks": {
+    "mesh_relative_peak_change": 0.0009233689307563964,
+    "time_relative_peak_change": 0.0047381022182204635
+  },
+  "pressure_refinement": {
+    "run": "pressure_fine_002",
+    "comparison": "full integration, two passes, 576 to 2304 elements",
+    "elements": 2304,
+    "coarse_mid_radial_displacement_mm": 0.08834949543692773,
+    "mid_radial_displacement_mm": 0.08337592599189383,
+    "relative_change": 0.056294259751426656,
+    "fibre_stress_relative_change": 0.011523673069606666
+  },
+  "joint_refinements": [
+    {
+      "warnings": 0,
+      "errors": 0,
+      "input_hashes_verified": true,
+      "native_result_read_back": true,
+      "exit_code": 0,
+      "source_status": {
+        "source_solve": "joint_cf_mesh_001",
+        "source_exit_code": 1,
+        "scope": "converged prefix of numerically terminated solve",
+        "physical_burst_established": false
+      },
+      "run": "joint_cf_mesh_post_001",
+      "onset_psi": 792.3920385499204,
+      "onset_bracket_psi": [
+        779.618561251773,
+        792.3920385499204
+      ],
+      "peak_psi": 954.8548830958774,
+      "max_relative_force_imbalance": 4.389355575937672e-06,
+      "relative_onset_change": 0.06107604081041529
+    },
+    {
+      "warnings": 0,
+      "errors": 0,
+      "input_hashes_verified": true,
+      "native_result_read_back": true,
+      "exit_code": 0,
+      "source_status": {
+        "source_solve": "joint_al_mesh_001",
+        "source_exit_code": 1,
+        "scope": "converged prefix of numerically terminated solve",
+        "physical_burst_established": false
+      },
+      "run": "joint_al_mesh_001_post",
+      "onset_psi": 480.92643924296686,
+      "onset_bracket_psi": [
+        467.790414328012,
+        480.92643924296686
+      ],
+      "peak_psi": 1067.6817121433294,
+      "max_relative_force_imbalance": 0.0015391865553639275,
+      "relative_onset_change": 0.2008683234313574
+    },
+    {
+      "warnings": 0,
+      "errors": 0,
+      "input_hashes_verified": true,
+      "native_result_read_back": true,
+      "exit_code": 0,
+      "source_status": {
+        "source_solve": "joint_al_time_001",
+        "source_exit_code": 1,
+        "scope": "converged prefix of numerically terminated solve",
+        "physical_burst_established": false
+      },
+      "run": "joint_al_time_001_post",
+      "onset_psi": 601.7863108762147,
+      "onset_bracket_psi": [
+        595.1684205835778,
+        601.7863108762147
+      ],
+      "peak_psi": 1060.465470971652,
+      "max_relative_force_imbalance": 0.0013196764101839507,
+      "relative_onset_change": 4.1452693743448954e-05
+    }
+  ],
+  "independent_thermal": {
+    "kind": "Independent conservative finite-volume, exact semi-discrete time integration",
+    "cells": 400,
+    "interface_peak_rise_K": 3.556465655640025,
+    "peak_time_s": 43.0,
+    "outer_rise_at120_K": 2.0027182131594863,
+    "integrated_net_heat_J": 16.546246927572046,
+    "stored_energy_at120_J": 16.546246927623773,
+    "relative_energy_imbalance": 3.1262383179460954e-12,
+    "native_peak_relative_difference": 0.005105296135007542
+  },
+  "joint_interpretation": "First damage in assumed local models. CF/epoxy and epoxy/Al main solves terminate after damage; converged prefixes only. No physical burst threshold or calibrated minimum pass count."
+}

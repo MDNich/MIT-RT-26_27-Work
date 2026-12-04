@@ -11,15 +11,16 @@ def put(name,text,files=()):
  return p
 
 def pressure(n):
- tag='pressure_p%d_002'%n
- cdb=ROOT/('.runtime/acp_build_002/passes_%d.cdb'%n)
+ tag='pressure_p%d_003'%n
+ cdb=ROOT/('runs/acp_build_002/passes_%d.cdb'%n)
  head=f'''/BATCH
 /TITLE,ACP first-run pressure screening {n} passes
 /PREP7
 /INPUT,passes_{n},cdb
 /PREP7
 ALLSEL,ALL
-KEYOPT,1,8,1
+KEYOPT,1,3,2
+KEYOPT,1,8,2
 ! Rotation about cylinder Y axis removed with three tangential restraints.
 NSEL,S,LOC,Y,0
 D,ALL,UY,0

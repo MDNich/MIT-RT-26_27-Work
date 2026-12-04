@@ -1,0 +1,960 @@
+
+ Ansys Mechanical Enterprise                       
+
+
+ *------------------------------------------------------------------*
+ |                                                                  |
+ |   W E L C O M E   T O   T H E   A N S Y S (R)  P R O G R A M     |
+ |                                                                  |
+ *------------------------------------------------------------------*
+
+
+
+
+ ***************************************************************
+ *         ANSYS MAPDL 2026 R1.02       LEGAL NOTICES          *
+ ***************************************************************
+ *                                                             *
+ * Copyright (c) 2026 Synopsys, Inc. and ANSYS, Inc.           *
+ * All rights reserved.                                        *
+ * Unauthorized use, distribution or duplication is            *
+ * prohibited.                                                 *
+ *                                                             *
+ * Ansys is a registered trademark of Ansys, Inc. or its       *
+ * subsidiaries in the United States or other countries.       *
+ * See the Ansys, Inc. online documentation or the Ansys, Inc. *
+ * documentation CD or online help for the complete Legal      *
+ * Notice.                                                     *
+ *                                                             *
+ ***************************************************************
+ *                                                             *
+ * THIS ANSYS SOFTWARE PRODUCT AND PROGRAM DOCUMENTATION       *
+ * INCLUDE TRADE SECRETS AND CONFIDENTIAL AND PROPRIETARY      *
+ * PRODUCTS OF ANSYS, INC., ITS SUBSIDIARIES, OR LICENSORS.    *
+ * The software products and documentation are furnished by    *
+ * Ansys, Inc. or its subsidiaries under a software license    *
+ * agreement that contains provisions concerning               *
+ * non-disclosure, copying, length and nature of use,          *
+ * compliance with exporting laws, warranties, disclaimers,    *
+ * limitations of liability, and remedies, and other           *
+ * provisions.  The software products and documentation may be *
+ * used, disclosed, transferred, or copied only in accordance  *
+ * with the terms and conditions of that software license      *
+ * agreement.                                                  *
+ *                                                             *
+ * Ansys, Inc. is a UL registered                              *
+ * ISO 9001:2015 company.                                      *
+ *                                                             *
+ ***************************************************************
+ *                                                             *
+ * This product is subject to U.S. laws governing export and   *
+ * re-export.                                                  *
+ *                                                             *
+ * For U.S. Government users, except as specifically granted   *
+ * by the Ansys, Inc. software license agreement, the use,     *
+ * duplication, or disclosure by the United States Government  *
+ * is subject to restrictions stated in the Ansys, Inc.        *
+ * software license agreement and FAR 12.212 (for non-DOD      *
+ * licenses).                                                  *
+ *                                                             *
+ ***************************************************************
+
+ 2026 R1.02  
+     
+ Point Releases and Patches installed:   
+     
+ Ansys Service Pack 2026 R1.01   
+ Ansys Service Pack 2026 R1.02   
+ Ansys, Inc. License Manager 2026 R1 
+ Ansys, Inc. License Manager 2026 R1.01  
+ Ansys, Inc. License Manager 2026 R1.02  
+ Discovery (reduced install) 2026 R1 
+ Discovery (reduced install) 2026 R1.01  
+ Discovery (reduced install) 2026 R1.02  
+ Core WB Files 2026 R1   
+ Core WB Files 2026 R1.01
+ Core WB Files 2026 R1.02
+ BladeModeler 2026 R1
+ BladeModeler 2026 R1.01 
+ BladeModeler 2026 R1.02 
+ CFX (includes CFD-Post) 2026 R1 
+ CFX (includes CFD-Post) 2026 R1.01  
+ CFX (includes CFD-Post) 2026 R1.02  
+ CFD-Post only 2026 R1   
+ CFD-Post only 2026 R1.01
+ CFD-Post only 2026 R1.02
+ Chemkin 2026 R1 
+ Chemkin 2026 R1.01  
+ Chemkin 2026 R1.02  
+ EnSight 2026 R1 
+ EnSight 2026 R1.01  
+ EnSight 2026 R1.02  
+ FENSAP-ICE 2026 R1  
+ FENSAP-ICE 2026 R1.01   
+ FENSAP-ICE 2026 R1.02   
+ Fluent (includes CFD-Post) 2026 R1  
+ Fluent (includes CFD-Post) 2026 R1.01   
+ Fluent (includes CFD-Post) 2026 R1.02   
+ Polyflow (includes CFD-Post) 2026 R1
+ Polyflow (includes CFD-Post) 2026 R1.01 
+ Polyflow (includes CFD-Post) 2026 R1.02 
+ Forte (includes EnSight) 2026 R1
+ Forte (includes EnSight) 2026 R1.01 
+ Forte (includes EnSight) 2026 R1.02 
+ ICEM CFD 2026 R1
+ ICEM CFD 2026 R1.01 
+ ICEM CFD 2026 R1.02 
+ RBF Morph Fluids UDF 2026 R1
+ RBF Morph Fluids UDF 2026 R1.01 
+ RBF Morph Fluids UDF 2026 R1.02 
+ RBF Morph Libraries 2026 R1 
+ RBF Morph Libraries 2026 R1.01  
+ RBF Morph Libraries 2026 R1.02  
+ Rocky 2026 R1   
+ Rocky 2026 R1.01
+ Rocky 2026 R1.02
+ Thermal Desktop: AutoCAD 2026 R1
+ Thermal Desktop: AutoCAD 2026 R1.01 
+ Thermal Desktop: AutoCAD 2026 R1.02 
+ Thermal Desktop: Thermal Desktop and TD Designer  2026 R1   
+ Thermal Desktop: Thermal Desktop and TD Designer  2026 R1.01
+ Thermal Desktop: Thermal Desktop and TD Designer  2026 R1.02
+ Thermal Desktop: Sinda Solver 2026 R1   
+ Thermal Desktop: Sinda Solver 2026 R1.01
+ Thermal Desktop: Sinda Solver 2026 R1.02
+ TurboGrid 2026 R1   
+ TurboGrid 2026 R1.01
+ TurboGrid 2026 R1.02
+ Granta EduPack 2026 R1  
+ Granta EduPack 2026 R1.01   
+ Granta EduPack 2026 R1.02   
+ Granta Selector 2026 R1 
+ Granta Selector 2026 R1.01  
+ Granta Selector 2026 R1.02  
+ Dynamic Reporting 2026 R1   
+ Dynamic Reporting 2026 R1.01
+ Dynamic Reporting 2026 R1.02
+ Remote Solve Manager Standalone Services 2026 R1
+ Remote Solve Manager Standalone Services 2026 R1.01 
+ Remote Solve Manager Standalone Services 2026 R1.02 
+ Aqwa 2026 R1
+ Aqwa 2026 R1.01 
+ Aqwa 2026 R1.02 
+ Autodyn 2026 R1 
+ Autodyn 2026 R1.01  
+ Autodyn 2026 R1.02  
+ Customization Files for User Programmable Features 2026 R1  
+ Customization Files for User Programmable Features 2026 R1.01   
+ Customization Files for User Programmable Features 2026 R1.02   
+ LS-DYNA 2026 R1 
+ LS-DYNA 2026 R1.01  
+ LS-DYNA 2026 R1.02  
+ Material Calibration App 2026 R1
+ Material Calibration App 2026 R1.01 
+ Material Calibration App 2026 R1.02 
+ Material Designer 2026 R1   
+ Material Designer 2026 R1.01
+ Material Designer 2026 R1.02
+ Mechanical Products 2026 R1 
+ Mechanical Products 2026 R1.01  
+ Mechanical Products 2026 R1.02  
+ Motion 2026 R1  
+ Motion 2026 R1.01   
+ Motion 2026 R1.02   
+ RBF Morph 2026 R1   
+ RBF Morph 2026 R1.01
+ RBF Morph 2026 R1.02
+ Sherlock 2026 R1
+ Sherlock 2026 R1.01 
+ Sherlock 2026 R1.02 
+ Sound - SAS 2026 R1 
+ Sound - SAS 2026 R1.01  
+ Sound - SAS 2026 R1.02  
+ ACIS Geometry Interface 2026 R1 
+ ACIS Geometry Interface 2026 R1.01  
+ ACIS Geometry Interface 2026 R1.02  
+ AutoCAD Geometry Interface 2026 R1  
+ AutoCAD Geometry Interface 2026 R1.01   
+ AutoCAD Geometry Interface 2026 R1.02   
+ Catia, Version 4 Geometry Interface 2026 R1 
+ Catia, Version 4 Geometry Interface 2026 R1.01  
+ Catia, Version 4 Geometry Interface 2026 R1.02  
+ Catia, Version 5 Geometry Interface 2026 R1 
+ Catia, Version 5 Geometry Interface 2026 R1.01  
+ Catia, Version 5 Geometry Interface 2026 R1.02  
+ Catia, Version 6 Geometry Interface 2026 R1 
+ Catia, Version 6 Geometry Interface 2026 R1.01  
+ Catia, Version 6 Geometry Interface 2026 R1.02  
+ Creo Elements/Direct Modeling Geometry Interface 2026 R1
+ Creo Elements/Direct Modeling Geometry Interface 2026 R1.01 
+ Creo Elements/Direct Modeling Geometry Interface 2026 R1.02 
+ Creo Parametric Geometry Interface 2026 R1  
+ Creo Parametric Geometry Interface 2026 R1.01   
+ Creo Parametric Geometry Interface 2026 R1.02   
+ Inventor Geometry Interface 2026 R1 
+ Inventor Geometry Interface 2026 R1.01  
+ Inventor Geometry Interface 2026 R1.02  
+ JTOpen Geometry Interface 2026 R1   
+ JTOpen Geometry Interface 2026 R1.01
+ JTOpen Geometry Interface 2026 R1.02
+ NX Geometry Interface 2026 R1   
+ NX Geometry Interface 2026 R1.01
+ NX Geometry Interface 2026 R1.02
+ Parasolid Geometry Interface  2026 R1   
+ Parasolid Geometry Interface  2026 R1.01
+ Parasolid Geometry Interface  2026 R1.02
+ Solid Edge Geometry Interface 2026 R1   
+ Solid Edge Geometry Interface 2026 R1.01
+ Solid Edge Geometry Interface 2026 R1.02
+ SOLIDWORKS Geometry Interface 2026 R1   
+ SOLIDWORKS Geometry Interface 2026 R1.01
+ SOLIDWORKS Geometry Interface 2026 R1.02
+
+
+          *****  MAPDL COMMAND LINE ARGUMENTS  *****
+  INITIAL JOBNAME              = case                                                                                                                                                                                                                                                    
+  BATCH MODE REQUESTED (-b)    = LIST
+  INPUT FILE COPY MODE (-c)    = COPY
+  SHARED MEMORY PARALLEL REQUESTED
+    SINGLE PROCESS WITH   2 THREADS REQUESTED
+    TOTAL OF     2 CORES REQUESTED
+  INPUT FILE NAME              = \\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\.runtime\pressure_p6_003\model.inp
+  OUTPUT FILE NAME             = \\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\.runtime\pressure_p6_003\case.out
+
+ RELEASE= 2026 R1.02           BUILD= 26.1      UP20260202   VERSION=WINDOWS x64 
+ CURRENT JOBNAME=case  22:34:02  DEC 03, 2026  Elapsed Time=       0.156
+
+     1  /BATCH  
+     2  /TITLE,ACP first-run pressure screening 6 passes
+     3  /PREP7  
+     4  /INPUT,passes_6,cdb 
+     5  /PREP7  
+     6  ALLSEL,ALL  
+     7  KEYOPT,1,3,2
+     8  KEYOPT,1,8,2
+     9  ! Rotation about cylinder Y axis removed with three tangential restraints.  
+    10  NSEL,S,LOC,Y,0  
+    11  D,ALL,UY,0  
+    12  ALLSEL,ALL  
+    13  D,1,UZ,0
+    14  D,19,UZ,0   
+    15  D,10,UX,0   
+    16  SFE,ALL,1,PRES,,5860543.699 
+    17  NSEL,S,LOC,Y,1.2192 
+    18  F,ALL,FY,2609.98358542  
+    19  ALLSEL,ALL  
+    20  FINISH  
+    21  /SOLU   
+    22  ANTYPE,STATIC   
+    23  NLGEOM,OFF  
+    24  OUTRES,ALL,ALL  
+    25  SOLVE   
+    26  FINISH  
+    27  /POST1  
+    28  SET,LAST
+    29  RSYS,SOLU   
+    30  *CFOPEN,ply_stress,csv  
+    31  LAYER,1 
+    32  SHELL,MID   
+    33  ETABLE,ERAS 
+    34  ETABLE,S1,S,X   
+    35  ETABLE,S2,S,Y   
+    36  ETABLE,T12,S,XY 
+    37  *DO,ee,289,324  
+    38  *GET,a,ELEM,ee,ETAB,S1  
+    39  *GET,b,ELEM,ee,ETAB,S2  
+    40  *GET,c,ELEM,ee,ETAB,T12 
+    41  *VWRITE,1,ee,a,b,c  
+    42  (5(E24.16,',')) 
+    43  *ENDDO  
+    44  LAYER,2 
+    45  SHELL,MID   
+    46  ETABLE,ERAS 
+    47  ETABLE,S1,S,X   
+    48  ETABLE,S2,S,Y   
+    49  ETABLE,T12,S,XY 
+    50  *DO,ee,289,324  
+    51  *GET,a,ELEM,ee,ETAB,S1  
+    52  *GET,b,ELEM,ee,ETAB,S2  
+    53  *GET,c,ELEM,ee,ETAB,T12 
+    54  *VWRITE,2,ee,a,b,c  
+    55  (5(E24.16,',')) 
+    56  *ENDDO  
+    57  LAYER,3 
+    58  SHELL,MID   
+    59  ETABLE,ERAS 
+    60  ETABLE,S1,S,X   
+    61  ETABLE,S2,S,Y   
+    62  ETABLE,T12,S,XY 
+    63  *DO,ee,289,324  
+    64  *GET,a,ELEM,ee,ETAB,S1  
+    65  *GET,b,ELEM,ee,ETAB,S2  
+    66  *GET,c,ELEM,ee,ETAB,T12 
+    67  *VWRITE,3,ee,a,b,c  
+    68  (5(E24.16,',')) 
+    69  *ENDDO  
+    70  LAYER,4 
+    71  SHELL,MID   
+    72  ETABLE,ERAS 
+    73  ETABLE,S1,S,X   
+    74  ETABLE,S2,S,Y   
+    75  ETABLE,T12,S,XY 
+    76  *DO,ee,289,324  
+    77  *GET,a,ELEM,ee,ETAB,S1  
+    78  *GET,b,ELEM,ee,ETAB,S2  
+    79  *GET,c,ELEM,ee,ETAB,T12 
+    80  *VWRITE,4,ee,a,b,c  
+    81  (5(E24.16,',')) 
+    82  *ENDDO  
+    83  LAYER,5 
+    84  SHELL,MID   
+    85  ETABLE,ERAS 
+    86  ETABLE,S1,S,X   
+    87  ETABLE,S2,S,Y   
+    88  ETABLE,T12,S,XY 
+    89  *DO,ee,289,324  
+    90  *GET,a,ELEM,ee,ETAB,S1  
+    91  *GET,b,ELEM,ee,ETAB,S2  
+    92  *GET,c,ELEM,ee,ETAB,T12 
+    93  *VWRITE,5,ee,a,b,c  
+    94  (5(E24.16,',')) 
+    95  *ENDDO  
+    96  LAYER,6 
+    97  SHELL,MID   
+    98  ETABLE,ERAS 
+    99  ETABLE,S1,S,X   
+   100  ETABLE,S2,S,Y   
+   101  ETABLE,T12,S,XY 
+   102  *DO,ee,289,324  
+   103  *GET,a,ELEM,ee,ETAB,S1  
+   104  *GET,b,ELEM,ee,ETAB,S2  
+   105  *GET,c,ELEM,ee,ETAB,T12 
+   106  *VWRITE,6,ee,a,b,c  
+   107  (5(E24.16,',')) 
+   108  *ENDDO  
+   109  *CFCLOS 
+   110  RSYS,0  
+   111  *CFOPEN,displacement,csv
+   112  *DO,nd,1,612
+   113  *GET,xx,NODE,nd,LOC,X   
+   114  *GET,yy,NODE,nd,LOC,Y   
+   115  *GET,zz,NODE,nd,LOC,Z   
+   116  *GET,ux,NODE,nd,U,X 
+   117  *GET,uy,NODE,nd,U,Y 
+   118  *GET,uz,NODE,nd,U,Z 
+   119  *VWRITE,nd,xx,yy,zz,ux,uy,uz
+   120  (7(E24.16,',')) 
+   121  *ENDDO  
+   122  *CFCLOS 
+   123  NSEL,S,LOC,Y,0  
+   124  *GET,nn,NODE,0,COUNT
+   125  tot=0   
+   126  nd=0
+   127  *DO,jj,1,nn 
+   128  nd=NDNEXT(nd)   
+   129  *GET,rr,NODE,nd,RF,FY   
+   130  tot=tot+rr  
+   131  *ENDDO  
+   132  *CFOPEN,balance,csv 
+   133  *VWRITE,tot 
+   134  (E24.16)
+   135  *CFCLOS 
+   136  ALLSEL,ALL  
+   137  FINISH  
+   138  /EXIT,NOSAVE
+
+ RUN SETUP PROCEDURE FROM FILE= C:\Program Files\ANSYS Inc\v261\Ansys\apdl\start.ans
+
+ /INPUT FILE= C:\Program Files\ANSYS Inc\v261\Ansys\apdl\start.ans  LINE=       0
+
+ TITLE= 
+ ACP first-run pressure screening 6 passes                                     
+
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1.02       26.1     ***
+ Ansys Mechanical Enterprise                       
+ 01196637  VERSION=WINDOWS x64   22:34:03  DEC 03, 2026 Elapsed Time=      9.781
+
+ ACP first-run pressure screening 6 passes                                     
+
+
+
+          ***** MAPDL ANALYSIS DEFINITION (PREP7) *****
+
+ /INPUT FILE= passes_6.cdb  LINE=       0
+ ANSYS RELEASE 2026 R1.02        BUILD 26.1      UP20260202       11:55:17
+ You have already entered the general preprocessor (PREP7).              
+
+
+ ***** ROUTINE COMPLETED *****  ELAPSED TIME =         9.789
+
+
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1.02       26.1     ***
+ Ansys Mechanical Enterprise                       
+ 01196637  VERSION=WINDOWS x64   22:34:03  DEC 03, 2026 Elapsed Time=      9.789
+
+                                                                               
+
+
+
+          ***** MAPDL ANALYSIS DEFINITION (PREP7) *****
+
+ SELECT ALL ENTITIES OF TYPE= ALL  AND BELOW
+
+ ELEMENT TYPE       1 IS SHELL181     4-NODE SHELL                
+  KEYOPT( 1- 6)=        0      0      2        0      0      0
+  KEYOPT( 7-12)=        0      0      0        0      0      0
+  KEYOPT(13-18)=        0      0      0        0      0      0
+
+ CURRENT NODAL DOF SET IS  UX    UY    UZ    ROTX  ROTY  ROTZ
+  THREE-DIMENSIONAL MODEL
+
+ ELEMENT TYPE       1 IS SHELL181     4-NODE SHELL                
+  KEYOPT( 1- 6)=        0      0      2        0      0      0
+  KEYOPT( 7-12)=        0      2      0        0      0      0
+  KEYOPT(13-18)=        0      0      0        0      0      0
+
+ CURRENT NODAL DOF SET IS  UX    UY    UZ    ROTX  ROTY  ROTZ
+  THREE-DIMENSIONAL MODEL
+
+ SELECT       FOR ITEM=LOC  COMPONENT=Y     BETWEEN  0.0000     AND   0.0000    
+   KABS=  0.  TOLERANCE= 0.100000E-05
+
+         36  NODES (OF        612  DEFINED) SELECTED BY  NSEL  COMMAND.
+
+ SPECIFIED CONSTRAINT UY   FOR SELECTED NODES            1 TO         612 BY           1
+ REAL=  0.00000000       IMAG=  0.00000000    
+
+ SELECT ALL ENTITIES OF TYPE= ALL  AND BELOW
+
+ SPECIFIED CONSTRAINT UZ   FOR SELECTED NODES            1 TO           1 BY           1
+ REAL=  0.00000000       IMAG=  0.00000000    
+
+ SPECIFIED CONSTRAINT UZ   FOR SELECTED NODES           19 TO          19 BY           1
+ REAL=  0.00000000       IMAG=  0.00000000    
+
+ SPECIFIED CONSTRAINT UX   FOR SELECTED NODES           10 TO          10 BY           1
+ REAL=  0.00000000       IMAG=  0.00000000    
+
+ SPECIFIED SURFACE LOAD PRES FOR ALL SELECTED ELEMENTS  LKEY =  1   KVAL = 1
+     VALUES =    0.58605E+07    0.58605E+07    0.58605E+07    0.58605E+07
+
+ SELECT       FOR ITEM=LOC  COMPONENT=Y     BETWEEN  1.2192     AND   1.2192    
+   KABS=  0.  TOLERANCE= 0.609600E-02
+
+         36  NODES (OF        612  DEFINED) SELECTED BY  NSEL  COMMAND.
+
+ SPECIFIED NODAL LOAD FY   FOR SELECTED NODES         1 TO      612 BY        1
+  REAL=  2609.98359       IMAG=  0.00000000    
+
+ SELECT ALL ENTITIES OF TYPE= ALL  AND BELOW
+
+
+ ***** ROUTINE COMPLETED *****  ELAPSED TIME =         9.795
+
+
+
+ *****  MAPDL SOLUTION ROUTINE  *****
+
+
+ PERFORM A STATIC ANALYSIS
+  THIS WILL BE A NEW ANALYSIS
+
+ SMALL DEFORMATION ANALYSIS
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** NOTE ***                            ELAPSED TIME =       9.796   TIME= 22:34:03
+ There is no title defined for this analysis.                            
+
+ *** SELECTION OF ELEMENT TECHNOLOGIES FOR APPLICABLE ELEMENTS ***
+                ---GIVE SUGGESTIONS ONLY---
+
+ ELEMENT TYPE         1 IS SHELL181. IT IS ASSOCIATED WITH ELASTOPLASTIC 
+ MATERIALS ONLY. KEYOPT(8) IS ALREADY SET AS SUGGESTED. KEYOPT(3)=2 
+ IS SUGGESTED FOR HIGHER ACCURACY OF MEMBRANE STRESSES; OTHERWISE, 
+ KEYOPT(3)=0 IS SUGGESTED.
+
+
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1.02       26.1     ***
+ Ansys Mechanical Enterprise                       
+ 01196637  VERSION=WINDOWS x64   22:34:03  DEC 03, 2026 Elapsed Time=      9.799
+
+                                                                               
+
+
+
+                       S O L U T I O N   O P T I O N S
+
+   PROBLEM DIMENSIONALITY. . . . . . . . . . . . .3-D                  
+   DEGREES OF FREEDOM. . . . . . UX   UY   UZ   ROTX ROTY ROTZ
+   ANALYSIS TYPE . . . . . . . . . . . . . . . . .STATIC (STEADY-STATE)
+   GLOBALLY ASSEMBLED MATRIX . . . . . . . . . . .SYMMETRIC  
+
+ *** NOTE ***                            ELAPSED TIME =       9.799   TIME= 22:34:03
+ Poisson's ratio PR input has been converted to NU input.                
+
+ *** NOTE ***                            ELAPSED TIME =       9.800   TIME= 22:34:03
+ Present time 0 is less than or equal to the previous time.  Time will   
+ default to 1.                                                           
+
+ *** NOTE ***                            ELAPSED TIME =       9.801   TIME= 22:34:03
+ The conditions for direct assembly have been met.  No .emat or .erot    
+ files will be produced.                                                 
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .     1
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  1.0000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= case.mntr                                                                                                                                                                                                                                                           
+
+ *** NOTE ***                            ELAPSED TIME =       9.834   TIME= 22:34:03
+ Predictor is ON by default for structural elements with rotational      
+ degrees of freedom.  Use the PRED,OFF command to turn the predictor     
+ OFF if it adversely affects the convergence.                            
+
+
+
+                         ***********  PRECISE MASS SUMMARY  ***********
+
+   TOTAL RIGID BODY MASS MATRIX ABOUT ORIGIN
+               Translational mass               |   Coupled translational/rotational mass
+         19.711        0.0000        0.0000     |     0.0000      -0.13010E-16   -12.016    
+         0.0000        19.711        0.0000     |    0.13010E-16    0.0000      -0.20817E-16
+         0.0000        0.0000        19.711     |     12.016       0.20817E-16    0.0000    
+     ------------------------------------------ | ------------------------------------------
+                                                |         Rotational mass (inertia)
+                                                |     9.8344      -0.29273E-17   0.44723E-18
+                                                |   -0.14528E-16   0.13597      -0.14745E-15
+                                                |   -0.10232E-17  -0.13834E-15    9.8344    
+
+   TOTAL MASS =  19.711    
+     The mass principal axes coincide with the global Cartesian axes
+
+   CENTER OF MASS (X,Y,Z)=  -0.10561E-17   0.60960      -0.66006E-18
+
+   TOTAL INERTIA ABOUT CENTER OF MASS
+         2.5096      -0.15617E-16   0.44723E-18
+       -0.15617E-16   0.13597      -0.15538E-15
+        0.44723E-18  -0.15538E-15    2.5096    
+     The inertia principal axes coincide with the global Cartesian axes
+
+
+  *** MASS SUMMARY BY ELEMENT TYPE ***
+
+  TYPE      MASS
+     1   19.7110    
+
+ Range of element maximum matrix coefficients in global coordinates
+ Maximum = 3.452707967E+09 at element 495.                               
+ Minimum = 1.776738163E+09 at element 365.                               
+
+   *** ELEMENT MATRIX FORMULATION TIMES
+     TYPE    NUMBER     ENAME   TOTAL ELAPSED   AVG ELAPSED
+
+        1       576  SHELL181          0.1668   0.000289665
+ Elapsed Time at end of element matrix formulation = 9.92252925.         
+
+ SPARSE MATRIX DIRECT SOLVER.
+  Number of equations =        3633,    Maximum wavefront =     48
+
+
+  Memory allocated on this process
+  -------------------------------------------------------------------
+  Equation solver memory allocated                     =     8.833 MB
+  Equation solver memory required for in-core mode     =     8.496 MB
+  Equation solver memory required for out-of-core mode =     4.252 MB
+  Total (solver and non-solver) memory allocated       =   380.477 MB
+
+ *** NOTE ***                            ELAPSED TIME =       9.932   TIME= 22:34:03
+ The Sparse Matrix Solver is currently running in the in-core memory     
+ mode.  This memory mode uses the most amount of memory in order to      
+ avoid using the hard drive as much as possible, which most often        
+ results in the fastest solution time.  This mode is recommended if      
+ enough physical memory is present to accommodate all of the solver      
+ data.                                                                   
+ Sparse solver maximum pivot= 1.340653848E+10 at node 441 UX.            
+ Sparse solver minimum pivot= 316.17805 at node 28 ROTZ.                 
+ Sparse solver minimum pivot in absolute value= 316.17805 at node 28     
+ ROTZ.                                                                   
+
+   *** ELEMENT RESULT CALCULATION TIMES
+     TYPE    NUMBER     ENAME   TOTAL ELAPSED   AVG ELAPSED
+
+        1       576  SHELL181          0.3143   0.000545714
+
+   *** NODAL LOAD CALCULATION TIMES
+     TYPE    NUMBER     ENAME   TOTAL ELAPSED   AVG ELAPSED
+
+        1       576  SHELL181          0.0068   0.000011740
+ *** LOAD STEP     1   SUBSTEP     1  COMPLETED.    CUM ITER =      1
+ *** TIME =   1.00000         TIME INC =   1.00000      NEW TRIANG MATRIX
+
+
+ *** MAPDL BINARY FILE STATISTICS
+  BUFFER SIZE USED= 16384
+        1.250 MB WRITTEN ON ASSEMBLED MATRIX FILE: case.full
+        3.250 MB WRITTEN ON RESULTS FILE: case.rst
+
+ FINISH SOLUTION PROCESSING
+
+
+ ***** ROUTINE COMPLETED *****  ELAPSED TIME =        10.129
+
+
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1.02       26.1     ***
+ Ansys Mechanical Enterprise                       
+ 01196637  VERSION=WINDOWS x64   22:34:03  DEC 03, 2026 Elapsed Time=     10.146
+
+                                                                               
+
+
+
+          ***** MAPDL RESULTS INTERPRETATION (POST1) *****
+
+ *** NOTE ***                            ELAPSED TIME =      10.147   TIME= 22:34:03
+ Reading results into the database (SET command) will update the current 
+ displacement and force boundary conditions in the database with the     
+ values from the results file for that load set.  Note that any          
+ subsequent solutions will use these values unless action is taken to    
+ either SAVE the current values or not overwrite them (/EXIT,NOSAVE).    
+
+
+ USE LAST SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=     1  CUMULATIVE ITERATION=     1
+   TIME/FREQUENCY=  1.0000    
+ TITLE=                                                                         
+
+ RSYS KEY SET TO SOLU
+
+ USE THE SOLUTION PHASE COORDINATE SYSTEMS FOR SOLUTION RESULTS
+
+ OPENED FILE= ply_stress.csv FOR COMMAND FILE DATA 
+
+
+ SELECT NODAL COMPONENT RESULTS ONLY FOR LAYER   1
+
+ NODAL RESULTS ARE SHELL MIDDLE
+
+ *** NOTE ***                            ELAPSED TIME =      10.163   TIME= 22:34:03
+ Mid-plane nodal results are calculated by averaging the top and bottom  
+ layer data, except for SHELL181, SHELL281 and SHELL93 with KEYOPT(8)=2  
+ and SHELL63 with KEYOPT(11)=2, in which case the actual element         
+ mid-plane data will be used.                                            
+
+ ALL ELEMENT TABLE ITEMS ERASED
+
+ STORE S1       FROM ITEM=S    COMP=X     FOR ALL SELECTED ELEMENTS
+
+ STORE S2       FROM ITEM=S    COMP=Y     FOR ALL SELECTED ELEMENTS
+
+ STORE T12      FROM ITEM=S    COMP=XY    FOR ALL SELECTED ELEMENTS
+
+ *DO LOOP ON PARAMETER= EE FROM  289.00     TO  324.00     BY  1.0000    
+
+ *GET  A         FROM  ELEM       289  ITEM=ETAB S1        VALUE=  18598480.0    
+
+ *GET  B         FROM  ELEM       289  ITEM=ETAB S2        VALUE=  1025931.42    
+
+ *GET  C         FROM  ELEM       289  ITEM=ETAB T12       VALUE=  342915.094    
+
+ *ENDDO  INDEX= EE                              
+
+ SELECT NODAL COMPONENT RESULTS ONLY FOR LAYER   2
+
+ NODAL RESULTS ARE SHELL MIDDLE
+
+ *** NOTE ***                            ELAPSED TIME =      10.172   TIME= 22:34:03
+ Mid-plane nodal results are calculated by averaging the top and bottom  
+ layer data, except for SHELL181, SHELL281 and SHELL93 with KEYOPT(8)=2  
+ and SHELL63 with KEYOPT(11)=2, in which case the actual element         
+ mid-plane data will be used.                                            
+
+ ALL ELEMENT TABLE ITEMS ERASED
+
+ STORE S1       FROM ITEM=S    COMP=X     FOR ALL SELECTED ELEMENTS
+
+ STORE S2       FROM ITEM=S    COMP=Y     FOR ALL SELECTED ELEMENTS
+
+ STORE T12      FROM ITEM=S    COMP=XY    FOR ALL SELECTED ELEMENTS
+
+ *DO LOOP ON PARAMETER= EE FROM  289.00     TO  324.00     BY  1.0000    
+
+ *GET  A         FROM  ELEM       289  ITEM=ETAB S1        VALUE=  33968344.0    
+
+ *GET  B         FROM  ELEM       289  ITEM=ETAB S2        VALUE=  689001.500    
+
+ *GET  C         FROM  ELEM       289  ITEM=ETAB T12       VALUE= -203491.500    
+
+ *ENDDO  INDEX= EE                              
+
+ SELECT NODAL COMPONENT RESULTS ONLY FOR LAYER   3
+
+ NODAL RESULTS ARE SHELL MIDDLE
+
+ *** NOTE ***                            ELAPSED TIME =      10.180   TIME= 22:34:03
+ Mid-plane nodal results are calculated by averaging the top and bottom  
+ layer data, except for SHELL181, SHELL281 and SHELL93 with KEYOPT(8)=2  
+ and SHELL63 with KEYOPT(11)=2, in which case the actual element         
+ mid-plane data will be used.                                            
+
+ ALL ELEMENT TABLE ITEMS ERASED
+
+ STORE S1       FROM ITEM=S    COMP=X     FOR ALL SELECTED ELEMENTS
+
+ STORE S2       FROM ITEM=S    COMP=Y     FOR ALL SELECTED ELEMENTS
+
+ STORE T12      FROM ITEM=S    COMP=XY    FOR ALL SELECTED ELEMENTS
+
+ *DO LOOP ON PARAMETER= EE FROM  289.00     TO  324.00     BY  1.0000    
+
+ *GET  A         FROM  ELEM       289  ITEM=ETAB S1        VALUE=  26389895.5    
+
+ *GET  B         FROM  ELEM       289  ITEM=ETAB S2        VALUE=  855198.281    
+
+ *GET  C         FROM  ELEM       289  ITEM=ETAB T12       VALUE=  272217.141    
+
+ *ENDDO  INDEX= EE                              
+
+ SELECT NODAL COMPONENT RESULTS ONLY FOR LAYER   4
+
+ NODAL RESULTS ARE SHELL MIDDLE
+
+ *** NOTE ***                            ELAPSED TIME =      10.188   TIME= 22:34:03
+ Mid-plane nodal results are calculated by averaging the top and bottom  
+ layer data, except for SHELL181, SHELL281 and SHELL93 with KEYOPT(8)=2  
+ and SHELL63 with KEYOPT(11)=2, in which case the actual element         
+ mid-plane data will be used.                                            
+
+ ALL ELEMENT TABLE ITEMS ERASED
+
+ STORE S1       FROM ITEM=S    COMP=X     FOR ALL SELECTED ELEMENTS
+
+ STORE S2       FROM ITEM=S    COMP=Y     FOR ALL SELECTED ELEMENTS
+
+ STORE T12      FROM ITEM=S    COMP=XY    FOR ALL SELECTED ELEMENTS
+
+ *DO LOOP ON PARAMETER= EE FROM  289.00     TO  324.00     BY  1.0000    
+
+ *GET  A         FROM  ELEM       289  ITEM=ETAB S1        VALUE=  26178979.5    
+
+ *GET  B         FROM  ELEM       289  ITEM=ETAB S2        VALUE=  859866.750    
+
+ *GET  C         FROM  ELEM       289  ITEM=ETAB T12       VALUE= -274116.656    
+
+ *ENDDO  INDEX= EE                              
+
+ SELECT NODAL COMPONENT RESULTS ONLY FOR LAYER   5
+
+ NODAL RESULTS ARE SHELL MIDDLE
+
+ *** NOTE ***                            ELAPSED TIME =      10.196   TIME= 22:34:03
+ Mid-plane nodal results are calculated by averaging the top and bottom  
+ layer data, except for SHELL181, SHELL281 and SHELL93 with KEYOPT(8)=2  
+ and SHELL63 with KEYOPT(11)=2, in which case the actual element         
+ mid-plane data will be used.                                            
+
+ ALL ELEMENT TABLE ITEMS ERASED
+
+ STORE S1       FROM ITEM=S    COMP=X     FOR ALL SELECTED ELEMENTS
+
+ STORE S2       FROM ITEM=S    COMP=Y     FOR ALL SELECTED ELEMENTS
+
+ STORE T12      FROM ITEM=S    COMP=XY    FOR ALL SELECTED ELEMENTS
+
+ *DO LOOP ON PARAMETER= EE FROM  289.00     TO  324.00     BY  1.0000    
+
+ *GET  A         FROM  ELEM       289  ITEM=ETAB S1        VALUE=  34181310.0    
+
+ *GET  B         FROM  ELEM       289  ITEM=ETAB S2        VALUE=  684465.125    
+
+ *GET  C         FROM  ELEM       289  ITEM=ETAB T12       VALUE=  201519.176    
+
+ *ENDDO  INDEX= EE                              
+
+ SELECT NODAL COMPONENT RESULTS ONLY FOR LAYER   6
+
+ NODAL RESULTS ARE SHELL MIDDLE
+
+ *** NOTE ***                            ELAPSED TIME =      10.205   TIME= 22:34:03
+ Mid-plane nodal results are calculated by averaging the top and bottom  
+ layer data, except for SHELL181, SHELL281 and SHELL93 with KEYOPT(8)=2  
+ and SHELL63 with KEYOPT(11)=2, in which case the actual element         
+ mid-plane data will be used.                                            
+
+ ALL ELEMENT TABLE ITEMS ERASED
+
+ STORE S1       FROM ITEM=S    COMP=X     FOR ALL SELECTED ELEMENTS
+
+ STORE S2       FROM ITEM=S    COMP=Y     FOR ALL SELECTED ELEMENTS
+
+ STORE T12      FROM ITEM=S    COMP=XY    FOR ALL SELECTED ELEMENTS
+
+ *DO LOOP ON PARAMETER= EE FROM  289.00     TO  324.00     BY  1.0000    
+
+ *GET  A         FROM  ELEM       289  ITEM=ETAB S1        VALUE=  18389613.5    
+
+ *GET  B         FROM  ELEM       289  ITEM=ETAB S2        VALUE=  1030731.98    
+
+ *GET  C         FROM  ELEM       289  ITEM=ETAB T12       VALUE= -344741.836    
+
+ *ENDDO  INDEX= EE                              
+
+  COMMAND FILE CLOSED 
+
+
+ RSYS KEY SET TO   0
+
+ USE THE GLOBAL COORDINATE SYSTEM FOR SOLUTION RESULTS
+
+ OPENED FILE= displacement.csv FOR COMMAND FILE DATA 
+
+
+ *DO LOOP ON PARAMETER= ND FROM  1.0000     TO  612.00     BY  1.0000    
+
+ *GET  XX        FROM  NODE         1  ITEM=LOC  X     VALUE= 0.714375000E-001
+
+ *GET  YY        FROM  NODE         1  ITEM=LOC  Y     VALUE=  0.00000000     
+
+ *GET  ZZ        FROM  NODE         1  ITEM=LOC  Z     VALUE=  0.00000000     
+
+ *GET  UX        FROM  NODE      1  ITEM=U    X     VALUE= 0.332421060E-04
+
+ *GET  UY        FROM  NODE      1  ITEM=U    Y     VALUE=  0.00000000    
+
+ *GET  UZ        FROM  NODE      1  ITEM=U    Z     VALUE=  0.00000000    
+
+ *ENDDO  INDEX= ND                              
+
+  COMMAND FILE CLOSED 
+
+
+ SELECT       FOR ITEM=LOC  COMPONENT=Y     BETWEEN  0.0000     AND   0.0000    
+   KABS=  0.  TOLERANCE= 0.100000E-05
+
+         36  NODES (OF        612  DEFINED) SELECTED BY  NSEL  COMMAND.
+
+ *GET  NN        FROM  NODE  ITEM=COUN       VALUE=  36.0000000     
+
+ PARAMETER TOT =     0.000000000    
+
+ PARAMETER ND =     0.000000000    
+
+ *DO LOOP ON PARAMETER= JJ FROM  1.0000     TO  36.000     BY  1.0000    
+
+ PARAMETER ND =     1.000000000    
+
+ *GET  RR        FROM  NODE         1  ITEM=RF   FY    VALUE= -2609.98359     
+
+ PARAMETER TOT =    -2609.983585    
+
+ *ENDDO  INDEX= JJ                              
+
+ OPENED FILE= balance.csv FOR COMMAND FILE DATA 
+
+
+  COMMAND FILE CLOSED 
+
+
+ SELECT ALL ENTITIES OF TYPE= ALL  AND BELOW
+
+ EXIT THE MAPDL POST1 DATABASE PROCESSOR
+
+
+ ***** ROUTINE COMPLETED *****  ELAPSED TIME =        10.261
+
+
+
+ EXIT MAPDL WITHOUT SAVING DATABASE
+
+
+ NUMBER OF WARNING MESSAGES ENCOUNTERED=          0
+ NUMBER OF ERROR   MESSAGES ENCOUNTERED=          0
+
++--------------------- M A P D L   S T A T I S T I C S ------------------------+
+
+Release: 2026 R1.02         Build: 26.1       Update: UP20260202   Platform: WINDOWS x64 
+Date Run: 12/03/2026   Time: 22:34     Process ID: 12832
+Operating System: Windows 11  (Build: 26200)
+
+Processor Model:                           Virtual CPU @ 3.20GHz
+
+Compiler: Intel(R) Fortran Compiler Classic Version 2021.9  (Build: 20230302)
+          Intel(R) C/C++ Compiler Classic Version 2021.9  (Build: 20230302)
+          AOCL-BLAS 5.1.1 Build 20251008
+          Intel(R) oneAPI Math Kernel Library Version 2024.2.3-Product Build 20250403
+
+Number of machines requested            :    1
+Total number of cores available         :   14
+Number of physical cores available      :   14
+Number of processes requested           :    1
+Number of threads per process requested :    2
+Total number of cores requested         :    2 (Shared Memory Parallel)                    
+
+GPU Acceleration: Not Requested
+
+Job Name: case
+Input File: model.inp
+Working Directory: \\Mac\Home\Developer\MIT-RT-26_27-Work\simulation_work\solidprop\carbon\.runtime\pressure_p6_003
+
+Total CPU time for main thread                    :        1.0 seconds
+Total CPU time summed for all threads             :        1.3 seconds
+
+Elapsed time spent obtaining a license            :        5.0 seconds
+Elapsed time spent pre-processing model (/PREP7)  :        0.0 seconds
+Elapsed time spent solution - preprocessing       :        0.0 seconds
+Elapsed time spent computing solution             :        0.3 seconds
+   Elapsed time in element formation & assembly   :        0.1 seconds
+   Elapsed time in equation solver                :        0.0 seconds
+   Elapsed time in element result calculations    :        0.2 seconds
+Elapsed time spent solution - postprocessing      :        0.0 seconds
+Elapsed time spent post-processing model (/POST1) :        0.1 seconds
+ 
+Equation solver used                              :            Sparse (symmetric)
+Sparse direct equation solver computational rate  :        9.2 Gflops
+
+Sum of disk space used on all processes           :        4.6 MB
+
+Sum of memory used on all processes               :       59.0 MB
+Sum of memory allocated on all processes          :     2304.0 MB
+Physical memory available                         :        112 GB
+Total amount of I/O written to disk               :        0.0 GB
+Total amount of I/O read from disk                :        0.0 GB
+
++------------------ E N D   M A P D L   S T A T I S T I C S -------------------+
+
+
+ *-----------------------------------------------------------------------------*
+ |                                                                             |
+ |                               RUN COMPLETED                                 |
+ |                                                                             |
+ |-----------------------------------------------------------------------------|
+ |                                                                             |
+ |  Ansys MAPDL 2026 R1.02      Build 26.1         UP20260202    WINDOWS x64   |
+ |                                                                             |
+ |-----------------------------------------------------------------------------|
+ |                                                                             |
+ |  Database Requested(-db)  1024 MB     Scratch Memory Requested      1024 MB |
+ |  Maximum Database Used      13 MB     Maximum Scratch Memory Used     46 MB |
+ |                                                                             |
+ |-----------------------------------------------------------------------------|
+ |                                                                             |
+ |        CP Time      (sec) =          1.266       Time  =  22:34:14          |
+ |        Elapsed Time (sec) =         20.946       Date  =  12/03/2026        |
+ |                                                                             |
+ *-----------------------------------------------------------------------------*

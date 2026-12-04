@@ -1,0 +1,240 @@
+{
+  "status": "bounded first run complete; no solver queue",
+  "no_automatic_dispatch": true,
+  "results": "validation/first_run_results.json",
+  "partial_source_exit_codes_are_not_successful_complete_solves": true,
+  "runs": [
+    {
+      "run": "acp_build_001",
+      "prepared_inputs": "configs/first_run/acp_build_001",
+      "automatically_dispatch": false,
+      "native_exit_code": 0,
+      "status": "ACP construction or mesh preparation"
+    },
+    {
+      "run": "acp_build_002",
+      "prepared_inputs": "configs/first_run/acp_build_002",
+      "automatically_dispatch": false,
+      "native_exit_code": 0,
+      "status": "ACP construction or mesh preparation"
+    },
+    {
+      "run": "acp_build_003",
+      "prepared_inputs": "configs/first_run/acp_build_003",
+      "automatically_dispatch": false,
+      "native_exit_code": 0,
+      "status": "ACP construction or mesh preparation"
+    },
+    {
+      "run": "joint_al_mesh_001",
+      "prepared_inputs": "configs/first_run/joint_al_mesh_001",
+      "automatically_dispatch": false,
+      "native_exit_code": 1,
+      "status": "terminated nonlinear source; converged prefix used through separately recorded postprocessor"
+    },
+    {
+      "run": "joint_al_mesh_001_post",
+      "prepared_inputs": "configs/first_run/joint_al_mesh_001_post",
+      "automatically_dispatch": false,
+      "native_exit_code": 0,
+      "status": "published verification control"
+    },
+    {
+      "run": "joint_al_time_001",
+      "prepared_inputs": "configs/first_run/joint_al_time_001",
+      "automatically_dispatch": false,
+      "native_exit_code": 1,
+      "status": "terminated nonlinear source; converged prefix used through separately recorded postprocessor"
+    },
+    {
+      "run": "joint_al_time_001_post",
+      "prepared_inputs": "configs/first_run/joint_al_time_001_post",
+      "automatically_dispatch": false,
+      "native_exit_code": 0,
+      "status": "published verification control"
+    },
+    {
+      "run": "joint_cf_epoxy_001",
+      "prepared_inputs": "configs/first_run/joint_cf_epoxy_001",
+      "automatically_dispatch": false,
+      "native_exit_code": 1,
+      "status": "terminated nonlinear source; converged prefix used through separately recorded postprocessor"
+    },
+    {
+      "run": "joint_cf_epoxy_post_001",
+      "prepared_inputs": "configs/first_run/joint_cf_epoxy_post_001",
+      "automatically_dispatch": false,
+      "native_exit_code": 0,
+      "status": "superseded or rejected; retained for provenance",
+      "reason": "Rejected reaction sum: dependent coupled node double-counted."
+    },
+    {
+      "run": "joint_cf_epoxy_post_002",
+      "prepared_inputs": "configs/first_run/joint_cf_epoxy_post_002",
+      "automatically_dispatch": false,
+      "native_exit_code": 0,
+      "status": "published result"
+    },
+    {
+      "run": "joint_cf_mesh_001",
+      "prepared_inputs": "configs/first_run/joint_cf_mesh_001",
+      "automatically_dispatch": false,
+      "native_exit_code": 1,
+      "status": "terminated nonlinear source; converged prefix used through separately recorded postprocessor"
+    },
+    {
+      "run": "joint_cf_mesh_post_001",
+      "prepared_inputs": "configs/first_run/joint_cf_mesh_post_001",
+      "automatically_dispatch": false,
+      "native_exit_code": 0,
+      "status": "published verification control"
+    },
+    {
+      "run": "joint_cf_time_001",
+      "prepared_inputs": "configs/first_run/joint_cf_time_001",
+      "automatically_dispatch": false,
+      "status": "prepared but not run; outside completed finite queue"
+    },
+    {
+      "run": "joint_epoxy_aluminium_001",
+      "prepared_inputs": "configs/first_run/joint_epoxy_aluminium_001",
+      "automatically_dispatch": false,
+      "status": "prepared but not run; outside completed finite queue"
+    },
+    {
+      "run": "joint_epoxy_aluminium_002",
+      "prepared_inputs": "configs/first_run/joint_epoxy_aluminium_002",
+      "automatically_dispatch": false,
+      "native_exit_code": 1,
+      "status": "terminated nonlinear source; converged prefix used through separately recorded postprocessor"
+    },
+    {
+      "run": "joint_epoxy_aluminium_post_001",
+      "prepared_inputs": "configs/first_run/joint_epoxy_aluminium_post_001",
+      "automatically_dispatch": false,
+      "native_exit_code": 0,
+      "status": "published result"
+    },
+    {
+      "run": "joint_ply_ply_001",
+      "prepared_inputs": "configs/first_run/joint_ply_ply_001",
+      "automatically_dispatch": false,
+      "status": "prepared but not run; outside completed finite queue"
+    },
+    {
+      "run": "joint_ply_ply_002",
+      "prepared_inputs": "configs/first_run/joint_ply_ply_002",
+      "automatically_dispatch": false,
+      "native_exit_code": 0,
+      "status": "published result"
+    },
+    {
+      "run": "mesh_fine_001",
+      "prepared_inputs": "configs/first_run/mesh_fine_001",
+      "automatically_dispatch": false,
+      "native_exit_code": 0,
+      "status": "ACP construction or mesh preparation"
+    },
+    {
+      "run": "pressure_fine_001",
+      "prepared_inputs": "configs/first_run/pressure_fine_001",
+      "automatically_dispatch": false,
+      "native_exit_code": 0,
+      "status": "superseded or rejected; retained for provenance",
+      "reason": "Reduced-integration shell results superseded by full-integration final cases."
+    },
+    {
+      "run": "pressure_fine_002",
+      "prepared_inputs": "configs/first_run/pressure_fine_002",
+      "automatically_dispatch": false,
+      "native_exit_code": 0,
+      "status": "published result"
+    },
+    {
+      "run": "pressure_p2_001",
+      "prepared_inputs": "configs/first_run/pressure_p2_001",
+      "automatically_dispatch": false,
+      "native_exit_code": 1,
+      "status": "superseded or rejected; retained for provenance",
+      "reason": "Loads/constraints ignored after CDB import ended in BEGIN mode."
+    },
+    {
+      "run": "pressure_p2_002",
+      "prepared_inputs": "configs/first_run/pressure_p2_002",
+      "automatically_dispatch": false,
+      "native_exit_code": 0,
+      "status": "superseded or rejected; retained for provenance",
+      "reason": "Reduced-integration shell results superseded by full-integration final cases."
+    },
+    {
+      "run": "pressure_p2_003",
+      "prepared_inputs": "configs/first_run/pressure_p2_003",
+      "automatically_dispatch": false,
+      "native_exit_code": 0,
+      "status": "published verification control"
+    },
+    {
+      "run": "pressure_p4_001",
+      "prepared_inputs": "configs/first_run/pressure_p4_001",
+      "automatically_dispatch": false,
+      "status": "prepared but not run; outside completed finite queue"
+    },
+    {
+      "run": "pressure_p4_002",
+      "prepared_inputs": "configs/first_run/pressure_p4_002",
+      "automatically_dispatch": false,
+      "native_exit_code": 0,
+      "status": "superseded or rejected; retained for provenance",
+      "reason": "Reduced-integration shell results superseded by full-integration final cases."
+    },
+    {
+      "run": "pressure_p4_003",
+      "prepared_inputs": "configs/first_run/pressure_p4_003",
+      "automatically_dispatch": false,
+      "native_exit_code": 0,
+      "status": "published result"
+    },
+    {
+      "run": "pressure_p6_001",
+      "prepared_inputs": "configs/first_run/pressure_p6_001",
+      "automatically_dispatch": false,
+      "status": "prepared but not run; outside completed finite queue"
+    },
+    {
+      "run": "pressure_p6_002",
+      "prepared_inputs": "configs/first_run/pressure_p6_002",
+      "automatically_dispatch": false,
+      "native_exit_code": 0,
+      "status": "superseded or rejected; retained for provenance",
+      "reason": "Reduced-integration shell results superseded by full-integration final cases."
+    },
+    {
+      "run": "pressure_p6_003",
+      "prepared_inputs": "configs/first_run/pressure_p6_003",
+      "automatically_dispatch": false,
+      "native_exit_code": 0,
+      "status": "published result"
+    },
+    {
+      "run": "thermal_001",
+      "prepared_inputs": "configs/first_run/thermal_001",
+      "automatically_dispatch": false,
+      "native_exit_code": 0,
+      "status": "published verification control"
+    },
+    {
+      "run": "thermal_mesh_001",
+      "prepared_inputs": "configs/first_run/thermal_mesh_001",
+      "automatically_dispatch": false,
+      "native_exit_code": 0,
+      "status": "published verification control"
+    },
+    {
+      "run": "thermal_time_001",
+      "prepared_inputs": "configs/first_run/thermal_time_001",
+      "automatically_dispatch": false,
+      "native_exit_code": 0,
+      "status": "published result"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+
+\usetheme{Madrid}
+\usecolortheme{default}
+\usepackage{amsmath}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usetikzlibrary{arrows.meta,positioning,calc,fit}
+
+\definecolor{cernblue}{HTML}{08357E}
+\definecolor{cernlightblue}{HTML}{8AAEE8}
+\definecolor{cerngreen}{HTML}{38761D}
+\definecolor{cernorange}{HTML}{FF7F0E}
+\definecolor{cernred}{HTML}{7A0101}
+\definecolor{cerngray}{HTML}{5B5B5B}
+
+\setbeamercolor{structure}{fg=cernblue}
+\setbeamercolor{frametitle}{fg=white,bg=cernblue}
+\setbeamercolor{block title}{fg=white,bg=cernblue}
+\setbeamercolor{block body}{bg=cernlightblue!10}
+\setbeamercolor{alerted text}{fg=cernred}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\title{Iris CFRP Case: First-Run Simulation}
+\author{MIT Rocket Team Simulations}
+\date{3 December 2026}
+\usepackage{siunitx}
+\input{first-run-values.tex}
+\begin{document}
+
+\begin{frame}{Iris CFRP Case: First-Run Results}
+\small
+{\bfseries\color{cernblue}MIT Rocket Team Simulations}\\[0.3em]
+\begin{columns}[T,totalwidth=\textwidth]
+\begin{column}{0.49\textwidth}
+\begin{block}{What the model shows}
+\begin{itemize}
+\item More winding passes reduce tube expansion under 850 psi.
+\item In the idealized joint, bond damage appears near the operating-load range.
+\item The thermal pulse produces a delayed, attenuated response through the liner.
+\end{itemize}
+\end{block}
+\end{column}
+\begin{column}{0.48\textwidth}
+\begin{block}{How to use this result}
+A first-run comparison with assumed laminate and interface properties. It does \alert{not establish a qualified minimum pass count or burst pressure}.
+\medskip
+
+Both cure schedules use the same final properties, as requested. Cure chemistry and cure residual stresses are excluded.
+\end{block}
+\end{column}
+\end{columns}
+\vspace{0.5em}
+\footnotesize Native ANSYS ACP/MAPDL results; separate local joint and thermal models. Independent thermal calculation used for verification.
+\end{frame}
+
+\begin{frame}{Geometry and First-Run Assumptions}
+\begin{columns}[T,totalwidth=\textwidth]
+\begin{column}{0.53\textwidth}
+\includegraphics[width=\linewidth]{figures/first_run_geometry.pdf}
+\end{column}
+\begin{column}{0.44\textwidth}
+\footnotesize
+\begin{block}{Supplied inputs}
+48 in tube; 5.625 in composite ID; $\pm54.73^\circ$ winding; fibre fraction 0.66.\\[3pt]
+One single pass: 0.1515 in $\simeq$ 3.85 mm.\\
+Potted length: about 50 mm.
+\end{block}
+\begin{block}{Explicit approximations}
+\begin{itemize}
+\item Lamina stiffness estimated from fibre/resin data: $E_1\simeq195$ GPa, $E_2\simeq5.7$ GPa.
+\item 5 mm aluminium sleeve, 0.5 mm epoxy bondline; no fitting CAD supplied.
+\item Identical illustrative cohesive law at each tested interface: 20/25 MPa normal/shear strength; 250/750 J\,m$^{-2}$ fracture energy.
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Pressure Response at 850 psi}
+\begin{columns}[T,totalwidth=\textwidth]
+\begin{column}{0.58\textwidth}
+\includegraphics[width=\linewidth]{figures/first_run_pressure.pdf}
+\end{column}
+\begin{column}{0.39\textwidth}
+\small
+\begin{block}{Native ACP layups}
+\input{first-run-pressure-table.tex}
+\end{block}
+\footnotesize
+Mid-length reference-surface displacement; full-integration shells. Two-pass result uses the finer mesh. Closed-end force: about 94 kN.
+\medskip
+
+Alternating ideal plies approximate the winding. The unsymmetric two-pass stack can couple extension and bending/twist; actual interweaving is not resolved.
+\medskip
+
+These are intact-tube stresses and deformations, not joint failure predictions. The thicker options also require caution with the shell approximation.
+\end{column}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Three Separation Locations in the Idealized Joint}
+\begin{columns}[T,totalwidth=\textwidth]
+\begin{column}{0.59\textwidth}
+\includegraphics[width=\linewidth]{figures/first_run_joint.pdf}
+\end{column}
+\begin{column}{0.38\textwidth}
+\footnotesize
+\begin{block}{Damage onset in this model}
+\input{first-run-joint-table.tex}
+\end{block}
+Each curve activates one interface; the others remain tied. All use the same assumed cohesive law.
+\medskip
+
+Equivalent pressure converts axial force using the assumed seal diameter. The 2D strip omits hoop loading and fitting details.
+\medskip
+
+\alert{Converged states only.} Post-damage numerical termination does not establish burst pressure.
+\end{column}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Thermal Response to a Defined Wall Pulse}
+\begin{columns}[T,totalwidth=\textwidth]
+\begin{column}{0.59\textwidth}
+\includegraphics[width=\linewidth]{figures/first_run_thermal.pdf}
+\end{column}
+\begin{column}{0.38\textwidth}
+\small
+\begin{block}{Illustrative thermal input}
+25$^\circ$C initially; bore wall at 125$^\circ$C for 10 s, then returned to 25$^\circ$C. Insulated outer surface; two-pass CFRP wall.
+\end{block}
+\footnotesize
+\input{first-run-thermal-summary.tex}
+\medskip
+
+This is a response to a 100 K \textbf{solid-wall} pulse, not a gas-temperature or firing simulation. Liner conductivity and heat capacity are assumed. No ablation, decomposition or cure reaction is included.
+\medskip
+
+Thermal fields were not applied to the joint model: the firing history and local thermal geometry are absent.
+\end{column}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Checks and Engineering Decision}
+\begin{columns}[T,totalwidth=\textwidth]
+\begin{column}{0.49\textwidth}
+\small
+\begin{block}{Checks completed}
+\input{first-run-checks.tex}
+\end{block}
+\end{column}
+\begin{column}{0.48\textwidth}
+\small
+\begin{block}{Decision supported now}
+Treat the bond region as a priority for characterization. Adding tube thickness alone does not demonstrate that the fitting connection will carry the load.
+\end{block}
+\footnotesize
+Before selecting a minimum pass count: use actual fitting/bond dimensions, measured interface strengths and fracture energies, the winding architecture and a firing heat-load history. The two proposed cures are indistinguishable under the adopted property assumption.
+\end{column}
+\end{columns}
+\vspace{0.5em}
+\tiny Sources: \href{https://github.com/MDNich/MIT-RT-Simulation-Requests/issues/13}{request 13 and supplied Toray/MAX HTE datasheets}; native inputs/results and assumptions in the \href{https://github.com/MDNich/MIT-RT-26_27-Work/tree/main/simulation_work/solidprop/carbon}{carbon study folder}. The Toray laminate reference uses another resin; its allowables were not assigned to MAX HTE.
+\end{frame}
+\end{document}

@@ -7,7 +7,7 @@
     "transient thermal",
     "nonlinear structural with interface damage"
   ],
-  "evidence_status": "First-run screening in progress with explicit assumed material/interface/geometry/thermal inputs",
+  "evidence_status": "Bounded first-run screening complete under explicit assumptions; no qualified minimum pass count or hardware burst prediction",
   "units": {
     "length": "mm",
     "stress": "MPa",
@@ -81,5 +81,7 @@
     "qualification": "Sum of two supplied single-pass thicknesses; uniform coverage, compaction and representation of interweaving remain modelling assumptions."
   },
   "first_run_assumptions": "configs/first_run_assumptions.json",
-  "user_authorized_simplification": "Treat final material properties as independent of the two supplied cure conditions for this first run; conduct the study and summarize in RT-template Beamer."
+  "user_authorized_simplification": "Treat final material properties as independent of the two supplied cure conditions for this first run; conduct the study and summarize in RT-template Beamer.",
+  "first_run_result_audit": "validation/first_run_results.json",
+  "first_run_run_registry": "validation/first_run_registry.json"
 }
