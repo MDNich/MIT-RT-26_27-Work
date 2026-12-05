@@ -20,7 +20,11 @@ def sha(p):
 def extract(tag):
  p=ROOT/'runs'/tag;dest=ROOT/'validation/cohesive_initiation'/f'{tag}.json'
  if dest.exists():
-  old=json.loads(dest.read_text());assert old['RST_sha256']==sha(p/'case.rst');return old
+  old=json.loads(dest.read_text());assert old['RST_sha256']==sha(p/'case.rst')
+  assert old['mesh_sha256']==sha(p/'mesh.json') and old['history_sha256']==sha(p/'joint_history.csv')
+  terminal=json.loads((p/'terminal.json').read_text(encoding='utf-8-sig'));assert terminal['exit_code']==0
+  for item in terminal['inputs']:assert sha(p/item['name']).upper()==item['sha256']
+  return old
  m=json.loads((p/'case_metadata.json').read_text());mesh=json.loads((p/'mesh.json').read_text());terminal=json.loads((p/'terminal.json').read_text(encoding='utf-8-sig'));assert terminal['exit_code']==0
  for a in terminal['inputs']:assert sha(p/a['name']).upper()==a['sha256']
  r=reader.read_binary(p/'case.rst');rstsha=sha(p/'case.rst');a=np.genfromtxt(p/'joint_history.csv',delimiter=',')[:,:6]
