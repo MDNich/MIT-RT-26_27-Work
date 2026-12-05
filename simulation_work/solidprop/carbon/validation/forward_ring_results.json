@@ -109,6 +109,55 @@
       },
       "physical_burst_established": false,
       "gap_applicability_audit": "Pending for main cases; no physical tail capacity inferred"
+    },
+    {
+      "run": "forward_5_al_003",
+      "evidence": "Native MAPDL 3D local effective-laminate model",
+      "exit_code": 0,
+      "native_errors": 0,
+      "native_shape_exception": "Strict CHECK/ESEL/ERR on all SOLID187; documented INTER204 K=L=S,O=P=W collapsed edges use SHPP,WARN, supported by exact native patch 002 and independent force integration; no physical midsides omitted",
+      "input_hashes_verified": true,
+      "source_CAD_sha256": "9298f17f2157b1bc6395b367c54f62f02ec8e05c18c821e8fdcebb76d108d728",
+      "sector_multiplier": 16,
+      "mode": "epoxy_aluminium",
+      "bondline_mm": 0.127,
+      "local_CF_ID_mm": 147.57399999999998,
+      "maximum_pull_mm": 0.45,
+      "states": 50,
+      "nodes": 51345,
+      "elements_continuum": 30955,
+      "cohesive_elements": 1714,
+      "first_damage_equivalent_psi": 1330.3067868980206,
+      "damage_onset_bracket_psi": [
+        1300.574724061057,
+        1330.3067868980206
+      ],
+      "first_damage_pull_mm": 0.3960000000000002,
+      "raw_path_peak_equivalent_psi": 1507.4191296182507,
+      "maximum_relative_axial_reaction_imbalance": 1.050855091237625e-07,
+      "full_ring_initial_stiffness_kN_per_mm": 373.410869590441,
+      "damage_at_first_850_state": false,
+      "native_warning_count": 4635,
+      "mesh_and_pilot_checks": {
+        "minimum_deformed_to_initial_Jacobian_ratio": 0.9744714268002105,
+        "quadratic_volume_mm3": {
+          "1": 20115.13264068555,
+          "2": 202.17247781372774,
+          "3": 11427.93999599703,
+          "4": 12008.778016225577
+        },
+        "volume_relative_errors_against_CAD": {
+          "1": 3.6402824998837957e-07,
+          "2": 5.5839913470911995e-08,
+          "3": 2.1406356687236894e-09,
+          "4": 1.5985880397195729e-09
+        },
+        "quadratic_volume_Jacobian_sign_consistent": true,
+        "initial_cohesive_node_pairs_coincident": true,
+        "native_sector_times_16_volume_relative_error": 4.365295569463967e-07
+      },
+      "physical_burst_established": false,
+      "gap_applicability_audit": "Pending for main cases; no physical tail capacity inferred"
     }
   ],
   "surrogate_material_laws": true
