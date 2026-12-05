@@ -121,6 +121,12 @@ def audit(tag):
        'legacy_positive_damage_energy_at_first_850_state':bool(a[int(at850[0]),3]>1e-8) if len(at850) else None,
        'native_warning_count':out.count('*** WARNING ***'),'reviewed_warning_types':dict(warning_types),'mesh_and_pilot_checks':check,
        'physical_burst_established':False,'gap_applicability_audit':'Pending for main cases; no physical tail capacity inferred'}
+    gap_path=ROOT/'validation/forward_unbonded_gap_audit.json'
+    if gap_path.exists():
+        gap=json.loads(gap_path.read_text())['cases'].get(tag)
+        if gap:
+            result['omitted_contact_applicability']=gap
+            result['gap_applicability_audit']='Completed native-field clearance reconstruction; interpret only the positive-clearance prefix'
     return result
 
 if __name__=='__main__':

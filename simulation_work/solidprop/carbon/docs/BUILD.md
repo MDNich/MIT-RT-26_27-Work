@@ -51,7 +51,9 @@ The tested CAD/mesh environment is Gmsh 4.15.2 with OCP. The native solver is
 ANSYS 2026 R1.02, two SMP cores, through the explicit serial ring launcher.
 Read `../OPERATIONS.md` before native re-execution; always use a fresh run ID.
 The figures use CAD-derived sections and native reaction histories.
-The forward-ring fit remains a separate unresolved input.
+That archived deck predates the user-approved larger local winding for the forward ring.
+Its energy-based initiation labels are superseded by the combined deck and
+`validation/cohesive_initiation`; retain the old bundle as historical evidence.
 
 The clearance audit reads the completed native displacement extraction and checks
 the original DB/RST hashes in `../validation/ring_retained_native_binaries.json`.
@@ -59,3 +61,35 @@ It performs no solve. These large native binaries are retained locally, while
 input decks, logs and CSV evidence are tracked. The source bundle includes the
 audited results and can regenerate figures/tables without the native binaries;
 use its README for that shorter workflow.
+
+
+## Combined native end-ring deck
+
+The latest source is `end-ring-slides.tex`; the earlier two decks are preserved.
+After completing the finite native queue and its displacement readback:
+
+```bash
+python3 model/extract_cohesive_initiation.py --main-cases
+python3 model/audit_cohesive_verification.py --finalize
+python3 model/audit_forward_results.py
+python3 model/verify_forward_gap_decode.py forward_gap_verify_001
+python3 model/make_end_ring_tables.py
+PATH=/Library/TeX/texbin:$PATH python3 model/make_end_ring_figures.py
+cd docs
+pdflatex -interaction=nonstopmode -halt-on-error end-ring-slides.tex
+pdflatex -interaction=nonstopmode -halt-on-error end-ring-slides.tex
+```
+
+The editable source bundle includes the required figure PDFs, tables, retained
+CSV histories and audited JSON. Regenerating the combined figures/tables needs
+NumPy, Matplotlib and pdfLaTeX. The independent 3D gap audit additionally needs SciPy and ansys-mapdl-reader
+and retained local DB/RST files. No build command launches a solver.
+The 3D diagram displays corner facets of the exterior quadratic mesh; internal
+coincident faces are removed for rendering only. The solved mesh is unchanged.
+
+Native cohesive read-back requires `ansys-mapdl-reader` and completed local RST
+files. The initiation audit checks native SS/SD stiffness loss against the BILI
+jump threshold, independently reconstructs first-step integration-point jumps,
+and compares final traction means to native POST1 exports. `SEND,DAMAGE` is
+retained as an energy event, not used as an onset flag. The publication builder
+refuses to proceed without the corrected verification record.

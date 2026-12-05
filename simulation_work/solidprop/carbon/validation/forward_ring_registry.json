@@ -9,7 +9,10 @@
     "forward_5_ply_003",
     "forward_10_ply_003"
   ],
-  "selected_controls": [],
+  "selected_controls": [
+    "forward_5_al_mesh_001",
+    "forward_5_al_time_001"
+  ],
   "pilot_cases": [
     "forward_5_al_pilot_002",
     "forward_5_al_pilot_003"
@@ -40,7 +43,20 @@
   "control_limit": "At most one mesh and one increment control on governing main case",
   "state": "Pilot 003 accepted with explicit interface shape exception; six fresh primary cases dispatched serially",
   "benchmark_cases": [
-    "forward_czm_patch_002"
+    "forward_czm_patch_002",
+    "cohesive_output_verify_001"
   ],
-  "updated_utc": "2026-12-05T04:06:35.377237+00:00"
+  "updated_utc": "2026-12-05T04:54:08.942313+00:00",
+  "control_quantity": "First native traction/separation softening, first unbonded-tip closure and initial stiffness of 5-thou aluminium case; all occur within the selected control pull range.",
+  "control_protocol": {
+    "maximum_pull_mm": 0.27,
+    "mesh_size_mm": [
+      2.5,
+      1.875
+    ],
+    "baseline_and_mesh_pull_increment_mm": 0.009,
+    "time_control_pull_increment_mm": 0.0045,
+    "reason": "Controls stop after the first contact limit instead of extending an inapplicable damage tail; rate-independent BILI law."
+  },
+  "control_dispatch_status": "Prepared only; dispatch after six primary cases exit and audit"
 }
