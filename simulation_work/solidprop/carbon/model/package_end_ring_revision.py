@@ -16,7 +16,7 @@ paths+=[ROOT/'runs'/r.get('readback_run',r['run'])/'joint_history.csv' for r in 
 paths+=[ROOT/'runs'/r['run']/'joint_history.csv' for r in first['joints']]
 paths+=[ROOT/'runs/thermal_time_001/thermal_history.csv']
 paths+=list((ROOT/'validation/cohesive_initiation').glob('*.json'))
-paths+=[ROOT/'validation/cohesive_initiation_verification.json',ROOT/'validation/cohesive_point_layout_checks.json']
+paths+=[ROOT/'validation/cohesive_initiation_verification.json',ROOT/'validation/cohesive_point_layout_checks.json',ROOT/'validation/cohesive_uniform_patch_decoded.json']
 target=ROOT/'docs/end-ring-slides-source.zip'
 with zipfile.ZipFile(target,'w',compression=zipfile.ZIP_DEFLATED) as z:
     for p in sorted(set(paths)):

@@ -1,0 +1,519 @@
+{
+  "run": "forward_5_ply_003",
+  "evidence": "Native MAPDL integration-point SS/SD decoded independently; final traction averages checked against native ETABLE CSV",
+  "RST_sha256": "59b80bb78943ad086b3109800a9bc30ddaf83faef41173ce748ac67d2bf03618",
+  "mesh_sha256": "086de9953499105ef70989dc589b28ddc6e1209439cea5348c36a611fca893c5",
+  "history_sha256": "665a120900c0b488409cc662e89096be9266763179e62196312f8d4a1a98ae9c",
+  "raw_ENS_EEL_record_layout": "3 independent integration points copied to 8 corner slots; 3 local components",
+  "native_ETABLE_max_traction_difference_Pa": 3.725290298461914e-09,
+  "initiation_stiffness_loss_tolerance": 0.0001,
+  "separation_criterion_and_native_traction_onset_agree": true,
+  "first_initiation_time": null,
+  "first_initiation_equivalent_psi": null,
+  "initiation_bracket_psi": null,
+  "legacy_first_positive_SEND_DAMAGE_psi": null,
+  "maximum_full_path_damage_law_difference": 1.0523289906139155e-07,
+  "native_history": [
+    {
+      "time": 0.02,
+      "equivalent_axial_psi": 30.493917762482123,
+      "maximum_native_stiffness_loss": 8.27222524923954e-08,
+      "maximum_initiation_index": 0.0054631601692176285,
+      "element_at_maximum_loss": 31137,
+      "integration_point": 1,
+      "normal_jump_m": -5.922241030908992e-10,
+      "tangential_jump_m": 3.873881836838666e-09
+    },
+    {
+      "time": 0.04,
+      "equivalent_axial_psi": 60.985546321932596,
+      "maximum_native_stiffness_loss": 8.855168887045295e-08,
+      "maximum_initiation_index": 0.010920208376464041,
+      "element_at_maximum_loss": 31217,
+      "integration_point": 3,
+      "normal_jump_m": -6.115918882443339e-09,
+      "tangential_jump_m": 8.436068847320108e-09
+    },
+    {
+      "time": 0.06,
+      "equivalent_axial_psi": 91.47487964610634,
+      "maximum_native_stiffness_loss": 9.026779135279384e-08,
+      "maximum_initiation_index": 0.016371147278860874,
+      "element_at_maximum_loss": 31147,
+      "integration_point": 1,
+      "normal_jump_m": -2.9415527791343266e-09,
+      "tangential_jump_m": 1.6802068734887508e-08
+    },
+    {
+      "time": 0.08,
+      "equivalent_axial_psi": 121.96191209690171,
+      "maximum_native_stiffness_loss": 8.791307959388206e-08,
+      "maximum_initiation_index": 0.021815979123829595,
+      "element_at_maximum_loss": 31377,
+      "integration_point": 1,
+      "normal_jump_m": -1.2805266180748731e-08,
+      "tangential_jump_m": 1.649540022441374e-08
+    },
+    {
+      "time": 0.1,
+      "equivalent_axial_psi": 152.44663794582743,
+      "maximum_native_stiffness_loss": 8.909994808625754e-08,
+      "maximum_initiation_index": 0.02725470831056707,
+      "element_at_maximum_loss": 32045,
+      "integration_point": 3,
+      "normal_jump_m": 4.785822294017805e-10,
+      "tangential_jump_m": 4.077201003317027e-09
+    },
+    {
+      "time": 0.12000000000000001,
+      "equivalent_axial_psi": 182.92905147085557,
+      "maximum_native_stiffness_loss": 9.076446438882613e-08,
+      "maximum_initiation_index": 0.03268733410808752,
+      "element_at_maximum_loss": 31175,
+      "integration_point": 3,
+      "normal_jump_m": 1.7017641740224576e-09,
+      "tangential_jump_m": 7.878816721474979e-09
+    },
+    {
+      "time": 0.14,
+      "equivalent_axial_psi": 213.40914695647655,
+      "maximum_native_stiffness_loss": 9.227786712528996e-08,
+      "maximum_initiation_index": 0.038113862769252854,
+      "element_at_maximum_loss": 31801,
+      "integration_point": 3,
+      "normal_jump_m": -2.233166762621863e-09,
+      "tangential_jump_m": 1.5186766035117596e-08
+    },
+    {
+      "time": 0.16,
+      "equivalent_axial_psi": 243.88691869358937,
+      "maximum_native_stiffness_loss": 1.0010380213643089e-07,
+      "maximum_initiation_index": 0.04353429273488352,
+      "element_at_maximum_loss": 31877,
+      "integration_point": 1,
+      "normal_jump_m": -4.509430162613626e-09,
+      "tangential_jump_m": 3.1371010100403434e-08
+    },
+    {
+      "time": 0.18,
+      "equivalent_axial_psi": 274.3623609795868,
+      "maximum_native_stiffness_loss": 8.90633055083967e-08,
+      "maximum_initiation_index": 0.04894863149020796,
+      "element_at_maximum_loss": 31864,
+      "integration_point": 1,
+      "normal_jump_m": 3.832421047178514e-09,
+      "tangential_jump_m": 5.402314461916401e-10
+    },
+    {
+      "time": 0.19999999999999998,
+      "equivalent_axial_psi": 304.83546811830297,
+      "maximum_native_stiffness_loss": 8.919286420550065e-08,
+      "maximum_initiation_index": 0.05435687665694469,
+      "element_at_maximum_loss": 32065,
+      "integration_point": 3,
+      "normal_jump_m": 3.94201871145583e-09,
+      "tangential_jump_m": 2.7050731414945573e-10
+    },
+    {
+      "time": 0.21999999999999997,
+      "equivalent_axial_psi": 335.30623442000433,
+      "maximum_native_stiffness_loss": 9.218745944394868e-08,
+      "maximum_initiation_index": 0.05975903653883051,
+      "element_at_maximum_loss": 31906,
+      "integration_point": 3,
+      "normal_jump_m": -3.5649421192829323e-09,
+      "tangential_jump_m": 2.5504468944039255e-08
+    },
+    {
+      "time": 0.23999999999999996,
+      "equivalent_axial_psi": 365.7746542013882,
+      "maximum_native_stiffness_loss": 9.85924167862251e-08,
+      "maximum_initiation_index": 0.06515510875776782,
+      "element_at_maximum_loss": 31956,
+      "integration_point": 2,
+      "normal_jump_m": -1.7621305303805457e-08,
+      "tangential_jump_m": 6.636090018244877e-08
+    },
+    {
+      "time": 0.25999999999999995,
+      "equivalent_axial_psi": 396.2407217855667,
+      "maximum_native_stiffness_loss": 1.0108086434534869e-07,
+      "maximum_initiation_index": 0.07054509422726996,
+      "element_at_maximum_loss": 31900,
+      "integration_point": 2,
+      "normal_jump_m": -4.413130749725269e-09,
+      "tangential_jump_m": 2.989249816431609e-08
+    },
+    {
+      "time": 0.27999999999999997,
+      "equivalent_axial_psi": 426.70443150206336,
+      "maximum_native_stiffness_loss": 1.0358310520430791e-07,
+      "maximum_initiation_index": 0.07592900617407024,
+      "element_at_maximum_loss": 31772,
+      "integration_point": 2,
+      "normal_jump_m": -4.325840574637141e-09,
+      "tangential_jump_m": 3.135259085843365e-08
+    },
+    {
+      "time": 0.3,
+      "equivalent_axial_psi": 457.1657776867938,
+      "maximum_native_stiffness_loss": 9.486751606502253e-08,
+      "maximum_initiation_index": 0.08130683154554974,
+      "element_at_maximum_loss": 32117,
+      "integration_point": 3,
+      "normal_jump_m": -8.255545580482249e-09,
+      "tangential_jump_m": 6.392042924032074e-08
+    },
+    {
+      "time": 0.32,
+      "equivalent_axial_psi": 487.62475468206407,
+      "maximum_native_stiffness_loss": 9.819349244821751e-08,
+      "maximum_initiation_index": 0.08667858849828382,
+      "element_at_maximum_loss": 31282,
+      "integration_point": 2,
+      "normal_jump_m": 2.195348625111393e-10,
+      "tangential_jump_m": 3.043136525728564e-08
+    },
+    {
+      "time": 0.34,
+      "equivalent_axial_psi": 518.0813568365602,
+      "maximum_native_stiffness_loss": 8.847297872094373e-08,
+      "maximum_initiation_index": 0.09204426890901074,
+      "element_at_maximum_loss": 32268,
+      "integration_point": 2,
+      "normal_jump_m": -8.75298145075476e-09,
+      "tangential_jump_m": 6.09484164654996e-08
+    },
+    {
+      "time": 0.36000000000000004,
+      "equivalent_axial_psi": 548.5355785053358,
+      "maximum_native_stiffness_loss": 9.724443794656423e-08,
+      "maximum_initiation_index": 0.0974038794256774,
+      "element_at_maximum_loss": 31223,
+      "integration_point": 3,
+      "normal_jump_m": -8.526649608597836e-09,
+      "tangential_jump_m": 6.045884206241053e-08
+    },
+    {
+      "time": 0.38000000000000006,
+      "equivalent_axial_psi": 578.9874140497992,
+      "maximum_native_stiffness_loss": 9.48565097580456e-08,
+      "maximum_initiation_index": 0.10275742343275182,
+      "element_at_maximum_loss": 31665,
+      "integration_point": 3,
+      "normal_jump_m": -9.502049813647773e-09,
+      "tangential_jump_m": 6.474587011809522e-08
+    },
+    {
+      "time": 0.4000000000000001,
+      "equivalent_axial_psi": 609.4368578377123,
+      "maximum_native_stiffness_loss": 8.920394578559865e-08,
+      "maximum_initiation_index": 0.10810490101560177,
+      "element_at_maximum_loss": 31213,
+      "integration_point": 1,
+      "normal_jump_m": -8.898385139843867e-09,
+      "tangential_jump_m": 6.45839211750796e-08
+    },
+    {
+      "time": 0.4200000000000001,
+      "equivalent_axial_psi": 639.8839042431746,
+      "maximum_native_stiffness_loss": 8.88022777534303e-08,
+      "maximum_initiation_index": 0.11344631882348881,
+      "element_at_maximum_loss": 31507,
+      "integration_point": 1,
+      "normal_jump_m": -1.6018098847325746e-08,
+      "tangential_jump_m": 1.2012171344917116e-07
+    },
+    {
+      "time": 0.4400000000000001,
+      "equivalent_axial_psi": 670.3285476466153,
+      "maximum_native_stiffness_loss": 9.063755124216755e-08,
+      "maximum_initiation_index": 0.1187816785903758,
+      "element_at_maximum_loss": 31484,
+      "integration_point": 2,
+      "normal_jump_m": -6.831189836020712e-09,
+      "tangential_jump_m": 5.123478052616152e-08
+    },
+    {
+      "time": 0.46000000000000013,
+      "equivalent_axial_psi": 700.7707824347821,
+      "maximum_native_stiffness_loss": 9.135175060848155e-08,
+      "maximum_initiation_index": 0.1241109771200088,
+      "element_at_maximum_loss": 31218,
+      "integration_point": 3,
+      "normal_jump_m": -1.496886170571088e-08,
+      "tangential_jump_m": 1.2164242636784114e-07
+    },
+    {
+      "time": 0.48000000000000015,
+      "equivalent_axial_psi": 731.2106030007378,
+      "maximum_native_stiffness_loss": 9.801410194576476e-08,
+      "maximum_initiation_index": 0.12943422106368505,
+      "element_at_maximum_loss": 32298,
+      "integration_point": 3,
+      "normal_jump_m": -8.524643213547733e-09,
+      "tangential_jump_m": 6.356652166634761e-08
+    },
+    {
+      "time": 0.5000000000000001,
+      "equivalent_axial_psi": 761.6480037438421,
+      "maximum_native_stiffness_loss": 9.272924494929669e-08,
+      "maximum_initiation_index": 0.1347514187251683,
+      "element_at_maximum_loss": 32049,
+      "integration_point": 3,
+      "normal_jump_m": -8.17723044832519e-09,
+      "tangential_jump_m": 6.034842795352104e-08
+    },
+    {
+      "time": 0.5200000000000001,
+      "equivalent_axial_psi": 792.0829790697445,
+      "maximum_native_stiffness_loss": 8.765326975357368e-08,
+      "maximum_initiation_index": 0.14006255704630924,
+      "element_at_maximum_loss": 31844,
+      "integration_point": 3,
+      "normal_jump_m": -8.786441796360123e-09,
+      "tangential_jump_m": 6.777615130555311e-08
+    },
+    {
+      "time": 0.5400000000000001,
+      "equivalent_axial_psi": 822.5155233903835,
+      "maximum_native_stiffness_loss": 9.26359242647834e-08,
+      "maximum_initiation_index": 0.1453676623942262,
+      "element_at_maximum_loss": 31117,
+      "integration_point": 2,
+      "normal_jump_m": -8.810005169834767e-09,
+      "tangential_jump_m": 5.990236443326413e-08
+    },
+    {
+      "time": 0.5600000000000002,
+      "equivalent_axial_psi": 852.9456311239618,
+      "maximum_native_stiffness_loss": 1.0131805616708789e-07,
+      "maximum_initiation_index": 0.1506667151454131,
+      "element_at_maximum_loss": 32275,
+      "integration_point": 2,
+      "normal_jump_m": -7.482995556529204e-09,
+      "tangential_jump_m": 6.013788911278817e-08
+    },
+    {
+      "time": 0.5800000000000002,
+      "equivalent_axial_psi": 883.3732966949507,
+      "maximum_native_stiffness_loss": 9.952061397200396e-08,
+      "maximum_initiation_index": 0.15595972852449377,
+      "element_at_maximum_loss": 31621,
+      "integration_point": 1,
+      "normal_jump_m": -9.141949419699813e-09,
+      "tangential_jump_m": 6.113817200203018e-08
+    },
+    {
+      "time": 0.6000000000000002,
+      "equivalent_axial_psi": 913.7985145340748,
+      "maximum_native_stiffness_loss": 9.04231750586959e-08,
+      "maximum_initiation_index": 0.16124669933296762,
+      "element_at_maximum_loss": 31994,
+      "integration_point": 3,
+      "normal_jump_m": -9.752890939296321e-09,
+      "tangential_jump_m": 6.475213996671461e-08
+    },
+    {
+      "time": 0.6200000000000002,
+      "equivalent_axial_psi": 944.2212790783003,
+      "maximum_native_stiffness_loss": 1.0195146249447617e-07,
+      "maximum_initiation_index": 0.16652763750869506,
+      "element_at_maximum_loss": 32114,
+      "integration_point": 3,
+      "normal_jump_m": -1.880849076485447e-08,
+      "tangential_jump_m": 1.2427953649616631e-07
+    },
+    {
+      "time": 0.6400000000000002,
+      "equivalent_axial_psi": 974.6415847708312,
+      "maximum_native_stiffness_loss": 9.576389337073721e-08,
+      "maximum_initiation_index": 0.1718025464219659,
+      "element_at_maximum_loss": 31137,
+      "integration_point": 3,
+      "normal_jump_m": -2.0249757426427095e-08,
+      "tangential_jump_m": 1.27011314680655e-07
+    },
+    {
+      "time": 0.6600000000000003,
+      "equivalent_axial_psi": 1005.0594260610951,
+      "maximum_native_stiffness_loss": 8.68892618965944e-08,
+      "maximum_initiation_index": 0.17707142287233302,
+      "element_at_maximum_loss": 32165,
+      "integration_point": 3,
+      "normal_jump_m": -1.0693835861275147e-07,
+      "tangential_jump_m": 1.3468389565466613e-07
+    },
+    {
+      "time": 0.6800000000000003,
+      "equivalent_axial_psi": 1035.4747974047366,
+      "maximum_native_stiffness_loss": 9.847174320398722e-08,
+      "maximum_initiation_index": 0.1823342702311995,
+      "element_at_maximum_loss": 31739,
+      "integration_point": 2,
+      "normal_jump_m": -1.7456077472388642e-08,
+      "tangential_jump_m": 1.256821124347317e-07
+    },
+    {
+      "time": 0.7000000000000003,
+      "equivalent_axial_psi": 1065.887693263607,
+      "maximum_native_stiffness_loss": 8.592804423557254e-08,
+      "maximum_initiation_index": 0.18759109514800154,
+      "element_at_maximum_loss": 32152,
+      "integration_point": 3,
+      "normal_jump_m": 1.8407064317216282e-08,
+      "tangential_jump_m": 1.2617858338611857e-07
+    },
+    {
+      "time": 0.7200000000000003,
+      "equivalent_axial_psi": 1096.2981081057574,
+      "maximum_native_stiffness_loss": 9.170302361916072e-08,
+      "maximum_initiation_index": 0.19284189114407366,
+      "element_at_maximum_loss": 31448,
+      "integration_point": 2,
+      "normal_jump_m": -1.7141498886985573e-08,
+      "tangential_jump_m": 1.2046518811779987e-07
+    },
+    {
+      "time": 0.7400000000000003,
+      "equivalent_axial_psi": 1126.7060364054262,
+      "maximum_native_stiffness_loss": 9.273950918320395e-08,
+      "maximum_initiation_index": 0.19808668457971151,
+      "element_at_maximum_loss": 31343,
+      "integration_point": 1,
+      "normal_jump_m": 2.371828067282422e-09,
+      "tangential_jump_m": 6.200170992198272e-08
+    },
+    {
+      "time": 0.7600000000000003,
+      "equivalent_axial_psi": 1157.1114726430312,
+      "maximum_native_stiffness_loss": 8.509972371228969e-08,
+      "maximum_initiation_index": 0.20332545254014772,
+      "element_at_maximum_loss": 31835,
+      "integration_point": 3,
+      "normal_jump_m": -1.404064775556435e-08,
+      "tangential_jump_m": 1.0725789206826703e-07
+    },
+    {
+      "time": 0.7800000000000004,
+      "equivalent_axial_psi": 1187.5144113051606,
+      "maximum_native_stiffness_loss": 9.545663870458299e-08,
+      "maximum_initiation_index": 0.20855819510867626,
+      "element_at_maximum_loss": 31860,
+      "integration_point": 3,
+      "normal_jump_m": 1.5772203099118087e-08,
+      "tangential_jump_m": 4.507587066898595e-09
+    },
+    {
+      "time": 0.8000000000000004,
+      "equivalent_axial_psi": 1217.9148468845644,
+      "maximum_native_stiffness_loss": 9.483355478678845e-08,
+      "maximum_initiation_index": 0.2137849353714695,
+      "element_at_maximum_loss": 32045,
+      "integration_point": 2,
+      "normal_jump_m": 3.4106069080053203e-09,
+      "tangential_jump_m": 3.1471622474551344e-08
+    },
+    {
+      "time": 0.8200000000000004,
+      "equivalent_axial_psi": 1248.3127738801459,
+      "maximum_native_stiffness_loss": 9.061728867276742e-08,
+      "maximum_initiation_index": 0.21900566683693687,
+      "element_at_maximum_loss": 31245,
+      "integration_point": 1,
+      "normal_jump_m": 4.5443271368128535e-09,
+      "tangential_jump_m": 6.024368599704926e-08
+    },
+    {
+      "time": 0.8400000000000004,
+      "equivalent_axial_psi": 1278.708186796948,
+      "maximum_native_stiffness_loss": 9.787817423223544e-08,
+      "maximum_initiation_index": 0.2242203895896767,
+      "element_at_maximum_loss": 31459,
+      "integration_point": 2,
+      "normal_jump_m": -1.8030304360650007e-08,
+      "tangential_jump_m": 1.3029603703325665e-07
+    },
+    {
+      "time": 0.8600000000000004,
+      "equivalent_axial_psi": 1309.1010801461505,
+      "maximum_native_stiffness_loss": 9.745787443726783e-08,
+      "maximum_initiation_index": 0.2294291135608349,
+      "element_at_maximum_loss": 31104,
+      "integration_point": 1,
+      "normal_jump_m": 3.0088840308195586e-09,
+      "tangential_jump_m": 3.047697070726369e-08
+    },
+    {
+      "time": 0.8800000000000004,
+      "equivalent_axial_psi": 1339.4914484450626,
+      "maximum_native_stiffness_loss": 9.906925468872174e-08,
+      "maximum_initiation_index": 0.23463182898807877,
+      "element_at_maximum_loss": 31072,
+      "integration_point": 1,
+      "normal_jump_m": -1.1856263526510702e-08,
+      "tangential_jump_m": 2.4256463182530484e-07
+    },
+    {
+      "time": 0.9000000000000005,
+      "equivalent_axial_psi": 1369.8792862171001,
+      "maximum_native_stiffness_loss": 9.149009250197793e-08,
+      "maximum_initiation_index": 0.2398285622284193,
+      "element_at_maximum_loss": 32101,
+      "integration_point": 1,
+      "normal_jump_m": -1.653975267856822e-08,
+      "tangential_jump_m": 1.2200597624420088e-07
+    },
+    {
+      "time": 0.9200000000000005,
+      "equivalent_axial_psi": 1400.2645879917948,
+      "maximum_native_stiffness_loss": 9.021001168285636e-08,
+      "maximum_initiation_index": 0.2450192903580405,
+      "element_at_maximum_loss": 31714,
+      "integration_point": 2,
+      "normal_jump_m": -4.188301971908004e-08,
+      "tangential_jump_m": 2.676646006576112e-07
+    },
+    {
+      "time": 0.9400000000000005,
+      "equivalent_axial_psi": 1430.6473483047707,
+      "maximum_native_stiffness_loss": 9.394143729579696e-08,
+      "maximum_initiation_index": 0.25020401677947574,
+      "element_at_maximum_loss": 31701,
+      "integration_point": 2,
+      "normal_jump_m": -5.0021665032318197e-08,
+      "tangential_jump_m": 2.5993444798041354e-07
+    },
+    {
+      "time": 0.9600000000000005,
+      "equivalent_axial_psi": 1461.0275616977417,
+      "maximum_native_stiffness_loss": 8.809329643533204e-08,
+      "maximum_initiation_index": 0.25538276778995717,
+      "element_at_maximum_loss": 31393,
+      "integration_point": 3,
+      "normal_jump_m": -2.3898110157460906e-07,
+      "tangential_jump_m": 1.2295081597700588e-07
+    },
+    {
+      "time": 0.9800000000000005,
+      "equivalent_axial_psi": 1491.4052227185148,
+      "maximum_native_stiffness_loss": 9.919004018144051e-08,
+      "maximum_initiation_index": 0.2605555172615532,
+      "element_at_maximum_loss": 31960,
+      "integration_point": 1,
+      "normal_jump_m": -2.949047761546808e-08,
+      "tangential_jump_m": 2.4605586813699923e-07
+    },
+    {
+      "time": 1.0,
+      "equivalent_axial_psi": 1521.7803259209509,
+      "maximum_native_stiffness_loss": 9.291196045868588e-08,
+      "maximum_initiation_index": 0.2657223046544649,
+      "element_at_maximum_loss": 31044,
+      "integration_point": 2,
+      "normal_jump_m": -1.7566634369359235e-08,
+      "tangential_jump_m": 1.3083732430588872e-07
+    }
+  ],
+  "not_a_physical_failure_pressure": true
+}

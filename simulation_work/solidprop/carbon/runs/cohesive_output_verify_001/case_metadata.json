@@ -1,0 +1,156 @@
+{
+  "run_id": "cohesive_output_verify_001",
+  "scope": "Uniform INTER202/204 patches verify damage initiation and SEND output semantics only; no new engineering parameter sweep",
+  "patches": [
+    {
+      "element": 1,
+      "type": 204,
+      "mode": "opening",
+      "normal_onset_multiple_final": 3,
+      "shear_onset_multiple_final": 0,
+      "top_nodes": [
+        111,
+        112,
+        113,
+        114,
+        115,
+        116
+      ],
+      "normal_DOF": "UZ"
+    },
+    {
+      "element": 2,
+      "type": 204,
+      "mode": "shear",
+      "normal_onset_multiple_final": 0,
+      "shear_onset_multiple_final": 3,
+      "top_nodes": [
+        211,
+        212,
+        213,
+        214,
+        215,
+        216
+      ],
+      "normal_DOF": "UZ"
+    },
+    {
+      "element": 3,
+      "type": 204,
+      "mode": "mixed_opening",
+      "normal_onset_multiple_final": 1.7999999999999998,
+      "shear_onset_multiple_final": 2.4000000000000004,
+      "top_nodes": [
+        311,
+        312,
+        313,
+        314,
+        315,
+        316
+      ],
+      "normal_DOF": "UZ"
+    },
+    {
+      "element": 4,
+      "type": 204,
+      "mode": "compressed_shear",
+      "normal_onset_multiple_final": -6,
+      "shear_onset_multiple_final": 3,
+      "top_nodes": [
+        411,
+        412,
+        413,
+        414,
+        415,
+        416
+      ],
+      "normal_DOF": "UZ"
+    },
+    {
+      "element": 5,
+      "type": 204,
+      "mode": "compression",
+      "normal_onset_multiple_final": -6,
+      "shear_onset_multiple_final": 0,
+      "top_nodes": [
+        511,
+        512,
+        513,
+        514,
+        515,
+        516
+      ],
+      "normal_DOF": "UZ"
+    },
+    {
+      "element": 6,
+      "type": 202,
+      "mode": "opening",
+      "normal_onset_multiple_final": 3,
+      "shear_onset_multiple_final": 0,
+      "top_nodes": [
+        611,
+        612
+      ],
+      "normal_DOF": "UY"
+    },
+    {
+      "element": 7,
+      "type": 202,
+      "mode": "shear",
+      "normal_onset_multiple_final": 0,
+      "shear_onset_multiple_final": 3,
+      "top_nodes": [
+        711,
+        712
+      ],
+      "normal_DOF": "UY"
+    },
+    {
+      "element": 8,
+      "type": 202,
+      "mode": "mixed_opening",
+      "normal_onset_multiple_final": 1.7999999999999998,
+      "shear_onset_multiple_final": 2.4000000000000004,
+      "top_nodes": [
+        811,
+        812
+      ],
+      "normal_DOF": "UY"
+    },
+    {
+      "element": 9,
+      "type": 202,
+      "mode": "compressed_shear",
+      "normal_onset_multiple_final": -6,
+      "shear_onset_multiple_final": 3,
+      "top_nodes": [
+        911,
+        912
+      ],
+      "normal_DOF": "UY"
+    },
+    {
+      "element": 10,
+      "type": 202,
+      "mode": "compression",
+      "normal_onset_multiple_final": -6,
+      "shear_onset_multiple_final": 0,
+      "top_nodes": [
+        1011,
+        1012
+      ],
+      "normal_DOF": "UY"
+    }
+  ],
+  "law": {
+    "normal_strength_Pa": 20000000.0,
+    "shear_strength_Pa": 25000000.0,
+    "normal_final_jump_m": 2.5e-05,
+    "shear_final_jump_m": 6e-05,
+    "alpha": 0.02,
+    "beta": 1
+  },
+  "small_deformation": true,
+  "spring": "Independent COMBIN14 supplies one unconstrained DOF; does not connect to patches"
+}

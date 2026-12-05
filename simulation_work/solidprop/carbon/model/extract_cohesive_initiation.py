@@ -3,7 +3,8 @@
 The native nonlinear result records copy integration-point values to their corner
 slots. INTER204 triangles have three independent records; INTER202 has two.
 No nodal extrapolation/averaging is used to identify initiation. Final native
-ETABLE traction averages independently verify record interpretation.
+ETABLE averages verify record interpretation, using the checked reporting
+convention for each element type.
 """
 from pathlib import Path
 import json,sys,hashlib
@@ -58,10 +59,21 @@ def extract(tag):
   lawerror=max(lawerror,float(np.max(abs(nativeD[eligible]-expected[eligible]))) if eligible.any() else 0)
   ie,ip=np.unravel_index(np.argmax(nativeD),nativeD.shape)
   history.append({'time':float(t),'equivalent_axial_psi':float(press[k]),'maximum_native_stiffness_loss':float(nativeD[ie,ip]),'maximum_initiation_index':float(idx.max()),'element_at_maximum_loss':int(eids[ie]),'integration_point':int(ip+1),'normal_jump_m':float(d[ie,ip,0]),'tangential_jump_m':float(np.linalg.norm(d[ie,ip,1:]))})
-  final=s
- # Native ETABLE performs the integration-point average, not an eight-slot mean.
+  final=np.array([np.zeros((ncorner,ncomp)) if ss[i] is None else ss[i].reshape(ncorner,ncomp) for i in ix],dtype=float)
+ # INTER204 ETABLE averages distinct physical corner nodes. At a tied crack-front edge,
+ # opposite faces may share nodes, so this is not an equal three-point mean.
+ # Preserve the integration-point values above for initiation; only reproduce
+ # the native reporting convention here.
+ averages=[]
+ for e,values in zip(mesh['cohesive'],final):
+  if ncomp==3:
+   _,unique=np.unique(e['nodes'][:ncorner],return_index=True)
+   averages.append(values[unique].mean(axis=0))
+  else:
+   # Retain the independently verified two-point INTER202 convention.
+   averages.append(values[:2].mean(axis=0))
  native=np.genfromtxt(p/'interface_last.csv',delimiter=',')[:,:ncomp+1];assert np.array_equal(native[:,0].astype(int),eids)
- diff=float(np.max(abs(final.mean(axis=1)-native[:,1:])));assert diff<1e-4,('Native ETABLE agreement',tag,diff)
+ diff=float(np.max(abs(np.array(averages)-native[:,1:])));assert diff<1e-4,('Native ETABLE agreement',tag,diff)
  onset=next((i for i,h in enumerate(history) if h['maximum_native_stiffness_loss']>1e-4),None)
  criterion=next((i for i,h in enumerate(history) if h['maximum_initiation_index']>1+1e-4),None)
  assert onset==criterion,('Native stiffness reduction vs independent separation threshold',tag,onset,criterion)
