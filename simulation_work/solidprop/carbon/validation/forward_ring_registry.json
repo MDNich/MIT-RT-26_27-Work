@@ -9,10 +9,7 @@
     "forward_5_ply_003",
     "forward_10_ply_003"
   ],
-  "selected_controls": [
-    "forward_5_al_mesh_001",
-    "forward_5_al_time_001"
-  ],
+  "selected_controls": [],
   "pilot_cases": [
     "forward_5_al_pilot_002",
     "forward_5_al_pilot_003"
@@ -33,20 +30,22 @@
     "forward_5_ply_002",
     "forward_10_al_002",
     "forward_10_cf_002",
-    "forward_10_ply_002"
+    "forward_10_ply_002",
+    "forward_5_al_mesh_001",
+    "forward_5_al_time_001"
   ],
-  "prepared_unused_reason": "Prior revisions superseded before dispatch; no automatic queue",
+  "prepared_unused_reason": "Prior input revisions superseded; selected forward refinements explicitly skipped. No automatic dispatch.",
   "postprocessing_cases": [
     "forward_mesh_check_001",
     "forward_mesh_inspect_001"
   ],
   "control_limit": "At most one mesh and one increment control on governing main case",
-  "state": "All six primaries complete and audited; final native checks held by host storage reserve",
+  "state": "All six main cases complete; user skipped forward refinements; publication checks use completed results only",
   "benchmark_cases": [
     "forward_czm_patch_002",
     "cohesive_output_verify_001"
   ],
-  "updated_utc": "2026-12-05T13:42:57.180961+00:00",
+  "updated_utc": "2026-12-05T13:50:33.965795+00:00",
   "control_quantity": "First native traction/separation softening, first unbonded-tip closure and initial stiffness of 5-thou aluminium case; all occur within the selected control pull range.",
   "control_protocol": {
     "maximum_pull_mm": 0.27,
@@ -58,5 +57,17 @@
     "time_control_pull_increment_mm": 0.0045,
     "reason": "Controls stop after the first contact limit instead of extending an inapplicable damage tail; rate-independent BILI law."
   },
-  "control_dispatch_status": "Not started; host free space about 200 GB below 250 GB reserve"
+  "control_dispatch_status": "Skipped by explicit user request; prepared inputs preserved and never launched",
+  "skipped_controls": [
+    "forward_5_al_mesh_001",
+    "forward_5_al_time_001"
+  ],
+  "scope_decision": {
+    "user_instruction": "Skip the refinement runs",
+    "recorded_utc": "2026-12-05T13:50:33.965632+00:00",
+    "effect": "Neither prepared forward refinement may be dispatched automatically; publish main cases with convergence limitation."
+  },
+  "prepared_unused_postprocessing": {
+    "forward_gap_verify_001": "All-time native re-export not launched; final decoder cross-check uses native POST1 exports already saved for all six primaries."
+  }
 }

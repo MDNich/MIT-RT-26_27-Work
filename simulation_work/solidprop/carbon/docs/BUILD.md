@@ -66,13 +66,13 @@ use its README for that shorter workflow.
 ## Combined native end-ring deck
 
 The latest source is `end-ring-slides.tex`; the earlier two decks are preserved.
-After completing the finite native queue and its displacement readback:
+The user skipped the two prepared forward refinement runs. The final build uses only completed main cases and existing exports; no solver is dispatched:
 
 ```bash
 python3 model/extract_cohesive_initiation.py --main-cases
 python3 model/audit_cohesive_verification.py --finalize
 python3 model/audit_forward_results.py
-python3 model/verify_forward_gap_decode.py forward_gap_verify_001
+python3 model/verify_forward_gap_exports.py
 python3 model/make_end_ring_tables.py
 PATH=/Library/TeX/texbin:$PATH python3 model/make_end_ring_figures.py
 cd docs
@@ -93,3 +93,15 @@ jump threshold, independently reconstructs first-step integration-point jumps,
 and compares final traction means to native POST1 exports. `SEND,DAMAGE` is
 retained as an energy event, not used as an onset flag. The publication builder
 refuses to proceed without the corrected verification record.
+
+The readback commands require the Python environment containing `ansys-mapdl-reader`.
+The final displacement cross-check compares all nodes against native POST1
+exports at the final saved state of each of the six forward cases. All 50 state
+times are checked; an additional all-time native re-export was not performed.
+Forward mesh/increment convergence is not claimed. The prepared refinement
+inputs remain archived and are excluded from dispatch by the registry.
+
+`python3 model/finish_forward_comparison.py` performs the complete audit, build,
+source-package rebuild and render comparison without launching ANSYS. Its final
+preparation receipt is not a substitute for visually inspecting the rendered
+pages before publishing.

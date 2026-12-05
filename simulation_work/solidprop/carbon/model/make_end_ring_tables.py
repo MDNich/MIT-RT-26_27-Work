@@ -12,7 +12,8 @@ def read(name):return json.loads((ROOT/'validation'/name).read_text())
 def psi(v):return str(int(round(v/10)*10))
 no=read('ring_revision_results.json');fwd=read('forward_ring_results.json');reg=read('forward_ring_registry.json');gaps=read('forward_unbonded_gap_audit.json')['cases']
 by={r['run']:r for r in fwd['cases']};assert all(tag in by for tag in reg['primary_cases']) and len(reg['primary_cases'])==6
-fr=[by[tag] for tag in reg['primary_cases']];fc=[by[tag] for tag in reg['selected_controls']];assert len(fc)==2
+fr=[by[tag] for tag in reg['primary_cases']];fc=[by[tag] for tag in reg['selected_controls']]
+assert not fc and set(reg['skipped_controls'])=={'forward_5_al_mesh_001','forward_5_al_time_001'}
 allrows=[]
 for name,rows,factor in [('Nozzle',no['primary_cases']+no['controls'],1),('Forward',fr+fc,16)]:
     for r in rows:
@@ -44,10 +45,10 @@ for name in ['Nozzle','Forward']:
     for mode,label in [('epoxy_aluminium','Epoxy/Al'),('cf_epoxy','Carbon/epoxy'),('ply_ply','Mid-wall ply proxy')]:
         table+=f'{name} & {label} & {cell(row(name,mode,5))} & {cell(row(name,mode,10))}'+r'\\'+'\n'
     if name=='Nozzle':table+=r'\midrule'+'\n'
-table+=r'\bottomrule\end{tabular}\par\smallskip\raggedright\scriptsize Equivalent axial psi. Ranges include the selected mesh/increment controls; other cells are main meshes. ``None to'' means no damage within the applicable computed prefix, not an ultimate capacity.'+'\n'
+table+=r'\bottomrule\end{tabular}\par\smallskip\raggedright\scriptsize Equivalent axial psi. Nozzle ranges include completed controls; forward values are unrefined main cases. \emph{None to} means no onset before the contact or imposed-pull limit, not an ultimate capacity.'+'\n'
 (ROOT/'docs/end-ring-table.tex').write_text(table)
 summary=r'\begin{itemize}'+'\n'
-summary+=r'\item \textbf{Nozzle joint:} assumed epoxy/aluminium damage starts around '+cell(row('Nozzle','epoxy_aluminium',5))+'/'+cell(row('Nozzle','epoxy_aluminium',10))+r' psi equivalent axial load for 5/10 thou.'+'\n'
+summary+=r'\item \textbf{Nozzle joint:} assumed epoxy/aluminium damage starts around '+cell(row('Nozzle','epoxy_aluminium',5))+r' psi with 5 thou and '+cell(row('Nozzle','epoxy_aluminium',10))+r' psi with 10 thou (equivalent axial load).'+'\n'
 for t in [5,10]:
     rr=[row('Forward',mode,t) for mode in ['epoxy_aluminium','cf_epoxy','ply_ply']]
     seen=[r for r in rr if r['first_damage_within_applicable_prefix_psi'] is not None]
@@ -77,6 +78,7 @@ convergence=[]
 checks=r'\footnotesize\begin{itemize}'+'\n'
 checks+=r'\item Native CAD volume and quadratic mesh checks agree. Reactions close to below 0.01\%.'+'\n'
 checks+=r'\item Cohesive patches verify traction/separation onset. Native field read-back and independent nodal jumps agree.'+'\n'
+checks+=r'\item Forward mesh/increment refinements were skipped by request; their convergence is not quantified.'+'\n'
 for name,ctrls,prim in [('Nozzle',no['controls'],no['primary_cases']),('Forward',fc,fr)]:
     for c in ctrls:
         if 'mesh' not in c['run'] and 'time' not in c['run']:continue
@@ -88,7 +90,9 @@ for name,ctrls,prim in [('Nozzle',no['controls'],no['primary_cases']),('Forward'
             onset_change=abs(b/a-1)*100;onset_percent=(r'$<1$' if onset_change<1 else f'{onset_change:.0f}')
             checks+=f'\\item Forward {kind} control: onset changes {onset_percent}\\%; tip closure {percent}\\%.\n'
             convergence.append({'control':c['run'],'quantity':'Interpolated tip-contact onset in local pull model','base_psi':p0,'control_psi':p1,'relative_change':abs(p1/p0-1),'initial_stiffness_relative_change':abs(c['full_ring_initial_stiffness_kN_per_mm']/base['full_ring_initial_stiffness_kN_per_mm']-1)})
-        elif a is not None and b is not None:checks+=f'\\item {name} {kind} control: damage onset changes about {abs(b/a-1)*100:.0f}\\%.\n'
+        elif a is not None and b is not None:
+            change=abs(b/a-1)*100;percent=(r'$<1$' if change<1 else f'{change:.0f}')
+            checks+=f'\\item {name} {kind} control: damage onset changes {percent}\\%.\n'
         else:checks+=f'\\item {name} {kind} control: no onset comparison where the applied path has no damage.\n'
 checks+=r'\item Forward solids pass strict shape checks. Documented triangular cohesive degenerations need an explicit checker exception; thin-bond shape warnings remain.'+'\n'+r'\end{itemize}'+'\n'
 (ROOT/'docs/end-ring-checks.tex').write_text(checks)

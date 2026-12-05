@@ -1,49 +1,33 @@
-"""One bounded continuation of the explicit forward comparison, never a scheduler.
+"""Build the final main-case publication from completed evidence only.
 
-Wait for the existing six-case queue's audited boundary; run the two selected
-controls and native decoder check once. Prepare publication files for human
-visual review, without committing or publishing them.
+The user skipped both forward refinements. This script never dispatches ANSYS.
+It verifies the existing native exports, builds the deck and isolated source
+bundle, then leaves final visual review and publication to the operator.
 """
 from pathlib import Path
-import os,sys,json,subprocess,time,zipfile,datetime,hashlib
+import os,sys,json,subprocess,zipfile,datetime,hashlib
 ROOT=Path(__file__).resolve().parents[1]
 PYTHON=sys.executable
 READER_PY=ROOT.parents[1]/'avionics/powerboardsim/2/.runtime/venv/bin/python'
-# ROOT is .../simulation_work/solidprop/carbon; environment is read-only reuse.
 assert READER_PY.is_file(),READER_PY
-ENV=os.environ.copy();ENV['PATH']='/Library/TeX/texbin:'+ENV.get('PATH','');ENV['CARBON_GUEST_TIMEOUT_S']='5400'
+ENV=os.environ.copy();ENV['PATH']='/Library/TeX/texbin:'+ENV.get('PATH','')
 POPPLER=Path('/Users/mdn/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/pdftoppm')
-reg=json.loads((ROOT/'validation/forward_ring_registry.json').read_text());primary=reg['primary_cases'];controls=reg['selected_controls']
-assert len(primary)==6 and controls==['forward_5_al_mesh_001','forward_5_al_time_001']
+reg=json.loads((ROOT/'validation/forward_ring_registry.json').read_text())
+primary=reg['primary_cases'];controls=reg['selected_controls']
+assert len(primary)==6 and controls==[]
+assert set(reg['skipped_controls'])=={'forward_5_al_mesh_001','forward_5_al_time_001'}
 def run(argv,cwd=ROOT):
     print('RUN',' '.join(map(str,argv)),flush=True)
     subprocess.run(list(map(str,argv)),cwd=cwd,env=ENV,check=True)
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
-deadline=time.monotonic()+3*3600
-while True:
-    for tag in primary:
-        p=ROOT/'.runtime'/tag/'terminal.json'
-        if p.exists():assert json.loads(p.read_text(encoding='utf-8-sig'))['exit_code']==0,tag
-    try:accepted={r['run'] for r in json.loads((ROOT/'validation/forward_ring_results.json').read_text())['cases']}
-    except json.JSONDecodeError:accepted=set()
-    if set(primary)<=accepted:break
-    if time.monotonic()>deadline:raise RuntimeError('Primary queue not fully audited; reconcile, do not relaunch')
-    time.sleep(10)
-print('PRIMARY AUDITED BOUNDARY',flush=True)
-# Audit the already-used cohesive law before interpreting engineering results.
-run([PYTHON,'model/run_ring_cases.py','cohesive_output_verify_001'])
-run([PYTHON,'model/audit_cohesive_verification.py'])
-# Explicit native readback check, then the two already prepared controls.
-run([PYTHON,'model/run_ring_cases.py','forward_gap_verify_001'])
-run([PYTHON,'model/verify_forward_gap_decode.py','forward_gap_verify_001'])
 for tag in primary:
-    p=ROOT/'validation/forward_gap_decoded'/tag/'reader_receipt.json'
-    if not p.exists():run([READER_PY,'model/extract_forward_gap.py',tag])
-    else:
-        v=json.loads(p.read_text());assert sha(ROOT/'runs'/tag/'case.rst')==v['source_RST_sha256']
-for tag in controls:
-    run([PYTHON,'model/run_forward_cases.py',tag])
-    run([READER_PY,'model/extract_forward_gap.py',tag])
+    p=ROOT/'runs'/tag
+    terminal=json.loads((p/'terminal.json').read_text(encoding='utf-8-sig'))
+    assert terminal['exit_code']==0
+    for item in terminal['inputs']:assert sha(p/item['name']).upper()==item['sha256']
+    receipt=json.loads((ROOT/'validation/forward_gap_decoded'/tag/'reader_receipt.json').read_text())
+    assert sha(p/'case.rst')==receipt['source_RST_sha256']
+run([READER_PY,'model/verify_forward_gap_exports.py'])
 no=json.loads((ROOT/'validation/ring_revision_results.json').read_text())
 onset_tags=[r['run'] for r in no['primary_cases']+no['controls'] if 'pilot' not in r['run']]+primary+controls
 run([READER_PY,'model/extract_cohesive_initiation.py',*onset_tags])

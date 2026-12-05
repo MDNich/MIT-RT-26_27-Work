@@ -47,6 +47,9 @@ Both cure holds use identical final properties. The rings are kept unchanged,
 with the user-approved larger local winding. Uncalibrated material/interface
 laws and omitted-contact limits prevent a qualified minimum pass count or
 physical burst-pressure conclusion.
+The two prepared forward refinement runs were skipped by user request;
+forward mesh and increment convergence are not quantified. The final native
+displacement exports were cross-checked without another ANSYS launch.
 ''')
 with zipfile.ZipFile(target) as z:assert z.testzip() is None
 print(target,target.stat().st_size)
