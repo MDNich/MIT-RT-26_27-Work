@@ -1,0 +1,32 @@
+{
+  "checked_utc": "2026-12-05T04:07:17.557423+00:00",
+  "native_release": "2026 R1.02",
+  "patch_run": "forward_czm_patch_002",
+  "patch_input_sha256": "03659dc9140ced9c1f39948cbbe9510d4d1e3c2c40ff8f007ace22830f9f5ced",
+  "patch_area_m2": 5e-07,
+  "force_N": 1,
+  "normal_stiffness_Pa_per_m": 40000000000000.0,
+  "analytical_opening_m": 5e-08,
+  "native_opening_m": 5e-08,
+  "native_exit_code": 0,
+  "native_errors": 0,
+  "strict_solid_error_count": 0.0,
+  "pilot_run": "forward_5_al_pilot_003",
+  "pilot_force_relative_difference": 0.0001350584841739444,
+  "deformed_mesh_positive_Jacobians": true,
+  "exception": "Documented INTER204 quadratic triangular degeneration K=L=S and O=P=W raises generic zero-length-edge shape flags. Retain all physical midsides; strict solid checks first, SHPP,WARN for interface diagnostics. This is a disclosed solver shape-check exception, not a blanket quality acceptance.",
+  "limitations": [
+    "Slender tetrahedral angle/aspect warnings near thin adhesive remain",
+    "Unit patch and small-load balance do not establish nonlinear mesh convergence or physical material calibration"
+  ],
+  "rejected_runs": {
+    "forward_5_al_pilot_001": "Premature shape check before full connectivity",
+    "forward_5_al_002": "Stored interface error flags prevent solve",
+    "forward_czm_patch_001": "Removing repeated collapsed-edge midsides is invalid"
+  },
+  "references": [
+    "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/ans_elem/Hlp_E_INTER204.html",
+    "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/ans_cmd/Hlp_C_CHECK.html",
+    "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/ans_cmd/Hlp_C_SHPP.html"
+  ]
+}

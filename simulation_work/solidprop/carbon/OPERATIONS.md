@@ -96,3 +96,29 @@ At the final native reconciliation, no ACP/MAPDL solver was active. Host and gue
 ## Revised deck and source publication checks
 
 The six-slide `docs/ring-revision-slides.pdf` was compiled twice and all pages were rendered and visually reviewed. The editable source ZIP was extracted independently, its tables and genuine Matplotlib PGF/pdfLaTeX figures regenerated, and its deck compiled twice. All six rendered pages match the reviewed main PDF byte-for-byte. Both final builds are free of LaTeX warnings and overfull/underfull boxes. `validation/ring_revision_publication_review.json` records artifact hashes and page review. The previous first-run deck and results remain intact. This publication closes the finite nozzle comparison; a forward-ring/case fit decision is the only geometry blocker to extending the first-run assembly study.
+
+
+## Forward-ring fit decision and native 3D pilot, 4 December local
+
+The user selected “Keep the CAD rings; model a larger local winding diameter.” Forward local carbon IDs are therefore 5.810/5.820 inches for the 5/10-thou adhesive cases; both native metal files remain unchanged. The 100 mm local carbon domain remains at that diameter; the remote transition to the original mid-body ID is outside this screening model. The 50 mm bond and both lip/cylindrical gaps are retained.
+
+The forward ring contains eight radial holes in the bonded span. A 22.5-degree mirror sector is cut from the actual native STEP (not a revolved section through a hole). Its volume times 16 agrees with the original within 3 ppm. The adhesive bridges the empty hole mouths; bolts or epoxy plugs have not been inferred. A quadratic SOLID187/INTER204 mesh preserves the metal and both effective carbon bands. INTER204 is degenerated to the documented quadratic triangular interface, with all midside nodes present. The material is the same balanced stiffness average as the nozzle, oriented in cylindrical radial/hoop/axial coordinates. Reflection planes constrain circumferential motion; the distant carbon end is axially supported and the outer metal end is pulled.
+
+`forward_5_al_pilot_001` was dispatched alone after verifying no active native solver and about 287 GB host / 38 GB guest free. It uses 51,345 nodes, 30,955 quadratic tetrahedra, 1,714 cohesive faces and a 0.005 mm small pull. Minimum Gmsh scaled Jacobian is 0.55. Outputs retain all nodal solutions/reactions and only cohesive element histories to bound result storage. No primary case is dispatched until the pilot output is audited.
+
+
+The first forward pilot stopped before solution because E checked the partially supplied quadratic interface before EMORE assigned its remaining nodes. `forward_5_al_pilot_002` defers checking only during interface creation, restores it before solution, and completes with zero errors. A separate read-only native `forward_mesh_check_001` resumes the completed database and runs CHECK. Its exit status is zero, but subsequent inspection shows all 1,714 documented collapsed-edge INTER204s are flagged internally as shape errors. The first revision-002 full case consequently stops before solution. A zero exit code from CHECK is not acceptance. Revision 001 and the remaining revision-002 prepared cases remain preserved and unused.
+
+Pilot axial reactions close to about 5e-10 relative; independent integration of the elastic cohesive law from native displacements differs from the native axial reaction by 0.014%. Full-ring small-load stiffness is about 373 kN/mm; the lip transfers about 18% of this small-load axial force. Quadratic mesh volumes agree with CAD within 1 ppm. Native warnings include documented coincident corners of degenerated INTER204 wedges and slender tetrahedron aspect/angle warnings near the thin bond. They are retained; no solver error or inverted-volume finding is hidden. The revision-002 queue is stopped; no remaining revision-002 case may be dispatched.
+
+
+The first dispatch request for `forward_5_al_002` returned the transient Parallels SDK “Invalid argument” error. Read-only reconciliation verified no runtime directory, no launch receipt and no active native solver before retry. The retried dispatch has a unique receipt and PID 2592; there is no duplicate solve.
+
+
+## Forward interface import validation
+
+`forward_5_al_002` exited 1 before solving because full CHECK stored 1,714 interface shape-error flags. `forward_mesh_inspect_001` confirms the intended documented INTER204 degeneration K=L=S, O=P=W. Omitting the redundant S/W slots is rejected: `forward_czm_patch_001` fails with missing midside nodes. Nothing is deleted or rerun under a used identity.
+
+`forward_czm_patch_002` keeps all physical midsides and the documented redundant slots, runs explicit CHECK under SHPP,WARN, and solves an analytical normal-opening patch. For area 0.5 mm2, force 1 N and stiffness 4e13 Pa/m it returns exactly 5e-8 m opening, with no solver error. Warning mode retains diagnostics; it does not establish the quality of an arbitrary mesh. The new full pilot `forward_5_al_pilot_003` therefore first checks SOLID187 strictly with CHECK,ESEL,ERR and requires zero flagged solids. Only then does it enable warning mode for the documented cohesive degeneration. Independent quadratic volumes, coincident interface pairs, native reaction balance and integrated traction are also required. Generic zero-length-edge warnings remain disclosed.
+
+Pilot 003 completed with zero solver errors and zero solid shape-error flags. Its reaction/independent-traction difference remains 0.014%; all sampled final continuum Jacobians stay positive. The six fresh revision-003 primary inputs use the same audited import policy, and only these IDs form the serial queue. `validation/forward_interface_benchmark.json` records the exact patch and the diagnostic exception.

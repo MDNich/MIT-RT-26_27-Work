@@ -2,7 +2,7 @@
 
 Study requested on 3 December 2026: [CFRP case FEA](https://github.com/MDNich/MIT-RT-Simulation-Requests/issues/13). Start with the booster using ANSYS Composite PrepPost (ACP), structural analysis and transient thermal analysis. All durable study work belongs here. The former Iris and power-board campaigns remain closed.
 
-**Status: the first run and the CAD-based nozzle bondline revision are complete and audited. The forward-ring simulation awaits its assembly fit. Both cure schedules use identical final properties, as requested. A qualified minimum pass count or burst pressure has not been established.**
+**Status: the first run and the CAD-based nozzle bondline revision are complete and audited. The user resolved the forward-ring fit by keeping the metal and enlarging the local winding; its native 3D comparison is being validated. Both cure schedules use identical final properties, as requested. A qualified minimum pass count or burst pressure has not been established.**
 
 **4 December fitting revision:** the six nozzle cases and the selected mesh/increment controls are complete. Both supplied SolidWorks parts were copied from repository `tmp`, exported natively, and checked in [the CAD audit](validation/ring_cad_audit_20261204.json). The revised nozzle model includes the actual metal, grooves and bonded cut-end lip, with **5/10-thou adhesive (0.127/0.254 mm)** on the cylindrical and end-face bonds. The metal geometry is preserved; local carbon ID increases by twice the bondline thickness.
 
@@ -10,7 +10,7 @@ Study requested on 3 December 2026: [CFRP case FEA](https://github.com/MDNich/MI
 
 The assumed epoxy/aluminium interface initiates damage first: about **750/810 psi equivalent axial load** for 5/10 thou on the main meshes. The selected 5-thou mesh and increment checks give about **710 and 740 psi**; the mesh effect is about **6%**, so the modest bondline ranking is provisional. Carbon/epoxy onset is about **1050/1090 psi**. Both aluminium-interface cases initiate damage before the 850 psi reference under the assumed law. These are local axisymmetric pull models with effective carbon stiffness, not an ACP layered-solid model or physical burst prediction. The [saved-displacement clearance audit](validation/ring_unbonded_gap_audit.json) bounds interpretation before omitted unbonded-tip contact closes; high-load tails are not capacities.
 
-**Remaining assembly decision:** the supplied forward ring is **5.800 in OD**, while the specified case is **5.625 in ID**. Its simulation is pending a decision to enlarge the local winding diameter or revise the ring geometry. No forward-ring fit has been silently changed. The [revised specification](configs/ring_lip_revision_20261204.json) and [finite run registry](validation/ring_revision_registry.json) retain the assumptions and completed cases.
+**Forward-ring fit resolved:** the user selected the native **5.800 in OD** ring with larger local winding. Including adhesive gives **5.810/5.820 in local carbon ID** for 5/10 thou. The native 3D sector preserves all radial holes; its small-load force/volume audits passed. An analytical interface patch and a fresh full pilot pass, with strict solid checks and an explicit exception for documented collapsed-edge interface diagnostics. The six revision-003 comparisons are now running serially. See the [forward definition](configs/forward_ring_20261204/definition.json) and [run registry](validation/forward_ring_registry.json). The [revised specification](configs/ring_lip_revision_20261204.json) and [finite run registry](validation/ring_revision_registry.json) retain the assumptions and completed cases.
 
 The following first-run results and deck are preserved as separate evidence; the earlier joint used a smooth sleeve and a different bond thickness.
 
@@ -35,12 +35,12 @@ The initial audit PDF predates the later user thickness and cure-hold clarificat
 ## Inputs needed for the design result
 
 1. Winding coverage/interweaving, manufacturing/void assumptions and final properties corresponding to the candidate cure schedules.
-2. Resolve the supplied forward-ring/case fit, confirm the nozzle adhesive clearances, aluminium alloy, surface preparation, pressure seal diameter and axial load path. Ring/lip shape now comes from supplied CAD; the revised nozzle model applies the selected thickness to both bonded surfaces as a screening assumption.
+2. Confirm the local diameter transition and adhesive clearances, aluminium alloy, surface preparation, pressure seal diameter and axial load path. Ring/lip shape now comes from supplied CAD; the revised nozzle model applies the selected thickness to both bonded surfaces as a screening assumption.
 3. Pressure/time and wall-heating/exposure history, initial temperature, external cooling and liner/interface thermal properties. Previous Iris thermal histories are exploratory and are not silently reused.
 4. Temperature-dependent laminate properties and separate traction/separation or fracture data for ply/ply, CF/epoxy and epoxy/aluminium interfaces. Missing data may support explicitly labelled screening assumptions, but not a validated minimum layer count.
 5. Required design/proof factor and acceptance definition (damage initiation versus pressure containment).
 
-See `configs/study_scope.json` for supplied values and unresolved fields. Single-pass thickness, potted length and candidate cure holds are recorded from the user. Forward-ring fit, qualified material data and firing heat history remain outstanding.
+See `configs/study_scope.json` for supplied values and unresolved fields. Single-pass thickness, potted length and candidate cure holds are recorded from the user. Qualified material data, the remote diameter transition and firing heat history remain outstanding.
 
 ## Implemented first-run analysis and limits
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "Supplied native CAD audited; nozzle comparison and selected controls complete; forward-ring fit clarification pending",
+  "status": "Nozzle comparison preserved; forward-ring larger local winding diameter authorized and pilot running",
   "source": "User clarification, 2026-12-04",
   "user_text": "aluminum is just a hollow ring on both sides with a lip that is also epoxied the the cut cross section of the case. adhesive thickness can u try both 5 and 10 thou",
   "geometry": {
@@ -8,7 +8,7 @@
     "locations": "Both ends of the case",
     "axial_bond_overlap_mm": 50.00625,
     "overlap_basis": "Earlier user-supplied potted length, retained pending fitting detail",
-    "ring_position_relative_to_CFRP": "Nozzle is internal with bonded shoulder; forward ring cannot fit specified ID as supplied",
+    "ring_position_relative_to_CFRP": "Both native rings internal; local carbon ID enlarged to preserve each metal and the selected adhesive gap",
     "position_evidence": "Native SolidWorks STEP meridian audit",
     "lip_bonded_to": "Cut end face; extent across CFRP and/or phenolic not specified",
     "material_alloy": "Unspecified; retain elastic E=69 GPa, nu=0.33 screening assumption",
@@ -46,5 +46,9 @@
     "automatic_dispatch": false
   },
   "source_CAD_manifest": "validation/ring_cad_source_manifest_20261204.json",
-  "bondline_application_basis": "Explicit screening assumption; preserve native metal and offset local carbon ID by twice bondline thickness"
+  "bondline_application_basis": "Explicit screening assumption; preserve native metal and offset local carbon ID by twice bondline thickness",
+  "forward_fit_decision": {
+    "user_instruction": "Keep the CAD rings; model a larger local winding diameter",
+    "definition": "configs/forward_ring_20261204/definition.json"
+  }
 }

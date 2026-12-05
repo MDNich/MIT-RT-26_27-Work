@@ -1,0 +1,24 @@
+{
+  "created_utc": "2026-12-05T03:46:19.850272+00:00",
+  "user_fit_decision": "Keep the CAD rings; model a larger local winding diameter",
+  "native_forward_ring": "inputs/geometry/end_rings_20261204/iris-prop-frr-v1.STEP",
+  "native_ring_land_OD_in": 5.8,
+  "local_winding_ID_in": {
+    "5_thou": 5.81,
+    "10_thou": 5.82
+  },
+  "bond_overlap_mm": 50.00625,
+  "single_pass_thickness_mm": 3.8481,
+  "pass_count": 2,
+  "model": "Native CAD 22.5-degree mirror sector with original radial holes, SOLID187/INTER204; effective balanced carbon as in nozzle revision",
+  "geometry_assumptions": [
+    "Preserve native metal shape; add selected adhesive gap on cylinder and lip",
+    "Epoxy bridges the radial hole mouths; holes remain empty, no fasteners inferred",
+    "Local winding remains enlarged over the modeled 100 mm; transition to original mid-body diameter excluded",
+    "Cylindrical and lip bonds included; no bond/contact beyond 50 mm overlap"
+  ],
+  "load": "Local axial pull only; equivalent axial pressure uses original 5.625-inch seal diameter for comparison",
+  "scope": "Two bondlines at three separately active interfaces; one small-load pilot; at most one mesh and one increment control on governing case",
+  "native_queue": "Serial only, immutable IDs, 250 GB host / 20 GB guest reserve",
+  "status": "Pilot validated; six revision-003 primary cases in serial queue"
+}

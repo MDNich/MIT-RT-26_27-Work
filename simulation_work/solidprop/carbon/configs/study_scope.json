@@ -7,7 +7,7 @@
     "transient thermal",
     "nonlinear structural with interface damage"
   ],
-  "evidence_status": "Original first run archived. Native nozzle lip/bondline comparison active; supplied forward-ring fit unresolved.",
+  "evidence_status": "Original and nozzle studies archived; forward-ring fit resolved, native 3D main comparison active.",
   "units": {
     "length": "mm",
     "stress": "MPa",
@@ -46,7 +46,8 @@
       0.127,
       0.254
     ],
-    "aluminium_hardware_CAD_manifest": "validation/ring_cad_source_manifest_20261204.json"
+    "aluminium_hardware_CAD_manifest": "validation/ring_cad_source_manifest_20261204.json",
+    "ring_position_relative_to_CFRP": "Internal native rings; enlarged local winding diameter authorized"
   },
   "unresolved": {
     "tow_width_mm": null,
@@ -69,9 +70,7 @@
     "cure_ramps_cooling_and_initial_material_state": null,
     "properties_after_each_candidate_cure": null,
     "resin_cure_kinetics_if_cure_process_is_modelled": null,
-    "ring_position_relative_to_CFRP": null,
-    "bondline_thickness_application_to_lip": "Screening applies selected thickness to both land and lip; production assembly specification not yet confirmed",
-    "forward_ring_case_diameter_fit": "Native ring main OD 147.32 mm versus specified carbon ID 142.875 mm"
+    "bondline_thickness_application_to_lip": "Screening applies selected thickness to both land and lip; production assembly specification not yet confirmed"
   },
   "rules": [
     "Do not substitute Toray #2592 laminate allowables for T800S/MAX HTE properties.",
@@ -92,5 +91,13 @@
   "user_authorized_simplification": "Treat final material properties as independent of the two supplied cure conditions for this first run; conduct the study and summarize in RT-template Beamer.",
   "first_run_result_audit": "validation/first_run_results.json",
   "first_run_run_registry": "validation/first_run_registry.json",
-  "current_geometry_revision": "configs/ring_lip_revision_20261204.json"
+  "current_geometry_revision": "configs/ring_lip_revision_20261204.json",
+  "forward_ring_fit_decision": {
+    "user_instruction": "Keep the CAD rings; model a larger local winding diameter",
+    "local_winding_ID_in": [
+      5.81,
+      5.82
+    ],
+    "decision_record": "configs/forward_ring_20261204/definition.json"
+  }
 }
