@@ -1,6 +1,7 @@
 """Audit native forward-ring results and an independent quadratic-mesh balance."""
 from pathlib import Path
 import json,sys,hashlib,re
+from collections import Counter
 import numpy as np
 ROOT=Path(__file__).resolve().parents[1]
 AREA=np.pi*.0714375**2
@@ -32,6 +33,7 @@ def mesh_audit(p,m,mesh,pilot):
     assert max(errors.values())<.005,errors
     pairs=[(0,4),(1,5),(2,6),(3,7),(8,12),(9,13),(10,14),(11,15)]
     for row in mesh['cohesive']:
+        ids=row['nodes'];assert ids[2]==ids[3]==ids[10] and ids[6]==ids[7]==ids[14]
         assert all(np.linalg.norm(xyz[row['nodes'][i]]-xyz[row['nodes'][j]])<1e-12 for i,j in pairs)
     last=np.genfromtxt(p/'node_last.csv',delimiter=',')[:,:4]
     u={int(n):np.array(v) for n,*v in last}
@@ -80,6 +82,19 @@ def audit(tag):
         assert json.loads((patch/'terminal.json').read_text(encoding='utf-8-sig'))['exit_code']==0
         assert abs(float((patch/'patch.csv').read_text())/5e-8-1)<1e-12
     out=(p/'case.out').read_text(errors='replace');assert 'Ansys MAPDL 2026 R1.02' in out and '*** ERROR ***' not in out
+    warning_types=Counter()
+    for chunk in re.split(r'\*\*\* WARNING \*\*\*[^\n]*\n',(p/'case.err').read_text(errors='replace'))[1:]:
+        message=' '.join(chunk.split('***')[0].split())
+        message=re.sub(r'\b\d+(?:\.\d+)?(?:E[+-]?\d+)?\b','#',message,flags=re.I)
+        warning_types[message]+=1
+    allowed_prefixes=('Tetrahedron element # has an angle between adjacent edges','Tetrahedron element # has an aspect ratio',
+        'Deactivation of element shape checking is not recommended.','Element # has coincident corner nodes.',
+        'ESEL option on check has unselected all valid elements.','Element shape errors, if any, are currently shown as warnings only.',
+        'InterWedge element # has a midside node on a zero length edge.','Previous testing revealed that # of the # selected elements violate shape warning limits.')
+    if tag=='forward_5_al_pilot_002':
+        allowed_prefixes+=('No shape testing has been performed on # of the # selected elements.',)
+    unknown=[w for w in warning_types if not w.startswith(allowed_prefixes)]
+    assert not unknown,('Review unexpected native warnings before acceptance',tag,unknown)
     a=np.genfromtxt(p/'joint_history.csv',delimiter=',')[:,:6]
     assert np.isfinite(a).all() and len(a)>=2 and np.all(np.diff(a[:,0])>0) and abs(a[-1,0]-1)<1e-9
     balance=np.max(np.abs(a[:,1]+a[:,2])/np.maximum(abs(a[:,1]),1));assert balance<1e-4
@@ -88,18 +103,23 @@ def audit(tag):
     if pilot:assert not len(ids)
     at850=np.flatnonzero(pressure>=850)
     check=mesh_audit(p,m,mesh,pilot)
+    correction_path=ROOT/'validation/cohesive_initiation'/f'{tag}.json'
+    correction=json.loads(correction_path.read_text()) if correction_path.exists() else None
+    if correction:assert correction['RST_sha256']==sha(p/'case.rst')
     result={'run':tag,'evidence':'Native MAPDL 3D local effective-laminate model','exit_code':0,'native_errors':0,
+       'acceptance_scope':'Superseded small-load diagnostic only' if tag=='forward_5_al_pilot_002' else 'Numerical checks passed; physical interpretation still requires clearance/material limits',
        'native_shape_exception':m.get('shape_check_policy','Earlier diagnostic pilot; no explicit native continuum-only CHECK'),
        'input_hashes_verified':True,'source_CAD_sha256':m['native_CAD_sha256'],'sector_multiplier':16,
        'mode':m['mode'],'bondline_mm':m['bondline_mm'],'local_CF_ID_mm':m['local_CF_ID_mm'],'maximum_pull_mm':m['maximum_pull_mm'],
        'states':len(a),'nodes':m['native_nodes'],'elements_continuum':len(mesh['continuum']),'cohesive_elements':m['cohesive_elements'],
-       'first_damage_equivalent_psi':float(pressure[onset]) if onset is not None else None,
-       'damage_onset_bracket_psi':pressure[max(0,onset-1):onset+1].tolist() if onset is not None else None,
-       'first_damage_pull_mm':float(a[onset,0]*m['maximum_pull_mm']) if onset is not None else None,
+       'initiation_audit_status':'Native traction/separation audited' if correction else 'Pending; SEND energy is not an initiation flag',
+       'first_damage_equivalent_psi':correction['first_initiation_equivalent_psi'] if correction else None,
+       'damage_onset_bracket_psi':correction['initiation_bracket_psi'] if correction else None,
+       'legacy_first_positive_damage_energy_equivalent_psi':float(pressure[onset]) if onset is not None else None,
        'raw_path_peak_equivalent_psi':float(max(pressure)),'maximum_relative_axial_reaction_imbalance':float(balance),
        'full_ring_initial_stiffness_kN_per_mm':float(-a[0,1]*16/(a[0,0]*m['maximum_pull_mm'])/1000),
-       'damage_at_first_850_state':bool(a[int(at850[0]),3]>1e-8) if len(at850) else None,
-       'native_warning_count':out.count('*** WARNING ***'),'mesh_and_pilot_checks':check,
+       'legacy_positive_damage_energy_at_first_850_state':bool(a[int(at850[0]),3]>1e-8) if len(at850) else None,
+       'native_warning_count':out.count('*** WARNING ***'),'reviewed_warning_types':dict(warning_types),'mesh_and_pilot_checks':check,
        'physical_burst_established':False,'gap_applicability_audit':'Pending for main cases; no physical tail capacity inferred'}
     return result
 

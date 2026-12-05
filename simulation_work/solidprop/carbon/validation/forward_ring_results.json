@@ -5,6 +5,7 @@
       "evidence": "Native MAPDL 3D local effective-laminate model",
       "exit_code": 0,
       "native_errors": 0,
+      "acceptance_scope": "Numerical checks passed; physical interpretation still requires clearance/material limits",
       "native_shape_exception": "Strict CHECK/ESEL/ERR on all SOLID187; documented INTER204 K=L=S,O=P=W collapsed edges use SHPP,WARN, supported by exact native patch 002 and independent force integration; no physical midsides omitted",
       "input_hashes_verified": true,
       "source_CAD_sha256": "9298f17f2157b1bc6395b367c54f62f02ec8e05c18c821e8fdcebb76d108d728",
@@ -17,14 +18,25 @@
       "nodes": 51345,
       "elements_continuum": 30955,
       "cohesive_elements": 1714,
+      "initiation_audit_status": "Pending; SEND energy is not an initiation flag",
       "first_damage_equivalent_psi": null,
       "damage_onset_bracket_psi": null,
-      "first_damage_pull_mm": null,
+      "legacy_first_positive_damage_energy_equivalent_psi": null,
       "raw_path_peak_equivalent_psi": 16.89052944145319,
       "maximum_relative_axial_reaction_imbalance": 5.103873019409118e-10,
       "full_ring_initial_stiffness_kN_per_mm": 373.42361725356636,
-      "damage_at_first_850_state": null,
+      "legacy_positive_damage_energy_at_first_850_state": null,
       "native_warning_count": 4635,
+      "reviewed_warning_types": {
+        "Tetrahedron element # has an angle between adjacent edges of # degrees, which exceeds the warning limit of # degrees.": 1348,
+        "Tetrahedron element # has an aspect ratio of #, which exceeds the warning limit of #.": 260,
+        "Deactivation of element shape checking is not recommended.": 1,
+        "Element # has coincident corner nodes. This is not recommended if the midside node # is present.": 3428,
+        "ESEL option on check has unselected all valid elements.": 1,
+        "Element shape errors, if any, are currently shown as warnings only. Issue SHPP,ON to restore shape error traps, if desired.": 2,
+        "InterWedge element # has a midside node on a zero length edge. This is not recommended.": 1714,
+        "Previous testing revealed that # of the # selected elements violate shape warning limits. To review warning messages, please see the output or error file, or issue the CHECK command.": 1
+      },
       "mesh_and_pilot_checks": {
         "minimum_deformed_to_initial_Jacobian_ratio": 0.9996652285272214,
         "quadratic_volume_mm3": {
@@ -60,6 +72,7 @@
       "evidence": "Native MAPDL 3D local effective-laminate model",
       "exit_code": 0,
       "native_errors": 0,
+      "acceptance_scope": "Superseded small-load diagnostic only",
       "native_shape_exception": "Earlier diagnostic pilot; no explicit native continuum-only CHECK",
       "input_hashes_verified": true,
       "source_CAD_sha256": "9298f17f2157b1bc6395b367c54f62f02ec8e05c18c821e8fdcebb76d108d728",
@@ -72,14 +85,22 @@
       "nodes": 51345,
       "elements_continuum": 30955,
       "cohesive_elements": 1714,
+      "initiation_audit_status": "Pending; SEND energy is not an initiation flag",
       "first_damage_equivalent_psi": null,
       "damage_onset_bracket_psi": null,
-      "first_damage_pull_mm": null,
+      "legacy_first_positive_damage_energy_equivalent_psi": null,
       "raw_path_peak_equivalent_psi": 16.890529441453232,
       "maximum_relative_axial_reaction_imbalance": 5.103847445632754e-10,
       "full_ring_initial_stiffness_kN_per_mm": 373.4236172535619,
-      "damage_at_first_850_state": null,
+      "legacy_positive_damage_energy_at_first_850_state": null,
       "native_warning_count": 4234,
+      "reviewed_warning_types": {
+        "Tetrahedron element # has an angle between adjacent edges of # degrees, which exceeds the warning limit of # degrees.": 674,
+        "Tetrahedron element # has an aspect ratio of #, which exceeds the warning limit of #.": 130,
+        "Deactivation of element shape checking is not recommended.": 1,
+        "Element # has coincident corner nodes. This is not recommended if the midside node # is present.": 3428,
+        "No shape testing has been performed on # of the # selected elements. To perform shape testing on these elements and see any warning messages about the others, please issue the CHECK command.": 1
+      },
       "mesh_and_pilot_checks": {
         "minimum_deformed_to_initial_Jacobian_ratio": 0.9996652285272214,
         "quadratic_volume_mm3": {
@@ -111,10 +132,71 @@
       "gap_applicability_audit": "Pending for main cases; no physical tail capacity inferred"
     },
     {
+      "run": "forward_10_al_003",
+      "evidence": "Native MAPDL 3D local effective-laminate model",
+      "exit_code": 0,
+      "native_errors": 0,
+      "acceptance_scope": "Numerical checks passed; physical interpretation still requires clearance/material limits",
+      "native_shape_exception": "Strict CHECK/ESEL/ERR on all SOLID187; documented INTER204 K=L=S,O=P=W collapsed edges use SHPP,WARN, supported by exact native patch 002 and independent force integration; no physical midsides omitted",
+      "input_hashes_verified": true,
+      "source_CAD_sha256": "9298f17f2157b1bc6395b367c54f62f02ec8e05c18c821e8fdcebb76d108d728",
+      "sector_multiplier": 16,
+      "mode": "epoxy_aluminium",
+      "bondline_mm": 0.254,
+      "local_CF_ID_mm": 147.828,
+      "maximum_pull_mm": 0.45,
+      "states": 50,
+      "nodes": 51068,
+      "elements_continuum": 30723,
+      "cohesive_elements": 1714,
+      "initiation_audit_status": "Native traction/separation audited",
+      "first_damage_equivalent_psi": 666.1694323259586,
+      "damage_onset_bracket_psi": [
+        635.9160086150906,
+        666.1694323259586
+      ],
+      "legacy_first_positive_damage_energy_equivalent_psi": 1476.456422302634,
+      "raw_path_peak_equivalent_psi": 1505.9126757855663,
+      "maximum_relative_axial_reaction_imbalance": 9.33135633986303e-08,
+      "full_ring_initial_stiffness_kN_per_mm": 372.2384291604261,
+      "legacy_positive_damage_energy_at_first_850_state": false,
+      "native_warning_count": 3641,
+      "reviewed_warning_types": {
+        "Tetrahedron element # has an angle between adjacent edges of # degrees, which exceeds the warning limit of # degrees.": 12,
+        "Deactivation of element shape checking is not recommended.": 1,
+        "Element # has coincident corner nodes. This is not recommended if the midside node # is present.": 3428,
+        "ESEL option on check has unselected all valid elements.": 1,
+        "Element shape errors, if any, are currently shown as warnings only. Issue SHPP,ON to restore shape error traps, if desired.": 2,
+        "InterWedge element # has a midside node on a zero length edge. This is not recommended.": 1714,
+        "Previous testing revealed that # of the # selected elements violate shape warning limits. To review warning messages, please see the output or error file, or issue the CHECK command.": 1
+      },
+      "mesh_and_pilot_checks": {
+        "minimum_deformed_to_initial_Jacobian_ratio": 0.9791991543028816,
+        "quadratic_volume_mm3": {
+          "1": 20115.132641531225,
+          "2": 404.6617063633235,
+          "3": 11432.555069289796,
+          "4": 12012.6545909628
+        },
+        "volume_relative_errors_against_CAD": {
+          "1": 3.6406912307107575e-07,
+          "2": 3.075145704745097e-08,
+          "3": 2.4967087286498213e-09,
+          "4": 9.956612201378334e-10
+        },
+        "quadratic_volume_Jacobian_sign_consistent": true,
+        "initial_cohesive_node_pairs_coincident": true,
+        "native_sector_times_16_volume_relative_error": 4.365295569463967e-07
+      },
+      "physical_burst_established": false,
+      "gap_applicability_audit": "Pending for main cases; no physical tail capacity inferred"
+    },
+    {
       "run": "forward_5_al_003",
       "evidence": "Native MAPDL 3D local effective-laminate model",
       "exit_code": 0,
       "native_errors": 0,
+      "acceptance_scope": "Numerical checks passed; physical interpretation still requires clearance/material limits",
       "native_shape_exception": "Strict CHECK/ESEL/ERR on all SOLID187; documented INTER204 K=L=S,O=P=W collapsed edges use SHPP,WARN, supported by exact native patch 002 and independent force integration; no physical midsides omitted",
       "input_hashes_verified": true,
       "source_CAD_sha256": "9298f17f2157b1bc6395b367c54f62f02ec8e05c18c821e8fdcebb76d108d728",
@@ -127,17 +209,28 @@
       "nodes": 51345,
       "elements_continuum": 30955,
       "cohesive_elements": 1714,
-      "first_damage_equivalent_psi": 1330.3067868980206,
+      "initiation_audit_status": "Native traction/separation audited",
+      "first_damage_equivalent_psi": 607.5829892490987,
       "damage_onset_bracket_psi": [
-        1300.574724061057,
-        1330.3067868980206
+        577.2279147087127,
+        607.5829892490987
       ],
-      "first_damage_pull_mm": 0.3960000000000002,
+      "legacy_first_positive_damage_energy_equivalent_psi": 1330.3067868980206,
       "raw_path_peak_equivalent_psi": 1507.4191296182507,
       "maximum_relative_axial_reaction_imbalance": 1.050855091237625e-07,
       "full_ring_initial_stiffness_kN_per_mm": 373.410869590441,
-      "damage_at_first_850_state": false,
+      "legacy_positive_damage_energy_at_first_850_state": false,
       "native_warning_count": 4635,
+      "reviewed_warning_types": {
+        "Tetrahedron element # has an angle between adjacent edges of # degrees, which exceeds the warning limit of # degrees.": 1348,
+        "Tetrahedron element # has an aspect ratio of #, which exceeds the warning limit of #.": 260,
+        "Deactivation of element shape checking is not recommended.": 1,
+        "Element # has coincident corner nodes. This is not recommended if the midside node # is present.": 3428,
+        "ESEL option on check has unselected all valid elements.": 1,
+        "Element shape errors, if any, are currently shown as warnings only. Issue SHPP,ON to restore shape error traps, if desired.": 2,
+        "InterWedge element # has a midside node on a zero length edge. This is not recommended.": 1714,
+        "Previous testing revealed that # of the # selected elements violate shape warning limits. To review warning messages, please see the output or error file, or issue the CHECK command.": 1
+      },
       "mesh_and_pilot_checks": {
         "minimum_deformed_to_initial_Jacobian_ratio": 0.9744714268002105,
         "quadratic_volume_mm3": {

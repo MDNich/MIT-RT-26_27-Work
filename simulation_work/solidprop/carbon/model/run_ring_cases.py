@@ -1,5 +1,5 @@
 """Serial native dispatch with terminal/exit checks. Explicit case IDs only."""
-import sys,subprocess,json,shutil,hashlib,time
+import sys,subprocess,json,shutil,hashlib,time,os
 from pathlib import Path
 root=Path(__file__).resolve().parents[1]
 for tag in sys.argv[1:]:
@@ -9,7 +9,7 @@ for tag in sys.argv[1:]:
  kind='acp' if (root/'configs/ring_revision_20261204'/tag/'model.py').exists() else 'mapdl'
  script+=' -Kind '+kind
  print('DISPATCH',tag,flush=True)
- p=subprocess.run([sys.executable,str(root/'model/guest_command.py'),'--current-user','--timeout','1800'],input=script,text=True,capture_output=True)
+ p=subprocess.run([sys.executable,str(root/'model/guest_command.py'),'--current-user','--timeout',str(int(os.environ.get('CARBON_GUEST_TIMEOUT_S','5400')))],input=script,text=True,capture_output=True)
  print(p.stdout,p.stderr,flush=True)
  runtime=root/'.runtime'/tag;terminal=runtime/'terminal.json'
  if not terminal.exists():raise RuntimeError('Uncertain launch/termination; reconcile '+tag)
