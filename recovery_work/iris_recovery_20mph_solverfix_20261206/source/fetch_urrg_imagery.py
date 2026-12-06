@@ -17,13 +17,15 @@ import certifi
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
-folder = ROOT / 'inputs/imagery'
 p = argparse.ArgumentParser()
+p.add_argument('--folder', default='inputs/imagery', help='Cache directory relative to the study root')
+p.add_argument('--image-name', default='urrg-ortho.jpg')
 p.add_argument('--refresh', action='store_true', help='Fetch a new image even if cached')
 p.add_argument('--half-width-m', type=float, help='Change the square export half-width in metres')
 p.add_argument('--pixels', type=int, default=2000, help='Square image size when changing coverage')
 a = p.parse_args()
-image = folder / 'urrg-ortho.jpg'
+folder = ROOT / a.folder
+image = folder / a.image_name
 if image.exists() and not a.refresh and a.half_width_m is None:
     print('Using archived image:', image)
     raise SystemExit(0)

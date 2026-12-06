@@ -6,6 +6,10 @@ miles; speeds are ft/s. Landing markers are opaque orange with dark outlines.
 All figure text is typeset by real pdfLaTeX through Matplotlib's PGF backend,
 using Latin Modern serif. PNG previews are rendered from the final PDFs.
 
+[FAR map overlays](overlays/far/README.md) relocate these same offsets to the
+user's plus-code center, **11S MV 26563 11845**. They change only the map and
+labels; the simulations have not been rerun for FAR.
+
 ## Final results
 
 Both stages include all 2,000 wind cases, with zero exclusions. All seven windy
