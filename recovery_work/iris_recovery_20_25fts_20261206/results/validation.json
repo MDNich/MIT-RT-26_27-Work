@@ -1,0 +1,166 @@
+{
+  "rocket": "Iris iteration 6",
+  "nominal_means_fts": [
+    20,
+    25
+  ],
+  "effective_launch_guide_ft": 20,
+  "scenarios": {
+    "20": {
+      "paired_wind_cases": 200,
+      "stage_landings": 400,
+      "excluded": 0,
+      "realized_mean_reference_fts": 20.299350914137907,
+      "full_native_check_stage_flights": 4,
+      "checks": [
+        {
+          "stage": "Booster",
+          "case_id": "1256",
+          "landing_difference_native_miles": 0.0004912291979167477,
+          "landing_difference_native_fraction": 0.000207983552891871,
+          "recovery_step_halving_difference_miles": 4.013543807853925e-09,
+          "landing_time_difference_s": 0.05764807940818173
+        },
+        {
+          "stage": "Sustainer",
+          "case_id": "1256",
+          "landing_difference_native_miles": 0.0006555251354781331,
+          "landing_difference_native_fraction": 0.0005668778226086313,
+          "recovery_step_halving_difference_miles": 3.042514615418784e-07,
+          "landing_time_difference_s": 0.6056258099886236
+        },
+        {
+          "stage": "Booster",
+          "case_id": "1825",
+          "landing_difference_native_miles": 0.00043284663073193963,
+          "landing_difference_native_fraction": 4.787681210071509e-05,
+          "recovery_step_halving_difference_miles": 1.643639617336897e-07,
+          "landing_time_difference_s": 0.05529794674123423
+        },
+        {
+          "stage": "Sustainer",
+          "case_id": "1825",
+          "landing_difference_native_miles": 0.003935043210039358,
+          "landing_difference_native_fraction": 0.0004634761127625547,
+          "recovery_step_halving_difference_miles": 9.671157226881235e-07,
+          "landing_time_difference_s": 0.1332556445146338
+        }
+      ],
+      "maximum_native_landing_error_miles": 0.003935043210039358,
+      "maximum_recovery_step_halving_error_miles": 9.671157226881235e-07
+    },
+    "25": {
+      "paired_wind_cases": 200,
+      "stage_landings": 400,
+      "excluded": 0,
+      "realized_mean_reference_fts": 25.37418864267239,
+      "full_native_check_stage_flights": 4,
+      "checks": [
+        {
+          "stage": "Booster",
+          "case_id": "1256",
+          "landing_difference_native_miles": 0.0004868995204114564,
+          "landing_difference_native_fraction": 0.00016458249628603636,
+          "recovery_step_halving_difference_miles": 8.650105081354668e-09,
+          "landing_time_difference_s": 0.056730239279659145
+        },
+        {
+          "stage": "Sustainer",
+          "case_id": "1256",
+          "landing_difference_native_miles": 0.0028389922700304666,
+          "landing_difference_native_fraction": 0.0018716140944366156,
+          "recovery_step_halving_difference_miles": 3.802967854842138e-07,
+          "landing_time_difference_s": 0.1274305278001293
+        },
+        {
+          "stage": "Booster",
+          "case_id": "1825",
+          "landing_difference_native_miles": 0.0005509307106664564,
+          "landing_difference_native_fraction": 4.799272471832498e-05,
+          "recovery_step_halving_difference_miles": 1.6611204798858513e-07,
+          "landing_time_difference_s": 0.055499369688163824
+        },
+        {
+          "stage": "Sustainer",
+          "case_id": "1825",
+          "landing_difference_native_miles": 0.01248831040978356,
+          "landing_difference_native_fraction": 0.0011061785872758078,
+          "recovery_step_halving_difference_miles": 1.2107396650190058e-06,
+          "landing_time_difference_s": 1.2293006555970578
+        }
+      ],
+      "maximum_native_landing_error_miles": 0.01248831040978356,
+      "maximum_recovery_step_halving_error_miles": 1.2107396650190058e-06
+    }
+  },
+  "native_euler_vs_rk4_absolute_tolerance_miles": 0.02,
+  "native_euler_vs_rk4_relative_radius_tolerance": 0.005,
+  "flight_conditions": {
+    "launchlatitude": 35.34754011132535,
+    "launchlongitude": -117.8102016098921,
+    "launchaltitude": 624.2304,
+    "launchrodlength": 6.096,
+    "geodeticmethod": "spherical",
+    "atmosphere": {
+      "basetemperature": 305.37222222222226,
+      "basepressure": 96512.0865
+    }
+  },
+  "engine_sha256": "17ecb4e2b85839dbcc31e6714b1c2caa61cf9f4426f8dc6d6a0a9f00e5836427",
+  "sha256": {
+    "inputs/20267.twostager.iteration6.ork": "a7da9d3d336a2ece95b18c7861281f1b53850ff9d58efe860fc136a16aed0f7c",
+    "inputs/Iris-iteration6-compute.ork": "1b7d3754607636461128c0421474e0b872d62e4d3f5e350505efbd8d0ad25581",
+    "inputs/booster_17_cdr.eng": "44acd4adb81d9a6029cba8621e11db384461d7e45c7de72e255b5d436bb9fd8d",
+    "inputs/far/imagery/far-ortho.jpg": "6d247a8a1cf616d6d06c73ee680530b5f126901762deb6e0e9781390390879bc",
+    "inputs/far/imagery/request.json": "3859d49210112fd42615a5f2569efbad63a597d00369ded03112800de96ad93e",
+    "inputs/far/site.json": "51ef710a3fc878d5f9bd0f737ad406deaa7dbd144fa883c564ef8245c2e13b78",
+    "inputs/far-launch/imagery/far-ortho.jpg": "01822aaa91d5d4f0b44316f3620e5da237b919aec16db063fd44e7b8c52eeb14",
+    "inputs/far-launch/imagery/request.json": "15475ef5bcab95a945c308d5152489f25f2a3d3c712e8c37869d2460325eee26",
+    "inputs/far-launch/site.json": "d729e22883fe8121510b0b262470ef3885deb13ec01f8f82046c8b87e8a48c24",
+    "inputs/flight-settings.json": "728291903ebede6a95c4b76defb14bff7e8455b01824434eba1800ce712c9cb7",
+    "inputs/native-atmosphere.csv": "5ecf42b1222597b9de56f2f04871335d8726ee8718c86f2d02cbf829ca58269c",
+    "inputs/provenance.json": "a7379e8c5fec08efe66ab0c3da5b36932bbcd7985c0b7dab4d7e7771f678ffcd",
+    "inputs/sustainer_4_cdr.eng": "a96499025ff8bfe297332c8417fd898d10d87b2ecdfb1dd3f7403f53cd91e586",
+    "source/NativeRecovery.java": "6773ad57a7e414b82f12fd344c5ef99fb4a8807275bf0ddcfdc003f6856d5809",
+    "source/export_atmosphere.py": "72a219971f25994f9858ed02b3663da96e5b2f5b92d592430ec4d25573190e01",
+    "source/fetch_imagery.py": "b6634c18172c1bdeb383c8d008c4c91d02cd833411786f68ad2508652078a40f",
+    "source/plot_dispersion.py": "56870f196617c41dd19ebdca08894e24c03ad15548c67ab33277af289ebce3fe",
+    "source/postprocess.py": "71f38a677df78f7564799a87a7ec79517a0f66a5b22edf1320d2bd2fb9b81114",
+    "source/prepare_far_map.py": "2f183a55a42585409ffbba638695129b084a3d1bb33deebfc18a2920bebeb4d8",
+    "source/prepare_inputs.py": "49a429d09ffcd73419af10c4428b1321de8406ef1c74966ca939935454d3c345",
+    "source/recovery.py": "f687d439ff5851cf1bddce7d82b183316c0804c5f3e4353f9f03f15e43670fde",
+    "source/requirements.txt": "9e202845fb494ae7fbbecdd1c9cfb69e0cdffd7d07c5b58d12c449af3a34c1ba",
+    "source/run_native.py": "120cad9cacbea130b11f1ba3f2d407fa93df5cc19ecf2fa37f20029c2ac75358",
+    "source/run_native_200.py": "42df381a0c4fa0adbd19feee209ba0ae86b9cb11b6fd63f228c1bde5f8d911fc",
+    "source/validate.py": "ecfda2f083328f84c113963f79179d9237b2aabbf6960b26a315f3caf26642e6",
+    "scenarios/20fts/figures/iris6-booster-dispersion-20fts-far-img0.png": "2656848d9477847f2e06668bca7f9bf0c52e5514d1a1e130ac6d4a98f5c3b08c",
+    "scenarios/20fts/figures/iris6-booster-dispersion-20fts-far.pdf": "2a0c2ec1ed3d5ca0f1809dbe77a074cff4ba51c44b7e441a52f712a2bc19de78",
+    "scenarios/20fts/figures/iris6-booster-dispersion-20fts-far.pgf": "aacb40d245b87e888b9c8c411775da7965bccf63231e561b4a2871abf94e038e",
+    "scenarios/20fts/figures/iris6-booster-dispersion-20fts-far.png": "0ac274c6a5764dd0be432f3bd88d81e6ebfb2bea714e8a166265fada6ea592f8",
+    "scenarios/20fts/figures/iris6-sustainer-dispersion-20fts-far-img0.png": "2656848d9477847f2e06668bca7f9bf0c52e5514d1a1e130ac6d4a98f5c3b08c",
+    "scenarios/20fts/figures/iris6-sustainer-dispersion-20fts-far.pdf": "31620c93baf2dcac1ce0698421d6c36c8d816b433f985d18774e158feaf0252e",
+    "scenarios/20fts/figures/iris6-sustainer-dispersion-20fts-far.pgf": "ff85ad8a341b1f8d0c714305aae9840ee5ce16497485dbc3567e618706a1702b",
+    "scenarios/20fts/figures/iris6-sustainer-dispersion-20fts-far.png": "d2e20a4812323cbd041b0f71dfa40467cfe8ee72619761e5608f241e88c38157",
+    "scenarios/20fts/inputs/scenario.json": "1597f11bb3c85ef55353fcb7f76ac679eea8f969f21eab07c02896b066a029fa",
+    "scenarios/20fts/inputs/wind-cases.csv": "1955d843a4c3dca21e8db15bf22c84d2ebbf60fbd66fda3310805de2eda5475b",
+    "scenarios/20fts/inputs/wind-population-2000.csv": "2173c7a7a138399c779ba0364a0faea9676eef5e78f1394766a2bf85c59c6956",
+    "scenarios/20fts/results/booster-landings-imperial.csv": "3ec47d09d6ca7cea522e31ca1503f2df93d9d214e79423dfa04d0b6e4351a0db",
+    "scenarios/20fts/results/check-recovery-dt0025.jsonl": "30e5d86e796c8ed3e8785fb6d55929464362be2907155a8f70dda3e9bc1693a4",
+    "scenarios/20fts/results/landing-results.jsonl": "c737fa760a5b79b242d1e55539102447103f7632a0253313f108e9aa173cbab5",
+    "scenarios/20fts/results/native-ascents.jsonl": "167193c9e53d5e90bc0e9b74195b7ab418f719de2c91dc203ac081ee21b5cd9a",
+    "scenarios/20fts/results/native-check-ascents.jsonl": "5bb5055a288def8ce9910b9149d30f8bc1fd70f29c2293ce1d34d8161a2a1cd9",
+    "scenarios/20fts/results/native-check-maximum.jsonl": "13ceca57dc3f8e3dae3b76b489857cb0165481f5e152724392d87cae9284452e",
+    "scenarios/20fts/results/native-check-median.jsonl": "e915a3fdd6a76666e51632f41eec253b09056d393043eafbca524c3b2c42f659",
+    "scenarios/20fts/results/summary.json": "562cc938a80e99da1257a3b9d12dc3c3c3fd38adbb1371dbd8ed1980582f31f5",
+    "scenarios/20fts/results/sustainer-landings-imperial.csv": "82fe2cc77efcd759b213e6a75db8d88c6d394ea00362fccb1c9183d0aa7aad54",
+    "scenarios/25fts/inputs/scenario.json": "8f0be9fae2d56fb26c4d1762e61ea7c8a709bafb75168a27979a88d8edd9e44d",
+    "scenarios/25fts/inputs/wind-cases.csv": "0ba0a31f8874844a68c223a3e8961a371e02a12ef6cba96746a304d927fccf9f",
+    "scenarios/25fts/inputs/wind-population-2000.csv": "9e66932afd570f0d2ed2b7d3a74f3edc6b2a15f19980a0515e7e70a67014f091",
+    "scenarios/25fts/results/check-recovery-dt0025.jsonl": "f1fcdf45627e87a8073130f9dd57f111670dbfc85fd4fcd04e34ccd7d60cb765",
+    "scenarios/25fts/results/landing-results.jsonl": "9a55995eddcb2ac59299e2b3690a13b548fe1d6026c93348212582f50ecefcbb",
+    "scenarios/25fts/results/native-ascents.jsonl": "76012250e301d67cb27f91720812a15f923decee1ad2c78510d551f30c799ac9",
+    "scenarios/25fts/results/native-check-ascents.jsonl": "f63e75726133fb37bc3bbf2f1b64be47aa836841e674047c0bac93cd6038a243",
+    "scenarios/25fts/results/native-check-maximum.jsonl": "7374db4722445c9dc1bb507b3ea3eb22aea62fdaf5d239e71fe7d93934d075fc",
+    "scenarios/25fts/results/native-check-median.jsonl": "b20f9b73e2b1ca579dc2242c5693c590023130009254ecd3b8d02c92220b0e1f"
+  }
+}
