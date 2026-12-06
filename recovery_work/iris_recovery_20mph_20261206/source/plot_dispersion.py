@@ -87,7 +87,7 @@ for stage in ['Booster','Sustainer']:
     ax.imshow(im,extent=bounds,origin='upper',interpolation='bilinear',zorder=0)
     ax.axhspan(bounds[2],bounds[3],color='white',alpha=.22,zorder=1)
     ax.scatter(apx,apy,s=9,marker='x',color='#7A0101',alpha=.48,lw=.65,zorder=2)
-    ax.scatter(x,y,s=13,color=color,alpha=.75,lw=0,zorder=3)
+    ax.scatter(x,y,s=21,color='#FF7F0E',alpha=1,edgecolors='#663300',linewidths=.3,zorder=3)
     for radius,style,lw in [(q95,'-',2.0),(q50,'--',1.5)]:
         line, = ax.plot(radius*np.cos(angle),radius*np.sin(angle),color=color,ls=style,lw=lw,zorder=4)
         line.set_path_effects([pe.Stroke(linewidth=lw+1.5,foreground='white'),pe.Normal()])
@@ -108,7 +108,7 @@ for stage in ['Booster','Sustainer']:
     fig.text(.52,.933,r'Nominal mean reference wind: 29.33 ft/s',ha='center',va='top',fontsize=14)
     handles = [Line2D([],[],marker='*',ls='none',markerfacecolor='#FFD166',markeredgecolor='black',ms=11,label='Launch pad'),
                Line2D([],[],marker='x',ls='none',color='#7A0101',ms=6,label='Apogees'),
-               Line2D([],[],marker='o',ls='none',color=color,ms=5,label='Landings'),
+               Line2D([],[],marker='o',ls='none',markerfacecolor='#FF7F0E',markeredgecolor='#663300',markeredgewidth=.4,ms=6,label='Landings'),
                Line2D([],[],color=color,lw=2,label=r'95\% radius'),
                Line2D([],[],color=color,ls='--',lw=1.5,label=r'50\% radius')]
     fig.legend(handles=handles,loc='center',bbox_to_anchor=(.52,.145),ncol=5,frameon=False,fontsize=10,handlelength=1.9,columnspacing=1.2)

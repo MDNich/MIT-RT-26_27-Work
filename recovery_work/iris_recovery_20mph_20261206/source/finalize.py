@@ -39,6 +39,8 @@ for stage in ['Booster','Sustainer']:
 b=s['stages']['Booster'];u=s['stages']['Sustainer']
 text=f'''# Iris recovery dispersion: paired stronger-wind study
 
+**Superseded:** the [solver-corrected rerun](../iris_recovery_20mph_solverfix_20261206/README.md) uses the confirmed 20 ft guide and retains the full wind population. These older orange-marker plots retain the original filtered results for audit only.
+
 6 December 2026. Two PDF deliverables, with satellite imagery, launch-relative miles, and speeds in ft/s:
 
 - [Booster main-only dispersion](figures/iris-booster-dispersion-20mph.pdf)

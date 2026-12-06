@@ -1,0 +1,45 @@
+{
+  "counts": {
+    "tests": 1073,
+    "failures": 13,
+    "errors": 0,
+    "skipped": 14
+  },
+  "baseline_counts": {
+    "tests": 1061,
+    "failures": 13,
+    "errors": 0,
+    "skipped": 14
+  },
+  "failures_identical_to_baseline": true,
+  "failures": {
+    "info.openrocket.core.unit.UnitToStringTest.testNegativeToString()": "org.opentest4j.AssertionFailedError: expected: <-0.001> but was: <-0,001>",
+    "info.openrocket.core.unit.UnitToStringTest.testPositiveToString()": "org.opentest4j.AssertionFailedError: expected: <0.001> but was: <0,001>",
+    "info.openrocket.core.masscalc.MassCalculatorTest.testFalcon9HeavyComponentCMxOverride()": "org.opentest4j.AssertionFailedError:  Booster x-axis MOI is incorrect:  ==> expected: <0.005873702474290652> but was: <0.014>",
+    "info.openrocket.core.masscalc.MassCalculatorTest.testFalcon9HeavyBoosterStageMassOverride()": "org.opentest4j.AssertionFailedError:  Booster x-axis MOI is incorrect:  ==> expected: <0.005873702474290652> but was: <0.014>",
+    "info.openrocket.core.masscalc.MassCalculatorTest.testFalcon9HeavyComponentMassOverride()": "org.opentest4j.AssertionFailedError:  Booster x-axis MOI is incorrect:  ==> expected: <0.02493025354590946> but was: <0.014>",
+    "info.openrocket.core.masscalc.MassCalculatorTest.testFalcon9HeavyBoosterMotorLaunchMOIs()": "org.opentest4j.AssertionFailedError: Booster stage propellant axial MOI is incorrect:  ==> expected: <0.006380379> but was: <0.014>",
+    "info.openrocket.core.masscalc.MassCalculatorTest.testEmptyRocket()": "org.opentest4j.AssertionFailedError: Empty Rocket Rotational MOI calculated incorrectly:  ==> expected: <0.0> but was: <0.014>",
+    "info.openrocket.core.masscalc.MassCalculatorTest.testFalcon9HCoreMotorLaunchMOIs()": "org.opentest4j.AssertionFailedError: Core Stage motor axial MOI is incorrect:  ==> expected: <0.003380625> but was: <0.014>",
+    "info.openrocket.core.masscalc.MassCalculatorTest.testFalcon9HeavyBoosterLaunchMOIs()": "org.opentest4j.AssertionFailedError:  Booster x-axis MOI is incorrect:  ==> expected: <0.012254081474290652> but was: <0.014>",
+    "info.openrocket.core.masscalc.MassCalculatorTest.testAlphaIIIStructure()": "org.opentest4j.AssertionFailedError: Alpha III Rotational MOI calculated incorrectly:  ==> expected: <1.888136072268211E-5> but was: <0.014>",
+    "info.openrocket.core.masscalc.MassCalculatorTest.testFalcon9HeavyBoosterSpentMOIs()": "org.opentest4j.AssertionFailedError:  Booster x-axis MOI is incorrect:  ==> expected: <0.009193574474290651> but was: <0.014>",
+    "info.openrocket.core.database.MaterialDatabaseTest.testFindMaterialByTypeAndName()": "org.opentest4j.AssertionFailedError: expected: <Aluminum> but was: <[material:Aluminum]>",
+    "info.openrocket.core.database.MaterialDatabaseTest.testFindMaterialByTypeNameAndDensity()": "org.opentest4j.AssertionFailedError: expected: <CustomMaterial> but was: <[material:CustomMaterial]>"
+  },
+  "targeted_regressions": {
+    "tests": 30,
+    "failures": 0,
+    "classes": [
+      "TumbleDetectorTest",
+      "TumbleDetectorStateTest",
+      "FlightEventsTest",
+      "FlightComputerRecoveryTest",
+      "DisableStageTest"
+    ]
+  },
+  "source_commit": "64d83661734c0f356661f85c7b24cee562e9466f",
+  "upstream_commit": "0fca9a998744b087ea935f1218b61078b06d016e",
+  "actual_ascent_step_s": 0.0025,
+  "requested_step_s": 0.05
+}
